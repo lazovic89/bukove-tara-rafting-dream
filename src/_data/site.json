@@ -43,17 +43,20 @@
     {
       "name": "WhatsApp",
       "url": "https://wa.me/38766843043",
-      "newTab": true
+      "newTab": true,
+      "icon": "whatsapp"
     },
     {
       "name": "Viber",
-      "url": "viber://chat?number=%2B38766843043"
+      "url": "viber://chat?number=%2B38766843043",
+      "icon": "viber"
     },
     {
       "name": "Facebook",
       "url": "https://www.facebook.com/raftingbukovitare",
       "newTab": true,
-      "profile": true
+      "profile": true,
+      "icon": "facebook"
     },
     {
       "name": "Instagram",
@@ -66,7 +69,8 @@
       "name": "TikTok",
       "url": "https://www.tiktok.com/@bukovi_tare",
       "newTab": true,
-      "profile": true
+      "profile": true,
+      "icon": "tiktok"
     }
   ]
 }
