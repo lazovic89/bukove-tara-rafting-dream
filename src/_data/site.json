@@ -1,0 +1,72 @@
+{
+  "url": "https://taracamp.com",
+  "name": "Bukovi Tare",
+  "logoText": "BUKOVI TARE",
+  "alternateName": "Rafting kamp Bukovi Tare",
+  "author": "Bukovi Tare",
+  "logo": "/assets/logo.png",
+  "googleTagId": "GTM-P29BR526",
+  "defaultLanguage": "sr",
+  "xDefault": "en",
+  "nav": [
+    "home",
+    "about",
+    "rafting",
+    "tours",
+    "accommodation",
+    "activities",
+    "contact"
+  ],
+  "offersPage": "tours",
+  "phone": {
+    "display": "+387 66 843 043",
+    "tel": "+38766843043"
+  },
+  "email": "info@bukovitare.com",
+  "whatsapp": "https://wa.me/38766843043",
+  "address": {
+    "streetAddress": "Hum bb",
+    "addressLocality": "Foča",
+    "postalCode": "73300",
+    "addressCountry": "BA"
+  },
+  "geo": {
+    "latitude": 43.3506782,
+    "longitude": 18.8328478
+  },
+  "maps": {
+    "link": "https://maps.google.com/?cid=3235889018311865125",
+    "embed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d596.8738528529453!2d18.83197613901075!3d43.35066661517048!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x134d2b00460df8df%3A0x2ce82feaed10f325!2sRafting%20kamp%20Bukovi%20Tare!5e1!3m2!1s{lang}!2sba!4v1795943400539!5m2!1s{lang}!2sba",
+    "directions": "https://www.google.com/maps/dir/?api=1&destination=43.3506782,18.8328478"
+  },
+  "social": [
+    {
+      "name": "WhatsApp",
+      "url": "https://wa.me/38766843043",
+      "newTab": true
+    },
+    {
+      "name": "Viber",
+      "url": "viber://chat?number=%2B38766843043"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/raftingbukovitare",
+      "newTab": true,
+      "profile": true
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/bukovi_tare/",
+      "newTab": true,
+      "profile": true,
+      "icon": "instagram"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@bukovi_tare",
+      "newTab": true,
+      "profile": true
+    }
+  ]
+}

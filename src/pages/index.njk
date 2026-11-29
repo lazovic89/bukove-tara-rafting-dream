@@ -1,0 +1,101 @@
+---
+pageKey: home
+---
+{#- Home page. Content: src/_data/pages/home.json, tours.json (packages), tourCategories.json, testimonials.json -#}
+{%- set p = pages[pageKey] -%}
+{%- from "components/icon.njk" import icon with context -%}
+{%- from "components/hero.njk" import homeHero with context -%}
+{%- from "components/stats-bar.njk" import statsBar with context -%}
+{%- from "components/split-section.njk" import splitSection with context -%}
+{%- from "components/section-heading.njk" import sectionHeading with context -%}
+{%- from "components/tour-card.njk" import tourCard with context -%}
+{%- from "components/video.njk" import videoEmbed with context -%}
+{%- from "components/testimonial-card.njk" import testimonialCard with context -%}
+{%- from "components/cta-band.njk" import ctaBand with context %}
+
+{{ homeHero(p.hero) }}
+
+{{ statsBar(p.stats) }}
+
+{#- Welcome: text, one link per activity (tourCategories.json) and the video -#}
+<section class="py-16 lg:py-24">
+  <div class="container mx-auto grid items-center gap-12 px-4 lg:grid-cols-2">
+    <div>
+      <p class="eyebrow mb-3">{{ p.welcome.eyebrow | t }}</p>
+      <h2 class="mb-5 text-3xl font-bold text-foreground md:text-4xl">{{ p.welcome.title | t }}</h2>
+      {%- for paragraph in p.welcome.paragraphs %}
+      <p class="mb-4 text-muted-foreground leading-relaxed">{{ paragraph | t }}</p>
+      {%- endfor %}
+      <ul class="my-8 grid grid-cols-2 gap-3">
+        {%- for category in tourCategories %}
+        {%- if category.page %}{% set href = category.page | pageUrl %}{% else %}{% set href = ('tours' | pageUrl) + '#' + category.id %}{% endif %}
+        <li><a href="{{ href }}" class="activity-link"><span class="activity-icon">{{ icon(category.icon, cls="icon-md") }}</span>{{ category.title | t }}</a></li>
+        {%- endfor %}
+      </ul>
+      <a href="{{ p.welcome.link.page | pageUrl }}" class="btn-outline-dark">{{ p.welcome.link.label | t }} {{ icon("chevron-right") }}</a>
+    </div>
+    {{ videoEmbed(p.welcome.video) }}
+  </div>
+</section>
+
+{#- Packages: a hand-picked mix of arrangements (ids in home.json → packages.tours) -#}
+<section class="bg-muted py-16 lg:py-24">
+  <div class="container mx-auto px-4">
+    {{ sectionHeading(p.packages.title, p.packages.subtitle, large=true, eyebrow=p.packages.eyebrow) }}
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {%- for id in p.packages.tours %}
+      {%- set tour = (tours | where("id", id)) | first | required('tour "' + id + '" (home.json packages.tours) in tours.json') %}
+      {{ tourCard(tour, cls="card-lift", showCategory=true) }}
+      {%- endfor %}
+    </div>
+    <div class="mt-10 text-center">
+      <a href="{{ p.packages.link.page | pageUrl }}" class="btn-outline-dark" style="background:hsl(var(--card))">{{ p.packages.link.label | t }} {{ icon("chevron-right") }}</a>
+    </div>
+  </div>
+</section>
+
+{#- Why us: three reasons over a darkened photo -#}
+{%- set whyImage = p.why.image | img %}
+<section class="relative overflow-hidden py-16 lg:py-24">
+  <img src="{{ whyImage.src }}" alt="" class="hero-img" loading="lazy" />
+  <div class="why-overlay absolute inset-0"></div>
+  <div class="container relative mx-auto px-4">
+    <div class="mx-auto mb-12 max-w-2xl text-center">
+      <p class="eyebrow-light mb-3">{{ p.why.eyebrow | t }}</p>
+      <h2 class="text-3xl font-bold text-primary-foreground md:text-4xl">{{ p.why.title | t }}</h2>
+    </div>
+    <div class="grid gap-6 md:grid-cols-3">
+      {%- for item in p.why.items %}
+      <div class="why-card">
+        <div class="mb-6 flex items-center justify-between">
+          <span class="why-icon">{{ icon(item.icon, cls="icon-md") }}</span>
+          <span class="why-number">0{{ loop.index }}</span>
+        </div>
+        <h3 class="mb-2 text-xl font-bold text-primary-foreground">{{ item.title | t }}</h3>
+        <p class="text-primary-foreground/80 leading-relaxed">{{ item.text | t }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+    <div class="mt-12 flex flex-col items-center justify-center gap-5 text-center sm:flex-row">
+      <p class="text-xl font-semibold text-primary-foreground">{{ p.why.closing | t }}</p>
+      <a href="{{ 'contact' | pageUrl }}" class="btn-accent">{{ strings.book | t }} {{ icon("chevron-right") }}</a>
+    </div>
+  </div>
+</section>
+
+{{ splitSection(p.accommodation, reverse=true, large=true, listIcon="bed") }}
+
+{{ splitSection(p.food, muted=true, large=true) }}
+
+<section class="py-16 lg:py-24">
+  <div class="container mx-auto px-4">
+    {{ sectionHeading(p.testimonials.title, p.testimonials.subtitle, large=true) }}
+    <div class="grid gap-6 md:grid-cols-3">
+      {%- for item in testimonials %}
+      {{ testimonialCard(item) }}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{{ ctaBand() }}

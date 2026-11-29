@@ -1,0 +1,9 @@
+{#-
+  featureCard(f)   f = { icon, title, text }
+  Card with a large centered icon, a title and a short text.
+-#}
+{%- from "components/icon.njk" import icon with context -%}
+
+{%- macro featureCard(f) -%}
+<div class="card text-center"><div class="mx-auto mb-4 text-accent" style="width:2.5rem;height:2.5rem">{{ icon(f.icon, cls="", size=40) }}</div><h3 class="mb-2 text-lg font-semibold text-foreground">{{ f.title | t }}</h3><p class="text-sm text-muted-foreground">{{ f.text | t }}</p></div>
+{%- endmacro %}

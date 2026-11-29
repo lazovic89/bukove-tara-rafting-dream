@@ -1,0 +1,116 @@
+{
+  "slug": {
+    "sr": "foto-safari-velenici.html",
+    "en": "photo-safari-velenici.html",
+    "de": "fotosafari-velenici.html",
+    "hu": "fotoszafari-velenici.html",
+    "pl": "fotosafari-velenici.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Foto safari kanjon Tare i Velenići: program i cijena — Bukovi Tare",
+      "en": "Photo safari: Tara canyon & Velenići: itinerary & price — Bukovi Tare",
+      "de": "Fotosafari: Tara-Schlucht & Velenići: Programm & Preis — Bukovi Tare",
+      "hu": "Fotószafari: Tara-kanyon és Velenići: program és ár — Bukovi Tare",
+      "pl": "Fotosafari: kanion Tary i Velenići: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Jednodnevni izlet džipom do ruba kanjona Tare i ergele arapskih konja u Velenićima: ruševine srednjovjekovnog grada, ručak i po želji zip-line ili jahanje.",
+      "en": "A day trip by jeep to the Tara canyon rim and the Arabian horse stud farm at Velenići: medieval ruins, lunch with a view and optional zip-line or horse riding.",
+      "de": "Tagesausflug mit dem Jeep zum Rand der Tara-Schlucht und zum Araber-Gestüt in Velenići: mittelalterliche Ruinen, Mittagessen und optional Zipline oder Reiten.",
+      "hu": "Egynapos terepjárós kirándulás a Tara-kanyon peremére és a velenići arab ménesbe: középkori romok, ebéd és igény szerint zipline vagy lovaglás.",
+      "pl": "Jednodniowa wycieczka jeepem na krawędź kanionu Tary i do stadniny koni arabskich w Velenići: średniowieczne ruiny, obiad i opcjonalnie tyrolka lub jazda konna."
+    }
+  },
+  "hero": {
+    "image": "konjicki-klub-velenici"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "sr": "Dolazak u kamp do 9:00",
+          "en": "Arrival at the camp by 9:00",
+          "de": "Ankunft im Camp bis 9:00 Uhr",
+          "hu": "Érkezés a táborba 9:00-ig",
+          "pl": "Przyjazd do bazy do 9:00"
+        },
+        {
+          "use": "breakfast930"
+        },
+        {
+          "use": "velenici"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "sr": "Transfer kombijem ili džipom",
+      "en": "Transfer by minibus or jeep",
+      "de": "Transfer mit Kleinbus oder Jeep",
+      "hu": "Transzfer kisbusszal vagy terepjáróval",
+      "pl": "Transfer busem lub jeepem"
+    },
+    {
+      "sr": "Posjeta konjičkom klubu Velenići",
+      "en": "Visit to the Velenići Equestrian Club",
+      "de": "Besuch des Reitclubs Velenići",
+      "hu": "Látogatás a Velenići lovasklubban",
+      "pl": "Wizyta w klubie jeździeckim Velenići"
+    },
+    {
+      "use": "guides"
+    },
+    {
+      "use": "feesInsurance"
+    },
+    {
+      "use": "lunchOriental"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringNature"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "addons": [
+    {
+      "name": {
+        "sr": "Zip-line i via ferrata",
+        "en": "Zip-line and via ferrata",
+        "de": "Zipline und Klettersteig",
+        "hu": "Zipline és via ferrata",
+        "pl": "Tyrolka i via ferrata"
+      },
+      "price": 35
+    },
+    {
+      "name": {
+        "sr": "Jahanje (1 sat)",
+        "en": "Horse riding (1 hour)",
+        "de": "Reiten (1 Stunde)",
+        "hu": "Lovaglás (1 óra)",
+        "pl": "Jazda konna (1 godzina)"
+      },
+      "price": 20
+    }
+  ],
+  "gallery": {
+    "name": "photo-safari-velenici",
+    "images": [
+      "velenici-horse",
+      "foto-safari-velenici",
+      "konjicki-klub-velenici",
+      "vodopad-na-tari"
+    ]
+  }
+}

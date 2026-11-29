@@ -1,0 +1,29 @@
+---
+pageKey: contact
+---
+{#- Contact page. Content: src/_data/pages/contact.json; phone, email, map links: site.json -#}
+{%- set p = pages[pageKey] -%}
+{%- from "components/icon.njk" import icon with context -%}
+{%- from "components/hero.njk" import pageHero with context -%}
+{#- Map labels follow the page language. Serbian uses Google's Bosnian ("bs"): Google's "sr" is partly Cyrillic. -#}
+{%- set mapSrc = site.maps.embed | replace("{lang}", "bs" if lang == "sr" else lang) %}
+
+{{ pageHero(p.hero, "h-[40vh]") }}
+
+<section class="py-16 lg:py-24">
+  <div class="container mx-auto px-4 max-w-2xl">
+    <h2 class="mb-6 text-2xl font-bold text-foreground">{{ p.info.title | t }}</h2>
+    <div class="space-y-5 mb-10">
+      <a href="tel:{{ site.phone.tel }}" class="flex items-center gap-3 text-muted-foreground hover:text-foreground text-lg"><span class="text-accent">{{ icon("phone") }}</span>{{ site.phone.display }}</a>
+      <a href="mailto:{{ site.email }}" class="flex items-center gap-3 text-muted-foreground hover:text-foreground text-lg"><span class="text-accent">{{ icon("mail") }}</span>{{ site.email }}</a>
+      <div class="flex items-start gap-3 text-muted-foreground text-lg"><span class="text-accent mt-0.5">{{ icon("map-pin") }}</span><span>{{ p.info.address | t }}</span></div>
+      <a href="{{ site.whatsapp }}" target="_blank" rel="noopener" class="flex items-center gap-3 text-muted-foreground hover:text-foreground text-lg"><span class="text-accent">{{ icon("message-circle") }}</span>{{ p.info.messaging | t }}</a>
+    </div>
+    <h3 class="mb-4 text-lg font-semibold text-foreground">{{ p.directions.title | t }}</h3>
+    <p class="mb-4 text-sm text-muted-foreground leading-relaxed">{{ p.directions.text | t }}</p>
+    <div class="overflow-hidden rounded-lg bg-muted h-64" style="border:1px solid hsl(var(--border))">
+      <iframe src="{{ mapSrc }}" title="{{ p.directions.mapTitle | t }}" class="h-full w-full" style="border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <a href="{{ site.maps.directions }}" target="_blank" rel="noopener" class="btn-outline-dark mt-4">{{ p.directions.button | t }}</a>
+  </div>
+</section>

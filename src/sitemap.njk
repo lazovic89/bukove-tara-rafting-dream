@@ -1,0 +1,21 @@
+---
+permalink: sitemap.xml
+eleventyExcludeFromCollections: true
+---
+{#- Every page of the menu (site.nav) and every tour detail page (tours.json), in every language. -#}
+{%- macro url(key, code) %}
+  <url>
+    <loc>{{ key | pageUrl(code) | absUrl }}</loc>
+{%- for altCode, alt in languages %}{% for hreflang in alt.hreflang %}
+    <xhtml:link rel="alternate" hreflang="{{ hreflang }}" href="{{ key | pageUrl(altCode) | absUrl }}"/>
+{%- endfor %}{% endfor %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ key | pageUrl(site.xDefault) | absUrl }}"/>
+  </url>
+{%- endmacro -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- for code, language in languages %}
+{%- for key in site.nav %}{{ url(key, code) }}{% endfor %}
+{%- for tour in tours %}{{ url(tour.id, code) }}{% endfor %}
+{%- endfor %}
+</urlset>

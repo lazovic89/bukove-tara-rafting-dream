@@ -1,0 +1,372 @@
+{
+  "slug": "index.html",
+  "nav": {
+    "sr": "Početna",
+    "en": "Home",
+    "de": "Startseite",
+    "hu": "Főoldal",
+    "pl": "Strona główna"
+  },
+  "seo": {
+    "title": {
+      "sr": "Bukovi Tare — Rafting kamp na rijeci Tari",
+      "en": "Bukovi Tare — Rafting Camp on the Tara River",
+      "de": "Bukovi Tare — Rafting-Camp an der Tara",
+      "hu": "Bukovi Tare — Raftingtábor a Tara folyón",
+      "pl": "Bukovi Tare — baza raftingowa nad rzeką Tarą"
+    },
+    "description": {
+      "sr": "Bukovi Tare rafting kamp na rijeci Tari. Rafting, planinarenje, smještaj i domaća kuhinja u srcu najdubljeg kanjona Evrope.",
+      "en": "Bukovi Tare rafting camp on the Tara River in Bosnia and Herzegovina. Rafting, hiking, accommodation and home cooking in the heart of Europe's deepest canyon.",
+      "de": "Bukovi Tare — Rafting-Camp an der Tara in Bosnien und Herzegowina. Rafting, Wandern, Unterkunft und hausgemachte Küche im Herzen der tiefsten Schlucht Europas.",
+      "hu": "Bukovi Tare raftingtábor a Tara folyón, Bosznia-Hercegovinában. Rafting, túrázás, szállás és házias konyha Európa legmélyebb kanyonjának szívében.",
+      "pl": "Bukovi Tare — baza raftingowa nad rzeką Tarą w Bośni i Hercegowinie. Rafting, piesze wędrówki, noclegi i domowa kuchnia w sercu najgłębszego kanionu Europy."
+    }
+  },
+  "hero": {
+    "image": "hero-bukovi-tare",
+    "title": "Bukovi Tare",
+    "subtitle": {
+      "sr": "Avantura na rijeci Tari — rafting, planinarenje i uživanje u srcu najdubljeg kanjona Evrope",
+      "en": "Adventure on the Tara River — rafting, hiking and pure relaxation in the heart of Europe's deepest canyon",
+      "de": "Abenteuer auf der Tara — Rafting, Wandern und Genießen im Herzen der tiefsten Schlucht Europas",
+      "hu": "Kaland a Tara folyón — rafting, túrázás és kikapcsolódás Európa legmélyebb kanyonjának szívében",
+      "pl": "Przygoda na rzece Tarze — rafting, piesze wędrówki i wypoczynek w sercu najgłębszego kanionu Europy"
+    },
+    "secondaryLink": {
+      "page": "rafting",
+      "label": {
+        "sr": "Saznajte više",
+        "en": "Learn more",
+        "de": "Mehr erfahren",
+        "hu": "Részletek",
+        "pl": "Dowiedz się więcej"
+      }
+    }
+  },
+  "stats": [
+    {
+      "icon": "waves",
+      "value": "82 km",
+      "label": {
+        "sr": "rijeke Tare",
+        "en": "of the Tara River",
+        "de": "auf der Tara",
+        "hu": "a Tara folyón",
+        "pl": "rzeki Tary"
+      }
+    },
+    {
+      "icon": "clock",
+      "value": "15+",
+      "label": {
+        "sr": "godina iskustva",
+        "en": "years of experience",
+        "de": "Jahre Erfahrung",
+        "hu": "év tapasztalat",
+        "pl": "lat doświadczenia"
+      }
+    },
+    {
+      "icon": "users",
+      "value": "5000+",
+      "label": {
+        "sr": "zadovoljnih gostiju",
+        "en": "happy guests",
+        "de": "zufriedene Gäste",
+        "hu": "elégedett vendég",
+        "pl": "zadowolonych gości"
+      }
+    },
+    {
+      "icon": "shield",
+      "value": "100%",
+      "label": {
+        "sr": "sigurnost",
+        "en": "safety",
+        "de": "Sicherheit",
+        "hu": "biztonság",
+        "pl": "bezpieczeństwa"
+      }
+    }
+  ],
+  "welcome": {
+    "eyebrow": {
+      "sr": "Dobrodošli u Bukovi Tare",
+      "en": "Welcome to Bukovi Tare",
+      "de": "Willkommen bei Bukovi Tare",
+      "hu": "Üdvözöljük a Bukovi Tare táborban",
+      "pl": "Witamy w Bukovi Tare"
+    },
+    "title": {
+      "sr": "Istinski zaljubljenici u prirodu",
+      "en": "True lovers of nature",
+      "de": "Aus Liebe zur Natur",
+      "hu": "A természet igazi szerelmesei",
+      "pl": "Prawdziwi miłośnicy przyrody"
+    },
+    "paragraphs": [
+      {
+        "sr": "Smješteni u srcu kanjona rijeke Tare, naš kamp nudi savršen spoj avanture i odmora. Okruženi stoljetnim šumama bukve i kristalno čistom rijekom, Bukovi Tare je idealno mjesto za sve ljubitelje prirode i adrenalina.",
+        "en": "Set in the heart of the Tara River canyon, our camp offers the perfect blend of adventure and relaxation. Surrounded by centuries-old beech forests and a crystal-clear river, Bukovi Tare is the ideal place for nature lovers and adrenaline seekers alike.",
+        "de": "Mitten in der Tara-Schlucht gelegen, bietet unser Camp die perfekte Mischung aus Abenteuer und Erholung. Umgeben von jahrhundertealten Buchenwäldern und kristallklarem Wasser ist Bukovi Tare der ideale Ort für alle Natur- und Adrenalinliebhaber.",
+        "hu": "A Tara-kanyon szívében fekvő táborunk tökéletesen ötvözi a kalandot és a pihenést. Az évszázados bükkösök és a kristálytiszta folyó ölelésében a Bukovi Tare ideális választás mindazoknak, akik szeretik a természetet és az adrenalint.",
+        "pl": "Nasza baza leży w samym sercu kanionu rzeki Tary i łączy przygodę z wypoczynkiem. Otoczona wiekowymi lasami bukowymi i krystalicznie czystą rzeką, Bukovi Tare to idealne miejsce dla miłośników przyrody i mocnych wrażeń."
+      },
+      {
+        "sr": "Sa više od 15 godina iskustva u organizaciji raftinga i planinarenja, naš tim profesionalnih vodiča garantuje sigurno i nezaboravno iskustvo za sve uzraste.",
+        "en": "With more than 15 years of experience organizing rafting and hiking trips, our team of professional guides ensures a safe and unforgettable experience for all ages.",
+        "de": "Mit über 15 Jahren Erfahrung in der Organisation von Rafting- und Wandertouren sorgt unser Team professioneller Guides für ein sicheres und unvergessliches Erlebnis für Jung und Alt.",
+        "hu": "Több mint 15 éve szervezünk rafting- és túraprogramokat, profi vezetőink pedig biztonságos és felejthetetlen élményt garantálnak minden korosztálynak.",
+        "pl": "Od ponad 15 lat organizujemy spływy raftingowe i wędrówki górskie, a nasz zespół profesjonalnych przewodników gwarantuje bezpieczną i niezapomnianą przygodę dla osób w każdym wieku."
+      }
+    ],
+    "link": {
+      "page": "about",
+      "label": {
+        "sr": "Više o nama",
+        "en": "More about us",
+        "de": "Mehr über uns",
+        "hu": "Bővebben rólunk",
+        "pl": "Więcej o nas"
+      }
+    },
+    "video": {
+      "youtube": "mJqyDi6IMrM",
+      "image": "boat-tara-jully",
+      "title": {
+        "sr": "Magična Tara",
+        "en": "Magical Tara",
+        "de": "Magische Tara",
+        "hu": "A varázslatos Tara",
+        "pl": "Magiczna Tara"
+      },
+      "label": {
+        "sr": "Inspiracija za vašu sljedeću avanturu",
+        "en": "Inspiration for your next adventure",
+        "de": "Inspiration für Ihr nächstes Abenteuer",
+        "hu": "Inspiráció a következő kalandjához",
+        "pl": "Inspiracja na twoją następną przygodę"
+      },
+      "play": {
+        "sr": "Pogledaj video",
+        "en": "Watch the video",
+        "de": "Video ansehen",
+        "hu": "Videó lejátszása",
+        "pl": "Obejrzyj film"
+      }
+    }
+  },
+  "packages": {
+    "eyebrow": {
+      "sr": "Aranžmani",
+      "en": "Packages",
+      "de": "Angebote",
+      "hu": "Csomagok",
+      "pl": "Pakiety"
+    },
+    "title": {
+      "sr": "Izaberite savršen paket za adrenalin i užitak",
+      "en": "Choose the perfect package for adrenaline and enjoyment",
+      "de": "Wählen Sie das perfekte Paket für Adrenalin und Genuss",
+      "hu": "Válassza ki a tökéletes csomagot — adrenalin és kikapcsolódás",
+      "pl": "Wybierz idealny pakiet — adrenalina i przyjemność"
+    },
+    "subtitle": {
+      "sr": "Od jednodnevnog spusta Tarom do višednevnih avantura — rafting, kanjoning, planinarenje i foto safari uz iskusne vodiče.",
+      "en": "From a one-day run down the Tara to multi-day adventures — rafting, canyoning, hiking and photo safaris with experienced guides.",
+      "de": "Vom Tagesausflug auf der Tara bis zum mehrtägigen Abenteuer — Rafting, Canyoning, Wandern und Fotosafaris mit erfahrenen Guides.",
+      "hu": "Az egynapos tarai túrától a többnapos kalandokig — rafting, kanyonozás, túrázás és fotószafari tapasztalt vezetőkkel.",
+      "pl": "Od jednodniowego spływu Tarą po kilkudniowe przygody — rafting, canyoning, wędrówki i fotosafari z doświadczonymi przewodnikami."
+    },
+    "tours": [
+      "tara-rafting-lunch",
+      "tara-rafting-3-days",
+      "tara-rafting-80-km",
+      "canyoning-nevidio",
+      "hiking-trnovacko-lake",
+      "photo-safari-perucica"
+    ],
+    "link": {
+      "page": "tours",
+      "label": {
+        "sr": "Pogledajte sve aranžmane",
+        "en": "See all packages",
+        "de": "Alle Angebote ansehen",
+        "hu": "Az összes csomag",
+        "pl": "Zobacz całą ofertę"
+      }
+    }
+  },
+  "why": {
+    "eyebrow": {
+      "sr": "Zašto izabrati nas",
+      "en": "Why choose us",
+      "de": "Warum wir",
+      "hu": "Miért minket válasszon",
+      "pl": "Dlaczego my"
+    },
+    "title": {
+      "sr": "Sa nama avantura nikada ne prestaje",
+      "en": "With us, the adventure never ends",
+      "de": "Bei uns hört das Abenteuer nie auf",
+      "hu": "Velünk a kaland sosem ér véget",
+      "pl": "Z nami przygoda nigdy się nie kończy"
+    },
+    "image": "boat-on-tara-from-air-view",
+    "items": [
+      {
+        "icon": "waves",
+        "title": {
+          "sr": "Neprekidna avantura",
+          "en": "Non-stop adventure",
+          "de": "Abenteuer ohne Pause",
+          "hu": "Kaland megállás nélkül",
+          "pl": "Przygoda bez przerwy"
+        },
+        "text": {
+          "sr": "Vjerujemo da svako zaslužuje da doživi magiju prirode i uzbuđenje avanture. Rafting danas, planina ili kanjon sutra — kod nas je svaki dan nova priča.",
+          "en": "We believe everyone deserves to experience the magic of nature and the thrill of adventure. Rafting today, a mountain or a canyon tomorrow — every day here is a new story.",
+          "de": "Wir finden, jeder sollte die Magie der Natur und den Nervenkitzel des Abenteuers erleben. Heute Rafting, morgen Berge oder Schlucht — bei uns ist jeder Tag eine neue Geschichte.",
+          "hu": "Hisszük, hogy mindenki megérdemli, hogy átélje a természet varázsát és a kaland izgalmát. Ma rafting, holnap hegy vagy kanyon — nálunk minden nap új történet.",
+          "pl": "Wierzymy, że każdy zasługuje na to, by poczuć magię przyrody i dreszcz przygody. Dziś rafting, jutro góry albo kanion — u nas każdy dzień to nowa historia."
+        }
+      },
+      {
+        "icon": "map-pin",
+        "title": {
+          "sr": "Jedinstvena lokacija",
+          "en": "A unique location",
+          "de": "Einzigartige Lage",
+          "hu": "Egyedülálló helyszín",
+          "pl": "Wyjątkowe miejsce"
+        },
+        "text": {
+          "sr": "Kamp je na samoj obali Tare, jedne od najljepših i najčistijih rijeka Evrope, okružen netaknutom prirodom — Durmitor, Sutjeska i Zelengora su nadohvat ruke.",
+          "en": "The camp sits right on the banks of the Tara, one of Europe's most beautiful and cleanest rivers, surrounded by unspoilt nature — with Durmitor, Sutjeska and Zelengora within easy reach.",
+          "de": "Das Camp liegt direkt am Ufer der Tara, die zu den schönsten und saubersten Flüssen Europas zählt, mitten in unberührter Natur — Durmitor, Sutjeska und Zelengora liegen ganz in der Nähe.",
+          "hu": "A tábor közvetlenül a Tara, Európa egyik legszebb és legtisztább folyója partján fekszik, érintetlen természet ölelésében — a Durmitor, a Sutjeska és a Zelengora is karnyújtásnyira van.",
+          "pl": "Baza leży nad samym brzegiem Tary, jednej z najpiękniejszych i najczystszych rzek Europy, wśród nietkniętej przyrody — Durmitor, Sutjeska i Zelengora są na wyciągnięcie ręki."
+        }
+      },
+      {
+        "icon": "heart",
+        "title": {
+          "sr": "Autentična iskustva",
+          "en": "Authentic experiences",
+          "de": "Authentische Erlebnisse",
+          "hu": "Hiteles élmények",
+          "pl": "Autentyczne przeżycia"
+        },
+        "text": {
+          "sr": "Jedinstveni pejzaži, nezaboravna uzbuđenja i domaća kuhinja — u porodičnoj atmosferi malog kampa, uz vodiče koji Taru poznaju kao svoj dom.",
+          "en": "Unique landscapes, unforgettable thrills and home cooking — in the family atmosphere of a small camp, with guides who know the Tara like their own home.",
+          "de": "Einzigartige Landschaften, unvergessliche Erlebnisse und hausgemachte Küche — in der familiären Atmosphäre eines kleinen Camps, mit Guides, die die Tara wie ihre Westentasche kennen.",
+          "hu": "Egyedülálló tájak, felejthetetlen izgalmak és házias konyha — egy kis tábor családias hangulatában, olyan vezetőkkel, akik úgy ismerik a Tarát, mint a saját otthonukat.",
+          "pl": "Niepowtarzalne krajobrazy, niezapomniane emocje i domowa kuchnia — w rodzinnej atmosferze kameralnej bazy, z przewodnikami, którzy znają Tarę jak własną kieszeń."
+        }
+      }
+    ],
+    "closing": {
+      "sr": "Vaša sljedeća velika avantura čeka na vas!",
+      "en": "Your next great adventure is waiting for you!",
+      "de": "Ihr nächstes großes Abenteuer wartet auf Sie!",
+      "hu": "A következő nagy kalandja már várja Önt!",
+      "pl": "Twoja następna wielka przygoda już czeka!"
+    }
+  },
+  "accommodation": {
+    "title": {
+      "sr": "Udoban smještaj",
+      "en": "Comfortable accommodation",
+      "de": "Gemütliche Unterkunft",
+      "hu": "Kényelmes szállás",
+      "pl": "Wygodne noclegi"
+    },
+    "paragraphs": [
+      {
+        "sr": "Naše sobe i apartmani pružaju udobnost i toplinu planinskog doma. Svaka jedinica je opremljena svim potrebnim sadržajima za ugodan boravak.",
+        "en": "Our rooms and apartments offer the comfort and warmth of a mountain home. Each unit has everything you need for a pleasant stay.",
+        "de": "Unsere Zimmer und Apartments bieten den Komfort und die Gemütlichkeit eines Berghauses. Jede Einheit ist mit allem ausgestattet, was Sie für einen angenehmen Aufenthalt brauchen.",
+        "hu": "Szobáink és apartmanjaink egy hegyi otthon kényelmét és melegségét nyújtják. Mindegyik fel van szerelve mindazzal, ami a kellemes pihenéshez szükséges.",
+        "pl": "Nasze pokoje i apartamenty zapewniają komfort i ciepło górskiego domu. Każdy z nich jest wyposażony we wszystko, czego potrzebujesz do udanego pobytu."
+      }
+    ],
+    "list": [
+      {
+        "sr": "Udobne sobe sa kupatilom",
+        "en": "Comfortable rooms with private bathroom",
+        "de": "Gemütliche Zimmer mit eigenem Bad",
+        "hu": "Kényelmes, saját fürdőszobás szobák",
+        "pl": "Wygodne pokoje z łazienką"
+      },
+      {
+        "sr": "Apartmani za porodice",
+        "en": "Family apartments",
+        "de": "Familienapartments",
+        "hu": "Családi apartmanok",
+        "pl": "Apartamenty rodzinne"
+      },
+      {
+        "sr": "Pogled na rijeku i šumu",
+        "en": "River and forest views",
+        "de": "Blick auf Fluss und Wald",
+        "hu": "Kilátás a folyóra és az erdőre",
+        "pl": "Widok na rzekę i las"
+      }
+    ],
+    "image": "rafting-tara-boats-resting",
+    "link": {
+      "page": "accommodation",
+      "label": {
+        "sr": "Pogledajte smještaj",
+        "en": "View accommodation",
+        "de": "Unterkünfte ansehen",
+        "hu": "Szállások megtekintése",
+        "pl": "Zobacz noclegi"
+      }
+    }
+  },
+  "food": {
+    "title": {
+      "sr": "Domaća kuhinja",
+      "en": "Home cooking",
+      "de": "Hausgemachte Küche",
+      "hu": "Házias konyha",
+      "pl": "Domowa kuchnia"
+    },
+    "paragraphs": [
+      {
+        "sr": "Uživajte u autentičnim specijalitetima tradicionalne bosanske kuhinje. Svi obroci se pripremaju od svježih, lokalnih namirnica.",
+        "en": "Enjoy authentic specialities of traditional Bosnian cuisine. All meals are prepared from fresh, local ingredients.",
+        "de": "Genießen Sie authentische Spezialitäten der traditionellen bosnischen Küche. Alle Mahlzeiten werden aus frischen, regionalen Zutaten zubereitet.",
+        "hu": "Kóstolja meg a hagyományos bosnyák konyha eredeti ízeit. Minden ételt friss, helyi alapanyagokból készítünk.",
+        "pl": "Spróbuj autentycznych specjałów tradycyjnej kuchni bośniackiej. Wszystkie posiłki przygotowujemy ze świeżych, lokalnych produktów."
+      },
+      {
+        "sr": "Od jutarnjeg doručka uz domaći kajmak i med, do večere sa roštiljem na otvorenoj terasi s pogledom na kanjon — svaki obrok je poseban doživljaj.",
+        "en": "From breakfast with homemade kajmak (clotted cream) and honey to a barbecue dinner on the open terrace overlooking the canyon — every meal is something special.",
+        "de": "Vom Frühstück mit hausgemachtem Kajmak (Rahmkäse) und Honig bis zum Grillabend auf der offenen Terrasse mit Blick auf die Schlucht — jede Mahlzeit ist ein besonderes Erlebnis.",
+        "hu": "A házi kajmakkal (tejszínes krémsajttal) és mézzel kínált reggelitől a kanyonra néző nyitott teraszon felszolgált grillvacsoráig minden étkezés különleges élmény.",
+        "pl": "Od śniadania z domowym kajmakiem (kremowym serem) i miodem po kolację z grilla na otwartym tarasie z widokiem na kanion — każdy posiłek to wyjątkowe przeżycie."
+      }
+    ],
+    "image": "food"
+  },
+  "testimonials": {
+    "title": {
+      "sr": "Šta kažu naši gosti",
+      "en": "What our guests say",
+      "de": "Das sagen unsere Gäste",
+      "hu": "Vendégeink mondták",
+      "pl": "Co mówią nasi goście"
+    },
+    "subtitle": {
+      "sr": "Iskustva naših zadovoljnih posjetilaca",
+      "en": "Experiences of our happy visitors",
+      "de": "Erfahrungen unserer zufriedenen Besucher",
+      "hu": "Elégedett vendégeink tapasztalatai",
+      "pl": "Opinie naszych zadowolonych gości"
+    }
+  }
+}

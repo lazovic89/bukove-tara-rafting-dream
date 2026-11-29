@@ -1,0 +1,20 @@
+{#-
+  gallery(g, muted=false)   g = { name, images: [image ids from src/_data/images.json] }
+  Photo grid; clicking a photo opens it in GLightbox. base.njk loads GLightbox on every page
+  whose JSON has a "gallery".
+-#}
+{%- from "components/section-heading.njk" import sectionHeading with context -%}
+
+{%- macro gallery(g, muted=false) -%}
+<section class="{{ 'bg-muted ' if muted }}py-16 lg:py-24">
+  <div class="container mx-auto px-4">
+    {{ sectionHeading(strings.gallery) }}
+    <div class="grid gap-4 grid-cols-2 md:grid-cols-3">
+      {%- for id in g.images %}
+      {%- set im = id | img %}
+      <div class="overflow-hidden rounded-lg shadow-lg"><a href="{{ im.src }}" class="glightbox" data-gallery="{{ g.name }}"><img src="{{ im.src }}" alt="{{ im.alt | t }}" class="hover-scale h-48 md:h-64 w-full object-cover" loading="lazy" /></a></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endmacro %}

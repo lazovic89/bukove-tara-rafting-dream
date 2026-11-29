@@ -1,0 +1,20 @@
+{#-
+  ctaBand()   blue "Book your adventure" band with phone, email and location.
+  Texts: strings.cta in src/_data/strings.json; contact details: site.json.
+-#}
+{%- from "components/icon.njk" import icon with context -%}
+
+{%- macro ctaBand() -%}
+<section class="bg-primary py-16 lg:py-24">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="mb-4 text-3xl font-bold text-primary-foreground md:text-4xl">{{ strings.cta.title | t }}</h2>
+    <p class="mx-auto mb-8 max-w-xl text-primary-foreground/80">{{ strings.cta.text | t }}</p>
+    <div class="mb-8 flex flex-col items-center justify-center gap-4 sm:flex-row text-primary-foreground/80">
+      <a href="tel:{{ site.phone.tel }}" class="flex items-center gap-2 hover:text-accent">{{ icon("phone") }}{{ site.phone.display }}</a>
+      <a href="mailto:{{ site.email }}" class="flex items-center gap-2 hover:text-accent">{{ icon("mail") }}{{ site.email }}</a>
+      <span class="flex items-center gap-2">{{ icon("map-pin") }}{{ strings.cta.location | t }}</span>
+    </div>
+    <a href="{{ 'contact' | pageUrl }}" class="btn-accent" style="padding:0.75rem 2.5rem">{{ strings.cta.button | t }}</a>
+  </div>
+</section>
+{%- endmacro %}

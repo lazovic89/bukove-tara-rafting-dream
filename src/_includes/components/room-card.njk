@@ -1,0 +1,12 @@
+{#-
+  roomCard(room)   one accommodation unit from src/_data/rooms.json
+  Amenity keys are looked up in src/_data/amenities.json; the price line uses strings.pricePerNight.
+-#}
+{%- macro roomCard(room) -%}
+{%- set im = room.image | img -%}
+<div class="card"><div class="mb-4 h-48 overflow-hidden rounded-lg"><img src="{{ im.src }}" alt="{{ im.alt | t }}" class="h-full w-full object-cover" loading="lazy" /></div><h3 class="mb-2 text-lg font-bold text-foreground">{{ room.name | t }}</h3><p class="mb-4 text-sm text-muted-foreground">{{ room.description | t }}</p><div class="mb-4 flex flex-wrap gap-2">
+  {%- for amenity in room.amenities -%}
+  <span class="flex items-center gap-1 rounded-full bg-muted px-3 py-1 text-xs text-muted-foreground">{{ amenities[amenity] | required('amenity "' + amenity + '" in src/_data/amenities.json') | t }}</span>
+  {%- endfor -%}
+</div><p class="mt-auto text-lg font-bold text-foreground">{{ strings.pricePerNight | t | fmt({ km: room.priceKM, eur: room.priceEUR }) }}</p><a href="{{ 'contact' | pageUrl }}" class="btn-accent mt-4">{{ strings.book | t }}</a></div>
+{%- endmacro %}

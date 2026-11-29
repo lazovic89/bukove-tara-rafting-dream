@@ -1,0 +1,151 @@
+{
+  "slug": {
+    "sr": "kanjoning-hrcavka.html",
+    "en": "canyoning-hrcavka.html",
+    "de": "canyoning-hrcavka.html",
+    "hu": "kanyonozas-hrcavka.html",
+    "pl": "canyoning-hrcavka.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Kanjoning Hrčavka: program i cijena — Bukovi Tare",
+      "en": "Canyoning Hrčavka: itinerary & price — Bukovi Tare",
+      "de": "Canyoning Hrčavka: Programm & Preis — Bukovi Tare",
+      "hu": "Kanyonozás – Hrčavka: program és ár — Bukovi Tare",
+      "pl": "Canyoning Hrčavka: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Dva dana: noćenje u kampu, pa vožnja kanjonom Drine do NP Sutjeska i oko 3 sata kanjoninga kroz kanjon Hrčavke uz vodiče i kompletnu opremu.",
+      "en": "Two days: a night at the camp, then a drive through the Drina canyon to Sutjeska National Park and about 3 hours of canyoning through the Hrčavka gorge with guides and full gear.",
+      "de": "Zwei Tage: Übernachtung im Camp, dann Fahrt durch die Drina-Schlucht in den Nationalpark Sutjeska und rund 3 Stunden Canyoning in der Hrčavka-Schlucht mit Guides und Ausrüstung.",
+      "hu": "Két nap: éjszaka a táborban, majd út a Drina-kanyonon át a Sutjeska Nemzeti Parkba, és kb. 3 óra kanyonozás a Hrčavka-szurdokban vezetőkkel, teljes felszereléssel.",
+      "pl": "Dwa dni: nocleg w bazie, potem przejazd kanionem Driny do Parku Narodowego Sutjeska i ok. 3 godziny canyoningu w wąwozie Hrčavki z przewodnikami i pełnym sprzętem."
+    }
+  },
+  "hero": {
+    "image": "Kanjoning-02"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "use": "arrivalWelcome"
+        },
+        {
+          "use": "settleIn"
+        },
+        {
+          "use": "dinnerGoulash"
+        },
+        {
+          "use": "nightBungalows"
+        }
+      ]
+    },
+    {
+      "steps": [
+        {
+          "sr": "Buđenje do 8:30 i jutarnja kafa; doručak (pršut, slanina, kobasica, jaja, sir, čaj…) do 9:30",
+          "en": "Wake-up by 8:30 and morning coffee; breakfast (prosciutto, bacon, sausage, eggs, cheese, tea…) until 9:30",
+          "de": "Wecken bis 8:30 Uhr und Morgenkaffee; Frühstück (Rohschinken, Speck, Wurst, Eier, Käse, Tee …) bis 9:30 Uhr",
+          "hu": "Ébresztő 8:30-ig és reggeli kávé; reggeli (pršut sonka, szalonna, kolbász, tojás, sajt, tea…) 9:30-ig",
+          "pl": "Pobudka do 8:30 i poranna kawa; śniadanie (pršut, boczek, kiełbasa, jajka, ser, herbata…) do 9:30"
+        },
+        {
+          "use": "collectGear"
+        },
+        {
+          "sr": "Našim vozilima krećemo prema Nacionalnom parku Sutjeska, gdje se nalazi kanjon Hrčavke",
+          "en": "Our vehicles take us to Sutjeska National Park, home to the Hrčavka gorge",
+          "de": "Mit unseren Fahrzeugen geht es in den Nationalpark Sutjeska zur Hrčavka-Schlucht",
+          "hu": "Járműveinkkel a Sutjeska Nemzeti Parkba indulunk, ahol a Hrčavka-szurdok található",
+          "pl": "Naszymi autami jedziemy do Parku Narodowego Sutjeska, gdzie znajduje się wąwóz Hrčavki"
+        },
+        {
+          "sr": "Vožnja kanjonom Drine uz pauze za fotografisanje, a zatim ulazimo u nacionalni park",
+          "en": "We drive through the Drina canyon with photo stops, then enter the national park",
+          "de": "Fahrt durch die Drina-Schlucht mit Fotostopps, dann in den Nationalpark",
+          "hu": "Utazás a Drina-kanyonon át fotószünetekkel, majd belépés a nemzeti parkba",
+          "pl": "Jazda kanionem Driny z przerwami na zdjęcia, a potem wjazd do parku narodowego"
+        },
+        {
+          "sr": "Oko 11:30 stižemo na start",
+          "en": "Around 11:30 we reach the starting point",
+          "de": "Gegen 11:30 Uhr erreichen wir den Startpunkt",
+          "hu": "11:30 körül érünk a kiindulópontra",
+          "pl": "Około 11:30 docieramy na start"
+        },
+        {
+          "use": "canyonBriefing"
+        },
+        {
+          "use": "canyonAdventure"
+        },
+        {
+          "sr": "Ručak nakon kanjoninga",
+          "en": "Lunch after the canyoning",
+          "de": "Mittagessen nach dem Canyoning",
+          "hu": "Ebéd a kanyonozás után",
+          "pl": "Obiad po canyoningu"
+        },
+        {
+          "sr": "Kraj programa oko 16:00 i povratak kući",
+          "en": "The programme ends around 16:00; time to head home",
+          "de": "Ende des Programms gegen 16:00 Uhr und Heimreise",
+          "hu": "A program 16:00 körül ér véget, hazaindulás",
+          "pl": "Koniec programu około 16:00 i powrót do domu"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "use": "canyoning"
+    },
+    {
+      "sr": "Transport do NP Sutjeska i kanjona Hrčavke",
+      "en": "Transport to Sutjeska National Park and the Hrčavka gorge",
+      "de": "Transport zum Nationalpark Sutjeska und zur Hrčavka-Schlucht",
+      "hu": "Szállítás a Sutjeska Nemzeti Parkba és a Hrčavka-szurdokhoz",
+      "pl": "Transport do Parku Narodowego Sutjeska i wąwozu Hrčavki"
+    },
+    {
+      "use": "oneNightBungalow"
+    },
+    {
+      "use": "gearCanyoning"
+    },
+    {
+      "use": "guides"
+    },
+    {
+      "use": "feesInsurance"
+    },
+    {
+      "use": "threeMeals"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringCanyoning"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "childDiscount"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "gallery": {
+    "name": "canyoning-hrcavka",
+    "images": [
+      "Kanjoning-02",
+      "kanjoning-hrcavka"
+    ]
+  }
+}

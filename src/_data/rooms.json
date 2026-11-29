@@ -1,0 +1,80 @@
+[
+  {
+    "id": "double",
+    "image": "tara-boat-and-swimmers",
+    "priceKM": 40,
+    "priceEUR": 20,
+    "name": {
+      "sr": "Dvokrevetna soba",
+      "en": "Double room",
+      "de": "Doppelzimmer",
+      "hu": "Kétágyas szoba",
+      "pl": "Pokój dwuosobowy"
+    },
+    "description": {
+      "sr": "Udobna soba sa bračnim krevetom ili dva odvojena ležaja, privatnim kupatilom i pogledom na šumu.",
+      "en": "A cosy room with a double bed or two single beds, a private bathroom and forest views.",
+      "de": "Gemütliches Zimmer mit Doppelbett oder zwei Einzelbetten, eigenem Bad und Blick in den Wald.",
+      "hu": "Kényelmes szoba franciaággyal vagy két külön ággyal, saját fürdőszobával és kilátással az erdőre.",
+      "pl": "Wygodny pokój z łóżkiem małżeńskim lub dwoma pojedynczymi, prywatną łazienką i widokiem na las."
+    },
+    "amenities": [
+      "bathroom",
+      "wifi",
+      "heating",
+      "terrace"
+    ]
+  },
+  {
+    "id": "triple",
+    "image": "rafting-tara-porodicno",
+    "priceKM": 55,
+    "priceEUR": 28,
+    "name": {
+      "sr": "Trokrevetna soba",
+      "en": "Triple room",
+      "de": "Dreibettzimmer",
+      "hu": "Háromágyas szoba",
+      "pl": "Pokój trzyosobowy"
+    },
+    "description": {
+      "sr": "Prostranija soba idealna za manje grupe ili porodice sa djecom.",
+      "en": "A more spacious room, ideal for small groups or families with children.",
+      "de": "Ein geräumigeres Zimmer, ideal für kleine Gruppen oder Familien mit Kindern.",
+      "hu": "Tágasabb szoba, ideális kisebb csoportoknak vagy gyermekes családoknak.",
+      "pl": "Przestronniejszy pokój, idealny dla małych grup lub rodzin z dziećmi."
+    },
+    "amenities": [
+      "bathroom",
+      "wifi",
+      "heating",
+      "balcony"
+    ]
+  },
+  {
+    "id": "apartment",
+    "image": "boat-on-tara-from-air-view",
+    "priceKM": 80,
+    "priceEUR": 41,
+    "name": {
+      "sr": "Apartman",
+      "en": "Apartment",
+      "de": "Apartment",
+      "hu": "Apartman",
+      "pl": "Apartament"
+    },
+    "description": {
+      "sr": "Kompletno opremljen apartman sa dnevnim boravkom, kuhinjom i odvojenom spavaćom sobom.",
+      "en": "A fully equipped apartment with a living room, kitchen and separate bedroom.",
+      "de": "Komplett ausgestattetes Apartment mit Wohnzimmer, Küche und separatem Schlafzimmer.",
+      "hu": "Teljesen felszerelt apartman nappalival, konyhával és külön hálószobával.",
+      "pl": "W pełni wyposażony apartament z salonem, kuchnią i osobną sypialnią."
+    },
+    "amenities": [
+      "kitchen",
+      "livingRoom",
+      "wifi",
+      "terraceView"
+    ]
+  }
+]

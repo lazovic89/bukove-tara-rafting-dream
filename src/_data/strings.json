@@ -1,0 +1,209 @@
+{
+  "book": {
+    "sr": "Rezervišite",
+    "en": "Book now",
+    "de": "Jetzt buchen",
+    "hu": "Foglalás",
+    "pl": "Zarezerwuj"
+  },
+  "details": {
+    "sr": "Detalji aranžmana",
+    "en": "View details",
+    "de": "Details ansehen",
+    "hu": "Részletek",
+    "pl": "Zobacz szczegóły"
+  },
+  "menu": {
+    "sr": "Menu",
+    "en": "Menu",
+    "de": "Menü",
+    "hu": "Menü",
+    "pl": "Menu"
+  },
+  "footerTagline": {
+    "sr": "Rafting kamp na rijeci Tari — nezaboravna avantura u srcu kanjona.",
+    "en": "Rafting camp on the Tara River — an unforgettable adventure in the heart of the canyon.",
+    "de": "Rafting-Camp an der Tara — ein unvergessliches Abenteuer im Herzen der Schlucht.",
+    "hu": "Raftingtábor a Tara folyón — felejthetetlen kaland a kanyon szívében.",
+    "pl": "Baza raftingowa nad Tarą — niezapomniana przygoda w sercu kanionu."
+  },
+  "quickLinks": {
+    "sr": "Brzi linkovi",
+    "en": "Quick links",
+    "de": "Schnellzugriff",
+    "hu": "Gyorslinkek",
+    "pl": "Szybkie linki"
+  },
+  "footerContact": {
+    "sr": "Kontakt",
+    "en": "Contact",
+    "de": "Kontakt",
+    "hu": "Kapcsolat",
+    "pl": "Kontakt"
+  },
+  "followUs": {
+    "sr": "Pratite nas",
+    "en": "Follow us",
+    "de": "Folgen Sie uns",
+    "hu": "Kövessen minket",
+    "pl": "Obserwuj nas"
+  },
+  "copyright": {
+    "sr": "© 2026 Bukovi Tare. Sva prava zadržana.",
+    "en": "© 2026 Bukovi Tare. All rights reserved.",
+    "de": "© 2026 Bukovi Tare. Alle Rechte vorbehalten.",
+    "hu": "© 2026 Bukovi Tare. Minden jog fenntartva.",
+    "pl": "© 2026 Bukovi Tare. Wszelkie prawa zastrzeżone."
+  },
+  "addressShort": {
+    "sr": "Hum bb, Foča, BiH",
+    "en": "Hum bb, Foča, Bosnia and Herzegovina",
+    "de": "Hum bb, Foča, Bosnien und Herzegowina",
+    "hu": "Hum bb, Foča, Bosznia-Hercegovina",
+    "pl": "Hum bb, Foča, Bośnia i Hercegowina"
+  },
+  "mostPopular": {
+    "sr": "Najpopularnije",
+    "en": "Most popular",
+    "de": "Am beliebtesten",
+    "hu": "Legnépszerűbb",
+    "pl": "Najczęściej wybierany"
+  },
+  "gallery": {
+    "sr": "Galerija",
+    "en": "Gallery",
+    "de": "Galerie",
+    "hu": "Galéria",
+    "pl": "Galeria"
+  },
+  "pricePerPerson": {
+    "sr": "€{price} / osobi",
+    "en": "€{price} / person",
+    "de": "{price} € / Person",
+    "hu": "{price} € / fő",
+    "pl": "{price} € / os."
+  },
+  "pricePerNight": {
+    "sr": "Od {km} KM / noć",
+    "en": "From {km} KM (≈ €{eur}) / night",
+    "de": "ab {km} KM (ca. {eur} €) / Nacht",
+    "hu": "{km} KM-tól (kb. {eur} €) / éj",
+    "pl": "od {km} KM (ok. {eur} €) / noc"
+  },
+  "price": {
+    "sr": "€{price}",
+    "en": "€{price}",
+    "de": "{price} €",
+    "hu": "{price} €",
+    "pl": "{price} €"
+  },
+  "cta": {
+    "title": {
+      "sr": "Rezervišite svoju avanturu",
+      "en": "Book your adventure",
+      "de": "Buchen Sie Ihr Abenteuer",
+      "hu": "Foglalja le kalandját",
+      "pl": "Zarezerwuj swoją przygodę"
+    },
+    "text": {
+      "sr": "Kontaktirajte nas za rezervaciju ili dodatne informacije. Dostupni smo putem telefona, emaila, Vibera ili WhatsAppa.",
+      "en": "Get in touch to book or for more information. You can reach us by phone, email, Viber or WhatsApp.",
+      "de": "Kontaktieren Sie uns für eine Buchung oder weitere Informationen. Sie erreichen uns per Telefon, E-Mail, Viber oder WhatsApp.",
+      "hu": "Foglalásért vagy további információért keressen minket bizalommal! Elérhetők vagyunk telefonon, e-mailben, Viberen és WhatsAppon.",
+      "pl": "Skontaktuj się z nami, aby zarezerwować pobyt lub uzyskać więcej informacji. Jesteśmy dostępni telefonicznie, mailowo, na Viberze i WhatsAppie."
+    },
+    "location": {
+      "sr": "Kanjon rijeke Tare",
+      "en": "Tara River Canyon",
+      "de": "Tara-Schlucht",
+      "hu": "Tara-kanyon",
+      "pl": "Kanion rzeki Tary"
+    },
+    "button": {
+      "sr": "Kontaktirajte nas",
+      "en": "Contact us",
+      "de": "Kontaktieren Sie uns",
+      "hu": "Lépjen kapcsolatba velünk",
+      "pl": "Skontaktuj się z nami"
+    }
+  },
+  "tourPage": {
+    "program": {
+      "sr": "Program aranžmana",
+      "en": "Itinerary",
+      "de": "Programm",
+      "hu": "Program",
+      "pl": "Program"
+    },
+    "day": {
+      "sr": "Dan {n}",
+      "en": "Day {n}",
+      "de": "Tag {n}",
+      "hu": "{n}. nap",
+      "pl": "Dzień {n}"
+    },
+    "perPerson": {
+      "sr": "Cijena po osobi",
+      "en": "Price per person",
+      "de": "Preis pro Person",
+      "hu": "Ár / fő",
+      "pl": "Cena za osobę"
+    },
+    "duration": {
+      "sr": "Trajanje",
+      "en": "Duration",
+      "de": "Dauer",
+      "hu": "Időtartam",
+      "pl": "Czas trwania"
+    },
+    "where": {
+      "sr": "Dionica / mjesto",
+      "en": "Distance / place",
+      "de": "Strecke / Ort",
+      "hu": "Táv / helyszín",
+      "pl": "Trasa / miejsce"
+    },
+    "questions": {
+      "sr": "Imate pitanje? Pozovite nas ili pišite na WhatsApp.",
+      "en": "Any questions? Call us or message us on WhatsApp.",
+      "de": "Fragen? Rufen Sie uns an oder schreiben Sie uns per WhatsApp.",
+      "hu": "Kérdése van? Hívjon minket, vagy írjon WhatsAppon.",
+      "pl": "Masz pytania? Zadzwoń lub napisz do nas na WhatsAppie."
+    },
+    "included": {
+      "sr": "U cijenu je uključeno",
+      "en": "Included in the price",
+      "de": "Im Preis inbegriffen",
+      "hu": "Az ár tartalmazza",
+      "pl": "Cena obejmuje"
+    },
+    "bring": {
+      "sr": "Šta ponijeti",
+      "en": "What to bring",
+      "de": "Was Sie mitbringen sollten",
+      "hu": "Mit hozzon magával",
+      "pl": "Co zabrać"
+    },
+    "goodToKnow": {
+      "sr": "Dobro je znati",
+      "en": "Good to know",
+      "de": "Gut zu wissen",
+      "hu": "Jó tudni",
+      "pl": "Warto wiedzieć"
+    },
+    "addons": {
+      "sr": "Uz doplatu, po želji",
+      "en": "Optional extras",
+      "de": "Optional gegen Aufpreis",
+      "hu": "Választható, felár ellenében",
+      "pl": "Opcjonalnie, za dopłatą"
+    },
+    "related": {
+      "sr": "Pogledajte i",
+      "en": "You might also like",
+      "de": "Das könnte Sie auch interessieren",
+      "hu": "Ez is érdekelheti",
+      "pl": "Zobacz też"
+    }
+  }
+}

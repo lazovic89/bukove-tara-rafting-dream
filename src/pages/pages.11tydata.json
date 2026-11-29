@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/base.njk",
+  "pagination": { "data": "languages", "size": 1, "alias": "lang" },
+  "permalink": "{{ pageKey | pageFile(lang) }}"
+}

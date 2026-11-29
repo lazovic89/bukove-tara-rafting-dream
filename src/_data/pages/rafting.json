@@ -1,0 +1,147 @@
+{
+  "slug": {
+    "sr": "rafting.html",
+    "en": "tara-rafting.html",
+    "de": "tara-rafting.html",
+    "hu": "tara-rafting.html",
+    "pl": "rafting-tara.html"
+  },
+  "nav": "Rafting",
+  "seo": {
+    "title": {
+      "sr": "Rafting na Tari — Bukovi Tare",
+      "en": "Tara River Rafting — Bukovi Tare",
+      "de": "Rafting auf der Tara — Bukovi Tare",
+      "hu": "Rafting a Tara folyón — Bukovi Tare",
+      "pl": "Rafting na Tarze — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Jednodnevne, dvodnevne i trodnevne rafting ture na rijeci Tari. Cijene, šta je uključeno i sigurnost.",
+      "en": "One-, two- and three-day rafting trips on the Tara River in Bosnia and Herzegovina. Prices, what's included and safety.",
+      "de": "Ein-, zwei- und dreitägige Rafting-Touren auf der Tara in Bosnien und Herzegowina. Preise, Leistungen und Sicherheit.",
+      "hu": "Egy-, két- és háromnapos raftingtúrák a Tara folyón, Bosznia-Hercegovinában. Árak, a csomagok tartalma és biztonság.",
+      "pl": "Jedno-, dwu- i trzydniowe spływy raftingowe na rzece Tarze w Bośni i Hercegowinie. Ceny, co zawiera oferta i bezpieczeństwo."
+    }
+  },
+  "hero": {
+    "image": "boat-in-tara-rapids",
+    "title": {
+      "sr": "Rafting Tarom",
+      "en": "Tara River Rafting",
+      "de": "Rafting auf der Tara",
+      "hu": "Rafting a Tarán",
+      "pl": "Rafting na Tarze"
+    },
+    "subtitle": {
+      "sr": "Spuštanje niz najdublji kanjon Evrope",
+      "en": "Down Europe's deepest canyon",
+      "de": "Durch die tiefste Schlucht Europas",
+      "hu": "Európa legmélyebb kanyonján át",
+      "pl": "Spływ najgłębszym kanionem Europy"
+    }
+  },
+  "intro": {
+    "title": {
+      "sr": "Rijeka Tara — „Suza Evrope\"",
+      "en": "The Tara River — “The Tear of Europe”",
+      "de": "Die Tara — „Träne Europas“",
+      "hu": "A Tara folyó — „Európa könnycseppje”",
+      "pl": "Rzeka Tara — „Łza Europy”"
+    },
+    "paragraphs": [
+      {
+        "sr": "Sa kanjonom dubokim 1.300 metara, rijeka Tara je pravo čudo prirode. Njene tirkizne vode, okružene netaknutim šumama i strmim liticama, pružaju rafting iskustvo koje ne možete doživjeti nigdje drugdje u Evropi.",
+        "en": "With a canyon up to 1,300 metres deep, the Tara is a true natural wonder. Its turquoise waters, framed by untouched forests and sheer cliffs, offer a rafting experience you won't find anywhere else in Europe.",
+        "de": "Mit ihrer bis zu 1.300 Meter tiefen Schlucht ist die Tara ein echtes Naturwunder. Ihr türkisfarbenes Wasser, umgeben von unberührten Wäldern und steilen Felswänden, bietet ein Rafting-Erlebnis, das Sie nirgendwo sonst in Europa finden.",
+        "hu": "Akár 1300 méter mély kanyonjával a Tara a természet igazi csodája. Türkizkék vize, amelyet érintetlen erdők és meredek sziklafalak öveznek, Európában páratlan raftingélményt kínál.",
+        "pl": "Kanion o głębokości do 1300 metrów sprawia, że Tara jest prawdziwym cudem natury. Jej turkusowe wody, otoczone dziewiczymi lasami i stromymi urwiskami, to rafting, jakiego nie przeżyjesz nigdzie indziej w Europie."
+      }
+    ],
+    "image": "djurdjevica-tara-bridge"
+  },
+  "tours": {
+    "title": {
+      "sr": "Naše ture",
+      "en": "Our tours",
+      "de": "Unsere Touren",
+      "hu": "Raftingtúráink",
+      "pl": "Nasze spływy"
+    },
+    "more": {
+      "sr": "Tražite nešto drugo? Kanjoning, foto safari i planinarenje",
+      "en": "Looking for something else? Canyoning, photo safaris and hiking",
+      "de": "Lieber etwas anderes? Canyoning, Fotosafaris und Wandern",
+      "hu": "Valami mást keres? Kanyonozás, fotószafari és túrázás",
+      "pl": "Szukasz czegoś innego? Canyoning, fotosafari i piesze wędrówki"
+    }
+  },
+  "included": {
+    "title": {
+      "sr": "Šta je uključeno?",
+      "en": "What's included?",
+      "de": "Was ist inklusive?",
+      "hu": "Mit tartalmaz az ár?",
+      "pl": "Co zawiera cena?"
+    },
+    "items": [
+      {
+        "sr": "Kompletna rafting oprema (čamac, veslo, prsluk, kaciga, neopren)",
+        "en": "Full rafting gear (raft, paddle, life jacket, helmet, wetsuit)",
+        "de": "Komplette Rafting-Ausrüstung (Boot, Paddel, Schwimmweste, Helm, Neoprenanzug)",
+        "hu": "Teljes raftingfelszerelés (csónak, evező, mentőmellény, sisak, neoprénruha)",
+        "pl": "Kompletny sprzęt raftingowy (ponton, wiosło, kamizelka ratunkowa, kask, pianka)"
+      },
+      {
+        "sr": "Licencirani rafting vodič",
+        "en": "Licensed rafting guide",
+        "de": "Lizenzierter Rafting-Guide",
+        "hu": "Engedéllyel rendelkező raftingvezető",
+        "pl": "Licencjonowany przewodnik raftingowy"
+      },
+      {
+        "sr": "Transport do startne tačke",
+        "en": "Transfer to the starting point",
+        "de": "Transfer zum Startpunkt",
+        "hu": "Transzfer a kiindulási pontig",
+        "pl": "Transport do miejsca startu"
+      },
+      {
+        "sr": "Takse i osiguranje učesnika",
+        "en": "Fees and participant insurance",
+        "de": "Gebühren und Teilnehmerversicherung",
+        "hu": "Illetékek és résztvevői biztosítás",
+        "pl": "Opłaty i ubezpieczenie uczestników"
+      }
+    ]
+  },
+  "safety": {
+    "title": {
+      "sr": "Sigurnost",
+      "en": "Safety",
+      "de": "Sicherheit",
+      "hu": "Biztonság",
+      "pl": "Bezpieczeństwo"
+    },
+    "text": {
+      "sr": "Sigurnost naših gostiju je na prvom mjestu. Svi vodiči su licencirani i imaju višegodišnje iskustvo. Koristimo kvalitetnu opremu koja se redovno provjerava i održava. Prije svake ture, gosti prolaze kratku obuku o sigurnosti na vodi.",
+      "en": "Our guests' safety always comes first. All our guides are licensed and have years of experience. We use high-quality equipment that is regularly inspected and maintained. Before every trip, guests receive a short briefing on safety on the water.",
+      "de": "Die Sicherheit unserer Gäste steht an erster Stelle. Alle Guides sind lizenziert und haben langjährige Erfahrung. Wir verwenden hochwertige Ausrüstung, die regelmäßig geprüft und gewartet wird. Vor jeder Tour erhalten die Gäste eine kurze Sicherheitseinweisung.",
+      "hu": "Vendégeink biztonsága mindennél fontosabb. Minden vezetőnk engedéllyel és többéves tapasztalattal rendelkezik. Minőségi felszerelést használunk, amelyet rendszeresen ellenőrzünk és karbantartunk. Minden túra előtt rövid vízbiztonsági oktatást tartunk.",
+      "pl": "Bezpieczeństwo naszych gości jest dla nas najważniejsze. Wszyscy przewodnicy mają licencje i wieloletnie doświadczenie. Korzystamy z wysokiej jakości sprzętu, który jest regularnie sprawdzany i serwisowany. Przed każdym spływem uczestnicy przechodzą krótkie szkolenie z bezpieczeństwa na wodzie."
+    }
+  },
+  "gallery": {
+    "name": "rafting",
+    "images": [
+      "rafting-tara-adrenaline-boat-in-rapids",
+      "tara-raft-crew",
+      "boat-in-tara-rapids",
+      "rafting-start-tara",
+      "tara-veslanje-u-brzacima",
+      "jump-from-rock-tara-rafting",
+      "rafting-tara-porodicno",
+      "rafting-tara-teambuilding",
+      "rafting-tara-view-from-boat"
+    ]
+  }
+}

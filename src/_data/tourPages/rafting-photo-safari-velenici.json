@@ -1,0 +1,164 @@
+{
+  "slug": {
+    "sr": "rafting-foto-safari-velenici.html",
+    "en": "rafting-photo-safari-velenici.html",
+    "de": "rafting-fotosafari-velenici.html",
+    "hu": "rafting-fotoszafari-velenici.html",
+    "pl": "rafting-fotosafari-velenici.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Rafting + foto safari Velenići: program i cijena — Bukovi Tare",
+      "en": "Rafting + photo safari Velenići: itinerary & price — Bukovi Tare",
+      "de": "Rafting + Fotosafari Velenići: Programm & Preis — Bukovi Tare",
+      "hu": "Rafting + fotószafari Velenići: program és ár — Bukovi Tare",
+      "pl": "Rafting + fotosafari Velenići: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Tri dana: džipom do ruba kanjona Tare i ergele arapskih konja u Velenićima, zip-line ili jahanje po želji, pa rafting Tarom. Šest obroka i noćenja uključeni.",
+      "en": "Three days: by jeep to the Tara canyon rim and the Arabian horse stud farm at Velenići, optional zip-line or riding, then rafting on the Tara. Six meals and nights included.",
+      "de": "Drei Tage: mit dem Jeep zum Rand der Tara-Schlucht und zum Araber-Gestüt in Velenići, optional Zipline oder Reiten, dann Rafting auf der Tara. Sechs Mahlzeiten inklusive.",
+      "hu": "Három nap: terepjáróval a Tara-kanyon peremére és a velenići arab ménesbe, választható zipline vagy lovaglás, majd rafting a Tarán. Hat étkezés és szállás az árban.",
+      "pl": "Trzy dni: jeepem na krawędź kanionu Tary i do stadniny koni arabskich w Velenići, opcjonalnie tyrolka lub jazda konna, potem rafting na Tarze. Sześć posiłków w cenie."
+    }
+  },
+  "hero": {
+    "image": "rafting-tara-view-from-boat"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "use": "arrival"
+        },
+        {
+          "use": "settleIn"
+        },
+        {
+          "use": "dinnerParty"
+        },
+        {
+          "use": "nightBungalows"
+        }
+      ]
+    },
+    {
+      "steps": [
+        {
+          "use": "breakfast930"
+        },
+        {
+          "use": "velenici"
+        },
+        {
+          "sr": "Odmor pored rijeke",
+          "en": "Relaxing by the river",
+          "de": "Entspannen am Fluss",
+          "hu": "Pihenés a folyóparton",
+          "pl": "Odpoczynek nad rzeką"
+        },
+        {
+          "sr": "Večera u 19:00, a zatim zabava uz muziku do kasno u noć",
+          "en": "Dinner at 19:00, followed by music and fun late into the night",
+          "de": "Abendessen um 19:00 Uhr, danach Musik und Unterhaltung bis spät in die Nacht",
+          "hu": "Vacsora 19:00-kor, utána zene és mulatság késő éjszakáig",
+          "pl": "Kolacja o 19:00, a potem zabawa przy muzyce do późnej nocy"
+        },
+        {
+          "use": "nightBungalows"
+        }
+      ]
+    },
+    {
+      "steps": [
+        {
+          "use": "raftingDay"
+        },
+        {
+          "use": "raftingLunch"
+        },
+        {
+          "use": "restAndHome"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "use": "raftingAndPhotoSafari"
+    },
+    {
+      "use": "twoNightsBungalow"
+    },
+    {
+      "use": "gearRafting"
+    },
+    {
+      "use": "leadersGuides"
+    },
+    {
+      "sr": "Transfer kombijem ili džipom u kanjon Tare",
+      "en": "Transfer by minibus or jeep into the Tara canyon",
+      "de": "Transfer mit Kleinbus oder Jeep in die Tara-Schlucht",
+      "hu": "Transzfer kisbusszal vagy terepjáróval a Tara-kanyonba",
+      "pl": "Transfer busem lub jeepem w kanion Tary"
+    },
+    {
+      "use": "sixMeals"
+    },
+    {
+      "use": "feesInsurance"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringRafting"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "notesRafting"
+    },
+    {
+      "use": "childDiscount"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "addons": [
+    {
+      "name": {
+        "sr": "Zip-line i via ferrata",
+        "en": "Zip-line and via ferrata",
+        "de": "Zipline und Klettersteig",
+        "hu": "Zipline és via ferrata",
+        "pl": "Tyrolka i via ferrata"
+      },
+      "price": 35
+    },
+    {
+      "name": {
+        "sr": "Jahanje (1 sat)",
+        "en": "Horse riding (1 hour)",
+        "de": "Reiten (1 Stunde)",
+        "hu": "Lovaglás (1 óra)",
+        "pl": "Jazda konna (1 godzina)"
+      },
+      "price": 20
+    }
+  ],
+  "gallery": {
+    "name": "rafting-photo-safari-velenici",
+    "images": [
+      "konjicki-klub-velenici",
+      "foto-safari-velenici",
+      "velenici-horse",
+      "rafting-tara-view-from-boat",
+      "boat-in-tara-rapids"
+    ]
+  }
+}

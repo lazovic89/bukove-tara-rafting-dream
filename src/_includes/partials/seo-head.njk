@@ -1,0 +1,30 @@
+{#-
+  SEO tags for the current page in the current language, generated from
+  src/_data/pages/<pageKey>.json (or tourPages/<tour id>.json) → "seo" (title, description, optional image / imageAlt).
+  og:image defaults to the page's hero image.
+-#}
+{%- set p = pageKey | page -%}
+{%- set title = p.seo.title | t -%}
+{%- set description = p.seo.description | t -%}
+{%- set ogImage = (p.seo.image or p.hero.image) | img -%}
+{%- set canonical = pageKey | pageUrl | absUrl -%}
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}" />
+<meta name="author" content="{{ site.author }}" />
+<link rel="canonical" href="{{ canonical }}" />
+{%- for code, language in languages %}{% for hreflang in language.hreflang %}
+<link rel="alternate" hreflang="{{ hreflang }}" href="{{ pageKey | pageUrl(code) | absUrl }}" />
+{%- endfor %}{% endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ pageKey | pageUrl(site.xDefault) | absUrl }}" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="{{ site.name }}" />
+<meta property="og:title" content="{{ title }}" />
+<meta property="og:description" content="{{ description }}" />
+<meta property="og:url" content="{{ canonical }}" />
+<meta property="og:locale" content="{{ languages[lang].locale }}" />
+<meta property="og:image" content="{{ ogImage.src | absUrl }}" />
+<meta property="og:image:alt" content="{{ (p.seo.imageAlt or p.seo.title) | t }}" />
+<meta name="twitter:card" content="summary_large_image" />
+{%- if pageKey == "home" %}
+<script type="application/ld+json">{{ lang | businessJsonLd | safe }}</script>
+{%- endif %}

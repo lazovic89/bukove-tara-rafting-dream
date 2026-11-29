@@ -1,0 +1,8 @@
+{#-
+  testimonialCard(item)   one entry of src/_data/testimonials.json: { quote, author, stars }
+-#}
+{%- from "components/icon.njk" import icon with context -%}
+
+{%- macro testimonialCard(item) -%}
+<div class="card"><div class="mb-3 flex gap-1 text-accent">{% for i in range(item.stars) %}{{ icon("star", filled=true) }}{% endfor %}</div><p class="mb-4 text-sm italic text-muted-foreground">{{ item.quote | t }}</p><p class="font-semibold text-foreground">{{ item.author | t }}</p></div>
+{%- endmacro %}

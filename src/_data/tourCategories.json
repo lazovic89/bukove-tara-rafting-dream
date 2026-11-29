@@ -1,0 +1,82 @@
+[
+  {
+    "id": "rafting",
+    "icon": "waves",
+    "page": "rafting",
+    "title": {
+      "sr": "Rafting Tarom",
+      "en": "Tara rafting",
+      "de": "Rafting auf der Tara",
+      "hu": "Rafting a Tarán",
+      "pl": "Rafting na Tarze"
+    },
+    "text": {
+      "sr": "Od jednodnevnog spusta s ručkom do 80 km kroz cijeli kanjon — i rafting u kombinaciji s foto safarijem.",
+      "en": "From a one-day run with lunch to 80 km through the entire canyon — plus rafting combined with a photo safari.",
+      "de": "Vom Tagesausflug mit Mittagessen bis zu 80 km durch die gesamte Schlucht — dazu Rafting kombiniert mit einer Fotosafari.",
+      "hu": "Az egynapos, ebéddel záruló túrától a teljes kanyonon át vezető 80 km-ig — és rafting fotószafarival kombinálva.",
+      "pl": "Od jednodniowego spływu z obiadem po 80 km przez cały kanion — oraz rafting połączony z fotosafari."
+    },
+    "linkLabel": {
+      "sr": "Više o raftingu na Tari",
+      "en": "More about Tara rafting",
+      "de": "Mehr über Rafting auf der Tara",
+      "hu": "Bővebben a Tara-raftingról",
+      "pl": "Więcej o raftingu na Tarze"
+    }
+  },
+  {
+    "id": "canyoning",
+    "icon": "droplets",
+    "title": {
+      "sr": "Kanjoning",
+      "en": "Canyoning",
+      "de": "Canyoning",
+      "hu": "Kanyonozás",
+      "pl": "Canyoning"
+    },
+    "text": {
+      "sr": "Prolazak kroz uske, divlje kanjone hodajući, plivajući i skačući u vodu — uz iskusne vodiče i kompletnu opremu.",
+      "en": "Make your way through narrow, wild gorges by walking, swimming and jumping into the water — with experienced guides and full equipment.",
+      "de": "Durch enge, wilde Schluchten — gehend, schwimmend und springend, mit erfahrenen Guides und kompletter Ausrüstung.",
+      "hu": "Szűk, vad szurdokokon át gyalogolva, úszva és vízbe ugrálva — tapasztalt vezetőkkel és teljes felszereléssel.",
+      "pl": "Przeprawa przez wąskie, dzikie wąwozy — pieszo, wpław i skokami do wody, z doświadczonymi przewodnikami i pełnym sprzętem."
+    }
+  },
+  {
+    "id": "photo-safari",
+    "icon": "camera",
+    "title": {
+      "sr": "Foto safari",
+      "en": "Photo safari",
+      "de": "Fotosafari",
+      "hu": "Fotószafari",
+      "pl": "Fotosafari"
+    },
+    "text": {
+      "sr": "Jednodnevni izleti džipom ili kombijem do najljepših vidikovaca, jezera i prašume u okolini. Foto safari možete spojiti i s raftingom u trodnevnom aranžmanu (vidi Rafting Tarom).",
+      "en": "Day trips by jeep or minibus to the finest viewpoints, lakes and primeval forest nearby. You can also combine a photo safari with rafting in a three-day package (see Tara rafting).",
+      "de": "Tagesausflüge mit Jeep oder Kleinbus zu den schönsten Aussichtspunkten, Seen und dem Urwald der Umgebung. Eine Fotosafari lässt sich auch mit Rafting zu einem dreitägigen Programm verbinden (siehe Rafting auf der Tara).",
+      "hu": "Egynapos kirándulások terepjáróval vagy kisbusszal a környék legszebb kilátóihoz, tavaihoz és őserdejéhez. A fotószafari egy háromnapos csomagban raftinggal is kombinálható (lásd: Rafting a Tarán).",
+      "pl": "Jednodniowe wycieczki jeepem lub busem do najpiękniejszych punktów widokowych, jezior i puszczy w okolicy. Fotosafari można też połączyć z raftingiem w trzydniowym pakiecie (zobacz Rafting na Tarze)."
+    }
+  },
+  {
+    "id": "hiking",
+    "icon": "mountain",
+    "title": {
+      "sr": "Planinarenje",
+      "en": "Hiking",
+      "de": "Wandern",
+      "hu": "Túrázás",
+      "pl": "Piesze wędrówki"
+    },
+    "text": {
+      "sr": "Planinarenje kroz Nacionalni park Sutjeska do Trnovačkog jezera — staza je zahtjevnija, pa je potrebna osnovna kondicija.",
+      "en": "A hike through Sutjeska National Park to Trnovačko Lake — the trail is fairly demanding, so a basic level of fitness is needed.",
+      "de": "Eine Wanderung durch den Nationalpark Sutjeska zum Trnovačko-See — der Weg ist recht anspruchsvoll, eine Grundkondition ist nötig.",
+      "hu": "Túra a Sutjeska Nemzeti Parkon át a Trnovačko-tóhoz — az ösvény meglehetősen megterhelő, ezért alapszintű erőnlét szükséges.",
+      "pl": "Wędrówka przez Park Narodowy Sutjeska nad Jezioro Trnovačko — szlak jest dość wymagający, więc potrzebna jest podstawowa kondycja."
+    }
+  }
+]

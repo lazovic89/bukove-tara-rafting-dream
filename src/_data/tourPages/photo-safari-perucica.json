@@ -1,0 +1,114 @@
+{
+  "slug": {
+    "sr": "foto-safari-perucica.html",
+    "en": "photo-safari-perucica.html",
+    "de": "fotosafari-perucica.html",
+    "hu": "fotoszafari-perucica.html",
+    "pl": "fotosafari-perucica.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Foto safari prašuma Perućica: program i cijena — Bukovi Tare",
+      "en": "Photo safari: Perućica forest: itinerary & price — Bukovi Tare",
+      "de": "Fotosafari: Urwald Perućica: Programm & Preis — Bukovi Tare",
+      "hu": "Fotószafari: Perućica őserdő: program és ár — Bukovi Tare",
+      "pl": "Fotosafari: puszcza Perućica: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Jednodnevni foto safari kroz NP Sutjeska: vidikovci nad prašumom Perućica i vodopadom Skakavac, Prijevor, katuni i Tjentište. Ulaznica, vodič i ručak uključeni.",
+      "en": "A one-day photo safari through Sutjeska National Park: viewpoints over the Perućica forest and Skakavac waterfall, Prijevor, katuns and Tjentište. Ticket, guide and lunch included.",
+      "de": "Eintägige Fotosafari im Nationalpark Sutjeska: Aussichtspunkte über dem Urwald Perućica und dem Wasserfall Skakavac, Prijevor und Tjentište. Eintritt, Guide und Mittagessen inklusive.",
+      "hu": "Egynapos fotószafari a Sutjeska Nemzeti Parkban: kilátók a Perućica őserdő és a Skakavac-vízesés felett, Prijevor és Tjentište. Belépő, vezető és ebéd az árban.",
+      "pl": "Jednodniowe fotosafari po Parku Narodowym Sutjeska: punkty widokowe nad puszczą Perućica i wodospadem Skakavac, Prijevor i Tjentište. Bilet, przewodnik i obiad w cenie."
+    }
+  },
+  "hero": {
+    "image": "perucica-vodopad-skakavac"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "use": "arrivalTjentiste"
+        },
+        {
+          "use": "meetGuide"
+        },
+        {
+          "sr": "Polazak prema Prijevoru, džipom ili kombijem",
+          "en": "Departure for Prijevor by jeep or minibus",
+          "de": "Abfahrt nach Prijevor mit Jeep oder Kleinbus",
+          "hu": "Indulás Prijevorra terepjáróval vagy kisbusszal",
+          "pl": "Wyjazd na Prijevor jeepem lub busem"
+        },
+        {
+          "sr": "Vidikovci Beškita i Dragoš sedlo nad prašumom Perućica, s veličanstvenim pogledom na vodopad Skakavac (72 m)",
+          "en": "The Beškita and Dragoš Sedlo viewpoints over the Perućica primeval forest, with a magnificent view of the 72 m Skakavac waterfall",
+          "de": "Die Aussichtspunkte Beškita und Dragoš Sedlo über dem Urwald Perućica mit großartigem Blick auf den 72 m hohen Wasserfall Skakavac",
+          "hu": "A Beškita és a Dragoš Sedlo kilátó a Perućica őserdő felett, lenyűgöző kilátással a 72 méteres Skakavac-vízesésre",
+          "pl": "Punkty widokowe Beškita i Dragoš Sedlo nad puszczą Perućica ze wspaniałym widokiem na 72-metrowy wodospad Skakavac"
+        },
+        {
+          "use": "prijevor"
+        },
+        {
+          "use": "herbWalk"
+        },
+        {
+          "use": "tjentiste"
+        },
+        {
+          "sr": "Oko 16:00 dolazak u seosko turističko domaćinstvo „Radović” i ručak — specijaliteti domaće i orijentalne kuhinje",
+          "en": "Around 16:00, arrival at the Radović rural guesthouse for lunch — local and Oriental-style specialities",
+          "de": "Gegen 16:00 Uhr Ankunft auf dem Bauernhof „Radović“ und Mittagessen — heimische und orientalische Spezialitäten",
+          "hu": "16:00 körül érkezés a „Radović” falusi vendégházba, ebéd — helyi és keleti különlegességek",
+          "pl": "Około 16:00 przyjazd do gospodarstwa agroturystycznego „Radović” i obiad — specjały kuchni regionalnej i orientalnej"
+        },
+        {
+          "use": "packHome"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "use": "sutjeskaTicket"
+    },
+    {
+      "use": "transferSutjeska"
+    },
+    {
+      "use": "perucicaVisit"
+    },
+    {
+      "use": "guides"
+    },
+    {
+      "use": "feesInsurance"
+    },
+    {
+      "use": "lunchOriental"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringNature"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "gallery": {
+    "name": "photo-safari-perucica",
+    "images": [
+      "perucica-vodopad",
+      "perucica-vodopad-skakavac",
+      "foto-safari-perucica"
+    ]
+  }
+}

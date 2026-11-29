@@ -4,61 +4,70 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Static HTML/CSS marketing website for Bukovi Tare rafting camp (taracamp.com). Serbian is the source language; English, German, Hungarian and Polish pages are generated from it. No backend — the repository root is deployed as-is to GitHub Pages.
+Marketing website for the Bukovi Tare rafting camp (taracamp.com), built with **Eleventy 3** (Nunjucks templates) and Tailwind 3. Five languages: Serbian (default, site root), English, German, Hungarian, Polish. No backend — the build output in `_site/` is a static site.
 
 ## Development
 
-All tooling lives in `_build/` (not published — Jekyll ignores `_` folders). One-time setup: `cd _build && npm install`.
+One-time setup in the repository root: `npm install`.
 
-- `npm run build` (in `_build/`) — **run after every change to a page.** Generates translated pages, refreshes the SEO `<head>` block and language switcher on all pages, writes `sitemap.xml` + `robots.txt`, and compiles `css/tailwind.css`. Output is deterministic (re-running changes nothing).
-- `npm run images` (in `_build/`) — resizes/recompresses JPEGs in `assets/` in place (long edge 1600px, hero 1920px). Run after adding new photos; already-optimized files are skipped.
+- `npm start` — dev server with live reload at http://localhost:8080
+- `npm run build` — builds the whole site into `_site/` (35 pages + 60 tour detail pages + 404, `sitemap.xml`, `robots.txt`, `css/tailwind.css`). Output is deterministic.
+- `npm run images` — resizes/recompresses JPEGs in `src/assets/` in place (long edge 1600px, hero 1920px). Run after adding new photos; already-optimized files are skipped.
 
-Preview by serving the repo root with any static server (absolute paths like `/css/...` in `404.html` need a server, not `file://`). Changes are live on GitHub Pages after pushing to `main`, including the generated files — commit them.
+`_site/` is generated and not committed. `old-site-images/` holds the originals downloaded from the old WordPress site (bukovitare.com); it is outside `src/` and not published — copy a photo into `src/assets/images/` to use it. Deployment: `.github/workflows/deploy.yml` builds on every push to the `main` branch (or a manual run) and publishes `_site/` to the `gh-pages` branch, which GitHub Pages serves. `CNAME` is copied from `src/`.
 
-**Deployment:** GitHub Pages with custom domain `taracamp.com` (configured via `CNAME`).
+## Structure
 
-## Architecture
+```
+eleventy.config.js   filters, passthrough copy, translation check, Tailwind compile
+lib/                 i18n.js (t, fmt, translation check) · urls.js (page URLs) · seo.js (JSON-LD) · tours.js (snippets, related tours, tour check)
+tailwind.config.cjs  Tailwind theme (HSL tokens); scans _site/**/*.html
+scripts/             optimize-images.js
+src/_data/           ALL CONTENT (JSON) — see below
+src/_includes/       layouts/base.njk · partials/ (gtm, seo-head, header, footer) · components/ (macros)
+src/pages/           one template per page, rendered once per language; tour.njk once per tour and language
+src/404.njk  src/sitemap.njk  src/robots.njk
+src/assets/ src/css/styles.css favicon.ico CNAME google…html   copied as-is
+```
 
-Six Serbian pages in the root share a common sticky header/footer and the same stylesheets:
+## Content (`src/_data/`)
 
-| File | Page |
+| File | Content |
 |---|---|
-| `index.html` | Home (hero, highlights, testimonials) |
-| `o-nama.html` | About the camp |
-| `rafting.html` | Rafting tours, pricing, safety, gallery |
-| `smjestaj.html` | Accommodation |
-| `aktivnosti.html` | Hiking and other activities, gallery |
-| `kontakt.html` | Phone/WhatsApp/Viber, address, Google Maps embed |
+| `site.json` | Business facts: URL, name, phone, email, address, GPS, map links, social links, Google tag id, nav order |
+| `languages.json` | Languages: label, name, folder (`dir`), OG locale, hreflang codes (`sr` also serves `bs`, `hr`) |
+| `strings.json` | Shared UI text (buttons, footer, price formats, CTA band) |
+| `images.json` | Image library: id → `{ src, alt }`. Content refers to images by id |
+| `icons.json` | SVG markup of each icon (used by the `icon` macro) |
+| `tours.json` | All arrangements (`category`, price, duration, distance or place, `featured`) — feeds the tour cards on the rafting page (category `rafting`) and the all-tours page, the detail pages and the JSON-LD offers |
+| `tourPages/<tour id>.json` | Detail page of each arrangement: `slug`, `seo`, `hero.image`, optional `intro`, `program` (list of days, each `{ steps: [...] }`; "Dan 1/Day 1…" headings appear when there are 2+ days), `included`, `bring`, `notes`, optional `addons` (`{ name, price }`), `gallery`. The build fails if a tour has no detail page or vice versa |
+| `tourSnippets.json` | Texts shared by several detail pages (the rafting day, Velenići trip, Sutjeska steps, included items, what-to-bring lists, notes, child discount…). Any list in a detail page may contain `{ "use": "<snippet>" }`; it is replaced by that snippet (one text or a list). Edit a snippet once and every tour using it changes |
+| `tourCategories.json` | Tour categories in display order (rafting, canyoning, photo-safari, hiking): title, `icon`, intro text, optional own `page`. Also shown as the activity links on the home page. The build fails if a tour has an unknown category |
+| `rooms.json`, `amenities.json` | Accommodation units and their amenity labels |
+| `testimonials.json` | Guest reviews |
+| `pages/<key>.json` | One per page (the home page's `packages.tours` lists the tour ids shown under "Izaberite savršen paket"): `slug` (file name per language), `nav` label, `seo` (title, description, optional image/imageAlt), then the page's section texts |
 
-`404.html` is a standalone multilingual page (absolute paths, `noindex`); it is not processed by the translation build.
+**Translations are inline:** any text is either a plain string (same in all languages, e.g. `"82 km"`, `"WhatsApp"`) or an object `{ "sr": …, "en": …, "de": …, "hu": …, "pl": … }`. The build fails and lists the file + JSON path of every translation object missing a language. Style notes: DE formal "Sie"; HU formal "Ön", no suffixes on "Bukovi Tare"; PL informal "ty", "baza raftingowa" = camp; prices EN "€55", DE/HU/PL "55 €". Serbian uses Latin script and Serbian page/nav naming ("Smještaj", "O nama").
 
-**Styling:** Two layers — `css/styles.css` defines HSL design tokens and custom component classes (`.btn-accent`, `.card`, `.lang-switch`, etc.); `css/tailwind.css` is **compiled** Tailwind 3 (config in `_build/tailwind.config.js`, same HSL color tokens). Do not reintroduce the Tailwind CDN. If you use a new Tailwind class, rebuild so it gets compiled in.
+Prices are numbers (`tours.json` `price`, `rooms.json` `priceKM`/`priceEUR`) formatted with per-language patterns in `strings.json` (`pricePerPerson`, `pricePerNight`). The JSON-LD `priceRange` is computed from them.
 
-**Color tokens (defined in `styles.css`):**
-- Primary: deep river blue `207 65% 31%`
-- Secondary: forest green `142 40% 35%`
-- Accent: orange/amber `30 90% 55%`
+## Templates
 
-**JavaScript:** Minimal — mobile hamburger menu toggle, closing the language dropdown, and GLightbox (self-hosted in `assets/vendor/glightbox/`, v3.3.0) for galleries.
+- Every page template in `src/pages/` only sets `pageKey`; `pages.11tydata.json` paginates it over `languages` (alias `lang`) and sets the permalink from the page's `slug`. URLs are unchanged from the old site (`/rafting.html`, `/de/tara-rafting.html`, `/en/` …) — keep `.html` names; they are indexed.
+- Filters: `| t` (text in the page language, or `| t("de")`), `| fmt({…})` (placeholders), `"rafting" | pageUrl` / `pageUrl("de")` (a tour id works too: `tour.id | pageUrl`), `pageKey | page` (page data from `pages/` or `tourPages/`), `| absUrl`, `"food" | img` (→ `{src, alt}`), `tours | where("category", "rafting")`, `list | expand` (resolves `{ use }` snippets), `tour | relatedTours`, `| required("…")`.
+- **Tour detail pages:** `src/pages/tour.njk` + `tour.11tydata.js` paginate over tours × languages (sets `tour`, `lang`, `pageKey` = tour id, `navKey` = menu item to highlight). Tour cards link to them ("Detalji aranžmana"); booking goes through the page's sidebar button → contact. Adding an arrangement: add it to `tours.json`, create `tourPages/<id>.json` (reuse snippets), register its images — nav, sitemap, JSON-LD and cards follow.
+- Components are Nunjucks macros in `src/_includes/components/`; import them **with context** (`{% from "components/tour-card.njk" import tourCard with context %}`), otherwise `t` has no language. Main ones: `pageHero`/`homeHero`, `splitSection` (text + photo; `{% call %}` for a custom text column), `sectionHeading` (optional `eyebrow` label), `tourCard` (`showCategory` for mixed lists), `videoEmbed` (YouTube poster + play button; the player loads from youtube-nocookie.com only on click), `roomCard`, `featureCard`, `iconList`, `gallery`, `ctaBand`, `icon`.
+- Adding a page: create `src/_data/pages/<key>.json` (slug, nav, seo, hero, …), `src/pages/<key>.njk` with `pageKey: <key>`, and add the key to `site.json` → `nav` (nav, footer and sitemap follow).
+- Images: put the file in `src/assets/images/`, register it in `images.json` with alt text in all languages, reference it by id. Hero images get `fetchpriority="high"`, all others `loading="lazy"`.
 
-**Images:** All in `assets/` (tour card photos in `assets/images/ture/`), lazy-loaded via `loading="lazy"`; page hero images use `fetchpriority="high"`. No images are hotlinked from other sites.
+**Styling:** `src/css/styles.css` holds the HSL design tokens and component classes (`.btn-accent`, `.card`, `.lang-switch`, …); `css/tailwind.css` is compiled after each build from the classes used in `_site`. Do not reintroduce the Tailwind CDN. Colors: primary river blue `207 65% 31%`, secondary forest green `142 40% 35%`, accent amber `30 90% 55%`.
 
-## Content Language
+**JavaScript:** minimal — mobile menu toggle (header partial), closing the language dropdown (base layout), GLightbox (self-hosted in `src/assets/vendor/glightbox/`, v3.3.0), loaded only on pages whose JSON has a `gallery`.
 
-Serbian (Latin script) is the source language and lives in the site root. Page names and navigation labels follow Serbian conventions (e.g., "Smještaj", "O nama"). Image `alt` texts are written in Serbian too.
+## SEO (generated — keep it intact)
 
-## Translations (EN / DE / HU / PL)
-
-Translated pages live in `en/`, `de/`, `hu/`, `pl/` with translated file names (e.g. `de/unterkunft.html`, `pl/noclegi.html`). They are **generated** — never edit them by hand.
-
-- `_build/translations.js` — dictionary: exact Serbian string → `{en, de, hu, pl}`. Covers text, `alt`, `title`, `<title>` and meta descriptions.
-- `_build/build.js` — page slugs per language (`PAGES`), strings kept as-is in every language (`KEEP`), business data for structured data (`BUSINESS`).
-- Workflow: edit a Serbian page → update/add the matching key in `translations.js` → `npm run build`. The build fails and lists any Serbian string without a translation, and warns about unused keys.
+`partials/seo-head.njk` writes, for every page and language: title, meta description, canonical, `hreflang` alternates for all languages (+ `bs`/`hr` → Serbian, `x-default` → English), Open Graph (`og:image` = the page's hero image unless `seo.image` is set) and Twitter card. Home pages also get schema.org JSON-LD (`LodgingBusiness`, built in `lib/seo.js` from `site.json`, `tours.json`, `rooms.json`). `sitemap.xml` (menu pages + tour detail pages, with `xhtml:link` alternates) and `robots.txt` are generated; `404.html` is `noindex`.
 
 ## Google tag (GTM-P29BR526)
 
-Injected by the build immediately after `<head>` on every generated page (`GOOGLE_TAG_ID` in `build.js`); `404.html` has a hand-copied copy. Never paste the tag into a Serbian page directly — the build fails if it finds one outside its generated block, to prevent duplicates.
-
-## SEO (generated by the build)
-
-Every page gets, between `<!-- i18n:head -->` markers: canonical URL, `hreflang` alternates (Serbian page also serves `bs`/`hr`; `x-default` → English), Open Graph (`og:image` = the page's hero image) and Twitter card tags. Home pages also get schema.org JSON-LD (`LodgingBusiness`: address Bastasi bb, Foča; GPS; phone; social profiles; tour offers with EUR prices). If prices, tours, address or social links change, update `BUSINESS` in `build.js` too.
+Lives only in `src/_includes/partials/gtm.njk` (id in `site.json`), included right after `<head>` by `base.njk` and `404.njk`. Never paste the tag anywhere else.

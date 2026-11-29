@@ -1,0 +1,35 @@
+---
+pageKey: activities
+---
+{#- Activities page. Content: src/_data/pages/activities.json -#}
+{%- set p = pages[pageKey] -%}
+{%- from "components/icon.njk" import icon with context -%}
+{%- from "components/hero.njk" import pageHero with context -%}
+{%- from "components/split-section.njk" import splitSection with context -%}
+{%- from "components/section-heading.njk" import sectionHeading with context -%}
+{%- from "components/feature-card.njk" import featureCard with context -%}
+{%- from "components/icon-list.njk" import iconList with context -%}
+{%- from "components/gallery.njk" import gallery with context %}
+
+{{ pageHero(p.hero) }}
+
+<section class="py-16 lg:py-24">
+  <div class="container mx-auto px-4">
+    {{ sectionHeading(p.offer.title) }}
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+      {%- for feature in p.offer.features %}
+      {{ featureCard(feature) }}
+      {%- endfor %}
+    </div>
+    <div class="mt-10 text-center">
+      <a href="{{ 'tours' | pageUrl }}" class="btn-outline-dark">{{ p.offer.link | t }} {{ icon("chevron-right") }}</a>
+    </div>
+  </div>
+</section>
+
+{% call splitSection(p.attractions, muted=true) %}
+      <h2 class="mb-6 text-3xl font-bold text-foreground">{{ p.attractions.title | t }}</h2>
+      {{ iconList(p.attractions.items, "mountain") }}
+{%- endcall %}
+
+{{ gallery(p.gallery) }}

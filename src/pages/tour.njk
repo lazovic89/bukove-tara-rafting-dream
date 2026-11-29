@@ -1,0 +1,107 @@
+{#- Detail page of one arrangement, rendered for every tour and every language (see tour.11tydata.js).
+    Content: tours.json (name, description, price, duration, distance), src/_data/tourPages/<tour id>.json
+    (hero image, intro, program, included, bring, notes, addons, gallery) and tourSnippets.json (shared texts,
+    pulled into any list with { "use": "<snippet>" }). -#}
+{%- set p = pageKey | page -%}
+{%- set category = (tourCategories | where("id", tour.category))[0] -%}
+{%- set categoryUrl = (category.page | pageUrl) if category.page else ('tours' | pageUrl) + '#' + category.id -%}
+{%- from "components/icon.njk" import icon with context -%}
+{%- from "components/hero.njk" import pageHero with context -%}
+{%- from "components/section-heading.njk" import sectionHeading with context -%}
+{%- from "components/tour-card.njk" import tourCard with context -%}
+{%- from "components/icon-list.njk" import iconList with context -%}
+{%- from "components/gallery.njk" import gallery with context -%}
+{%- from "components/cta-band.njk" import ctaBand with context %}
+
+{{ pageHero({ image: p.hero.image, title: tour.name, subtitle: category.title }) }}
+
+<section class="py-12 lg:py-20">
+  <div class="container mx-auto px-4">
+    <nav aria-label="breadcrumb" class="mb-8 flex flex-wrap items-center gap-1 text-sm text-muted-foreground">
+      <a href="{{ 'tours' | pageUrl }}" class="hover:text-primary">{{ pages.tours.nav | t }}</a>{{ icon("chevron-right") }}
+      <a href="{{ categoryUrl }}" class="hover:text-primary">{{ category.title | t }}</a>{{ icon("chevron-right") }}
+      <span class="text-foreground" aria-current="page">{{ tour.name | t }}</span>
+    </nav>
+    <div class="grid gap-10 lg:grid-cols-3">
+      <aside class="lg:order-2">
+        <div class="card lg:sticky lg:top-24">
+          <p class="text-sm text-muted-foreground">{{ strings.tourPage.perPerson | t }}</p>
+          <p class="mb-5 text-3xl font-bold text-foreground">{{ strings.price | t | fmt({ price: tour.price }) }}</p>
+          <dl class="mb-6 space-y-3 text-sm">
+            <div class="flex items-start gap-3"><span class="text-accent mt-0.5">{{ icon("clock") }}</span><div><dt class="text-muted-foreground">{{ strings.tourPage.duration | t }}</dt><dd class="font-medium text-foreground">{{ tour.duration | t }}</dd></div></div>
+            <div class="flex items-start gap-3"><span class="text-accent mt-0.5">{{ icon("map-pin") }}</span><div><dt class="text-muted-foreground">{{ strings.tourPage.where | t }}</dt><dd class="font-medium text-foreground">{{ tour.distance | t }}</dd></div></div>
+          </dl>
+          <a href="{{ 'contact' | pageUrl }}" class="btn-accent" style="width:100%">{{ strings.book | t }}</a>
+          <p class="mt-5 text-sm text-muted-foreground">{{ strings.tourPage.questions | t }}</p>
+          <div class="mt-3 space-y-2 text-sm">
+            <a href="tel:{{ site.phone.tel }}" class="flex items-center gap-2 text-foreground hover:text-primary">{{ icon("phone") }}{{ site.phone.display }}</a>
+            <a href="{{ site.whatsapp }}" class="flex items-center gap-2 text-foreground hover:text-primary" target="_blank" rel="noopener">{{ icon("message-circle") }}WhatsApp</a>
+          </div>
+        </div>
+      </aside>
+
+      <div class="lg:col-span-2 lg:order-1">
+        <h2 class="mb-4 text-3xl font-bold text-foreground">{{ strings.tourPage.program | t }}</h2>
+        <p class="mb-8 text-lg leading-relaxed text-muted-foreground">{{ (p.intro or tour.description) | t }}</p>
+        {%- for day in p.program %}
+        {%- if p.program.length > 1 %}
+        <h3 class="mb-4 text-xl font-bold text-primary">{{ strings.tourPage.day | t | fmt({ n: loop.index }) }}</h3>
+        {%- endif %}
+        <ol class="timeline{{ ' mb-10' if not loop.last }}">
+          {%- for step in day.steps | expand %}
+          <li>{{ step | t }}</li>
+          {%- endfor %}
+        </ol>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-muted py-16 lg:py-24">
+  <div class="container mx-auto grid gap-6 px-4 md:grid-cols-2">
+    <div class="card">
+      <h2 class="mb-6 flex items-center gap-3 text-2xl font-bold text-foreground"><span class="text-accent">{{ icon("check", cls="", size=26) }}</span>{{ strings.tourPage.included | t }}</h2>
+      {{ iconList(p.included | expand, "check") }}
+    </div>
+    <div class="card">
+      <h2 class="mb-6 flex items-center gap-3 text-2xl font-bold text-foreground"><span class="text-accent">{{ icon("backpack", cls="", size=26) }}</span>{{ strings.tourPage.bring | t }}</h2>
+      {{ iconList(p.bring | expand, "chevron-right") }}
+    </div>
+  </div>
+</section>
+
+<section class="py-16 lg:py-24">
+  <div class="container mx-auto max-w-4xl px-4">
+    <h2 class="mb-6 flex items-center gap-3 text-2xl font-bold text-foreground"><span class="text-accent">{{ icon("info", cls="", size=26) }}</span>{{ strings.tourPage.goodToKnow | t }}</h2>
+    {{ iconList(p.notes | expand, "info") }}
+    {%- if p.addons %}
+    <div class="card mt-8">
+      <h3 class="mb-4 flex items-center gap-2 text-lg font-bold text-foreground"><span class="text-accent">{{ icon("plus-circle") }}</span>{{ strings.tourPage.addons | t }}</h3>
+      <ul class="space-y-2">
+        {%- for addon in p.addons %}
+        <li class="flex items-baseline justify-between gap-4 text-muted-foreground"><span>{{ addon.name | t }}</span><span class="font-semibold text-foreground" style="white-space:nowrap">{{ strings.price | t | fmt({ price: addon.price }) }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endif %}
+  </div>
+</section>
+
+{{ gallery(p.gallery, muted=true) }}
+
+{%- set related = tour | relatedTours %}
+{%- if related.length %}
+<section class="py-16 lg:py-24">
+  <div class="container mx-auto px-4">
+    {{ sectionHeading(strings.tourPage.related) }}
+    <div class="flex flex-wrap justify-center gap-6">
+      {%- for other in related %}
+      {{ tourCard(other, cls="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]") }}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{{ ctaBand() }}

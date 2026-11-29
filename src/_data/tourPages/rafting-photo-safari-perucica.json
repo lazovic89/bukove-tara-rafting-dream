@@ -1,0 +1,163 @@
+{
+  "slug": {
+    "sr": "rafting-foto-safari-perucica.html",
+    "en": "rafting-photo-safari-perucica.html",
+    "de": "rafting-fotosafari-perucica.html",
+    "hu": "rafting-fotoszafari-perucica.html",
+    "pl": "rafting-fotosafari-perucica.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Rafting + foto safari Perućica: program i cijena — Bukovi Tare",
+      "en": "Rafting + photo safari Perućica: itinerary & price — Bukovi Tare",
+      "de": "Rafting + Fotosafari Perućica: Programm & Preis — Bukovi Tare",
+      "hu": "Rafting + fotószafari Perućica: program és ár — Bukovi Tare",
+      "pl": "Rafting + fotosafari Perućica: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Tri dana: foto safari kroz NP Sutjeska — prašuma Perućica, vodopad Skakavac, Prijevor i Tjentište — pa rafting Tarom. Šest obroka, noćenja i ulaznica uključeni.",
+      "en": "Three days: a photo safari through Sutjeska National Park — Perućica forest, Skakavac waterfall, Prijevor and Tjentište — then rafting on the Tara. Six meals included.",
+      "de": "Drei Tage: Fotosafari im Nationalpark Sutjeska — Urwald Perućica, Wasserfall Skakavac, Prijevor und Tjentište — dann Rafting auf der Tara. Sechs Mahlzeiten inklusive.",
+      "hu": "Három nap: fotószafari a Sutjeska Nemzeti Parkban — Perućica őserdő, Skakavac-vízesés, Prijevor, Tjentište —, majd rafting a Tarán. Hat étkezés az árban.",
+      "pl": "Trzy dni: fotosafari po Parku Narodowym Sutjeska — puszcza Perućica, wodospad Skakavac, Prijevor i Tjentište — potem rafting na Tarze. Sześć posiłków w cenie."
+    }
+  },
+  "hero": {
+    "image": "rafting-tara-adrenaline-boat-in-rapids"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "use": "arrival"
+        },
+        {
+          "use": "settleIn"
+        },
+        {
+          "use": "dinnerParty"
+        },
+        {
+          "use": "nightBungalows"
+        }
+      ]
+    },
+    {
+      "steps": [
+        {
+          "sr": "Jutarnja kafa i doručak do 9:00 — specijaliteti domaće kuhinje",
+          "en": "Morning coffee and breakfast until 9:00 — local specialities",
+          "de": "Morgenkaffee und Frühstück bis 9:00 Uhr mit regionalen Spezialitäten",
+          "hu": "Reggeli kávé és reggeli 9:00-ig helyi különlegességekkel",
+          "pl": "Poranna kawa i śniadanie do 9:00 — specjały kuchni regionalnej"
+        },
+        {
+          "sr": "Polazak u 10:00 prema Nacionalnom parku Sutjeska, džipom ili kombijem (1,5–2 sata vožnje)",
+          "en": "Departure at 10:00 for Sutjeska National Park by jeep or minibus (a 1.5–2 hour drive)",
+          "de": "Abfahrt um 10:00 Uhr in den Nationalpark Sutjeska mit Jeep oder Kleinbus (1,5–2 Stunden Fahrt)",
+          "hu": "Indulás 10:00-kor a Sutjeska Nemzeti Parkba terepjáróval vagy kisbusszal (1,5–2 óra út)",
+          "pl": "Wyjazd o 10:00 do Parku Narodowego Sutjeska jeepem lub busem (1,5–2 godziny jazdy)"
+        },
+        {
+          "use": "perucicaViewpoint"
+        },
+        {
+          "use": "prijevor"
+        },
+        {
+          "use": "herbWalk"
+        },
+        {
+          "use": "packedLunch"
+        },
+        {
+          "use": "tjentiste"
+        },
+        {
+          "sr": "Povratak u kamp oko 19:00, večera i druženje do kasno u noć",
+          "en": "Back at the camp around 19:00, dinner and good company late into the night",
+          "de": "Gegen 19:00 Uhr zurück im Camp, Abendessen und geselliges Beisammensein bis spät in die Nacht",
+          "hu": "19:00 körül vissza a táborba, vacsora és beszélgetés késő éjszakáig",
+          "pl": "Około 19:00 powrót do bazy, kolacja i wspólne biesiadowanie do późnej nocy"
+        },
+        {
+          "use": "nightBungalows"
+        }
+      ]
+    },
+    {
+      "steps": [
+        {
+          "use": "raftingDay"
+        },
+        {
+          "use": "raftingLunch"
+        },
+        {
+          "use": "restAndHome"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "use": "raftingAndPhotoSafari"
+    },
+    {
+      "use": "twoNightsBungalow"
+    },
+    {
+      "use": "gearRafting"
+    },
+    {
+      "use": "leadersGuides"
+    },
+    {
+      "use": "transferStart"
+    },
+    {
+      "use": "transferSutjeska"
+    },
+    {
+      "sr": "Posjeta NP Sutjeska: vidikovac i prašuma Perućica",
+      "en": "Visit to Sutjeska National Park: the viewpoint and the Perućica primeval forest",
+      "de": "Besuch des Nationalparks Sutjeska: Aussichtspunkt und Urwald Perućica",
+      "hu": "Látogatás a Sutjeska Nemzeti Parkban: kilátó és a Perućica őserdő",
+      "pl": "Wizyta w Parku Narodowym Sutjeska: punkt widokowy i puszcza Perućica"
+    },
+    {
+      "use": "sixMeals"
+    },
+    {
+      "use": "feesInsurance"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringRafting"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "notesRafting"
+    },
+    {
+      "use": "childDiscount"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "gallery": {
+    "name": "rafting-photo-safari-perucica",
+    "images": [
+      "perucica-vodopad-skakavac",
+      "foto-safari-perucica",
+      "perucica-vodopad",
+      "rafting-tara-adrenaline-boat-in-rapids"
+    ]
+  }
+}

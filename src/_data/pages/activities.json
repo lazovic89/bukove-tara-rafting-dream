@@ -1,0 +1,196 @@
+{
+  "slug": {
+    "sr": "aktivnosti.html",
+    "en": "activities.html",
+    "de": "aktivitaeten.html",
+    "hu": "programok.html",
+    "pl": "atrakcje.html"
+  },
+  "nav": {
+    "sr": "Aktivnosti",
+    "en": "Activities",
+    "de": "Aktivitäten",
+    "hu": "Programok",
+    "pl": "Atrakcje"
+  },
+  "seo": {
+    "title": {
+      "sr": "Aktivnosti — Bukovi Tare",
+      "en": "Hiking and Activities at the Tara Canyon — Bukovi Tare",
+      "de": "Wandern und Aktivitäten an der Tara-Schlucht — Bukovi Tare",
+      "hu": "Túrázás és programok a Tara-kanyonban — Bukovi Tare",
+      "pl": "Wędrówki i atrakcje w kanionie Tary — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Planinarenje, šetnje prirodom, vodopadi i vidikovci u kanjonu Tare.",
+      "en": "Hiking, nature walks, waterfalls and viewpoints in the Tara River canyon.",
+      "de": "Wandern, Naturspaziergänge, Wasserfälle und Aussichtspunkte in der Tara-Schlucht.",
+      "hu": "Túrázás, séták a természetben, vízesések és kilátók a Tara-kanyonban.",
+      "pl": "Piesze wędrówki, spacery, wodospady i punkty widokowe w kanionie Tary."
+    }
+  },
+  "hero": {
+    "image": "hiking",
+    "title": {
+      "sr": "Aktivnosti",
+      "en": "Activities",
+      "de": "Aktivitäten",
+      "hu": "Programok",
+      "pl": "Atrakcje"
+    },
+    "subtitle": {
+      "sr": "Planinarenje, priroda i istraživanje",
+      "en": "Hiking, nature and exploration",
+      "de": "Wandern, Natur und Entdeckungen",
+      "hu": "Túrázás, természet és felfedezés",
+      "pl": "Wędrówki, przyroda i odkrywanie"
+    }
+  },
+  "offer": {
+    "title": {
+      "sr": "Šta vas čeka",
+      "en": "What awaits you",
+      "de": "Was Sie erwartet",
+      "hu": "Mi vár Önre",
+      "pl": "Co cię czeka"
+    },
+    "features": [
+      {
+        "icon": "mountain",
+        "title": {
+          "sr": "Planinarenje",
+          "en": "Hiking",
+          "de": "Wandern",
+          "hu": "Túrázás",
+          "pl": "Piesze wędrówki"
+        },
+        "text": {
+          "sr": "Istražite prekrasne planinske staze kroz netaknute šume i livade sa spektakularnim pogledima na kanjon Tare.",
+          "en": "Explore beautiful mountain trails through untouched forests and meadows with spectacular views over the Tara canyon.",
+          "de": "Erkunden Sie herrliche Bergpfade durch unberührte Wälder und Wiesen mit spektakulären Ausblicken auf die Tara-Schlucht.",
+          "hu": "Fedezze fel az érintetlen erdőkön és réteken át vezető hegyi ösvényeket, lélegzetelállító kilátással a Tara-kanyonra.",
+          "pl": "Odkryj piękne górskie szlaki wiodące przez dziewicze lasy i łąki, ze spektakularnymi widokami na kanion Tary."
+        }
+      },
+      {
+        "icon": "tree",
+        "title": {
+          "sr": "Šetnje prirodom",
+          "en": "Nature walks",
+          "de": "Naturspaziergänge",
+          "hu": "Séták a természetben",
+          "pl": "Spacery na łonie natury"
+        },
+        "text": {
+          "sr": "Kratke šetnje pogodne za sve uzraste — otkrijte bogatstvo flore i faune ovog UNESCO zaštićenog područja.",
+          "en": "Short walks suitable for all ages — discover the rich flora and fauna of this UNESCO-protected area.",
+          "de": "Kurze Spaziergänge für Jung und Alt — entdecken Sie die reiche Tier- und Pflanzenwelt dieses UNESCO-Schutzgebiets.",
+          "hu": "Rövid, minden korosztálynak való séták — ismerje meg ennek az UNESCO által védett területnek gazdag növény- és állatvilágát.",
+          "pl": "Krótkie spacery dla osób w każdym wieku — odkryj bogactwo flory i fauny tego chronionego przez UNESCO obszaru."
+        }
+      },
+      {
+        "icon": "droplets",
+        "title": {
+          "sr": "Vodopadi",
+          "en": "Waterfalls",
+          "de": "Wasserfälle",
+          "hu": "Vízesések",
+          "pl": "Wodospady"
+        },
+        "text": {
+          "sr": "Posjetite skrivene vodopade u kanjonu — prirodna čuda do kojih vode slikovite staze kroz šumu.",
+          "en": "Visit hidden waterfalls in the canyon — natural wonders reached by scenic forest paths.",
+          "de": "Besuchen Sie versteckte Wasserfälle in der Schlucht — Naturwunder, zu denen malerische Waldwege führen.",
+          "hu": "Látogasson el a kanyon rejtett vízeséseihez — festői erdei ösvények vezetnek ezekhez a természeti csodákhoz.",
+          "pl": "Odwiedź ukryte wodospady w kanionie — cuda natury, do których prowadzą malownicze leśne ścieżki."
+        }
+      },
+      {
+        "icon": "eye",
+        "title": {
+          "sr": "Vidikovci",
+          "en": "Viewpoints",
+          "de": "Aussichtspunkte",
+          "hu": "Kilátók",
+          "pl": "Punkty widokowe"
+        },
+        "text": {
+          "sr": "Uživajte u panoramskim pogledima sa vidikovaca iznad kanjona — savršena prilika za fotografije.",
+          "en": "Take in panoramic views from lookouts above the canyon — a perfect photo opportunity.",
+          "de": "Genießen Sie das Panorama von den Aussichtspunkten über der Schlucht — perfekt für Fotos.",
+          "hu": "Gyönyörködjön a kanyon fölötti kilátók panorámájában — tökéletes alkalom a fotózásra.",
+          "pl": "Podziwiaj panoramę z punktów widokowych nad kanionem — idealne miejsce na zdjęcia."
+        }
+      }
+    ],
+    "link": {
+      "sr": "Pogledajte sve organizovane ture",
+      "en": "See all guided tours",
+      "de": "Alle geführten Touren ansehen",
+      "hu": "Az összes szervezett túra",
+      "pl": "Zobacz wszystkie wycieczki z przewodnikiem"
+    }
+  },
+  "attractions": {
+    "title": {
+      "sr": "Okolne atrakcije",
+      "en": "Nearby attractions",
+      "de": "Sehenswürdigkeiten in der Umgebung",
+      "hu": "Látnivalók a környéken",
+      "pl": "Atrakcje w okolicy"
+    },
+    "items": [
+      {
+        "sr": "Kanjon rijeke Tare — najdublji kanjon Evrope (1.300m)",
+        "en": "Tara River Canyon — Europe's deepest canyon (1,300 m)",
+        "de": "Tara-Schlucht — die tiefste Schlucht Europas (1.300 m)",
+        "hu": "Tara-kanyon — Európa legmélyebb kanyonja (1300 m)",
+        "pl": "Kanion rzeki Tary — najgłębszy kanion Europy (1300 m)"
+      },
+      {
+        "sr": "Most Đurđevića Tara — ikonični most iz 1940. godine",
+        "en": "Đurđevića Tara Bridge — an iconic bridge built in 1940",
+        "de": "Đurđevića-Tara-Brücke — die berühmte Brücke von 1940",
+        "hu": "Đurđevića Tara-híd — az 1940-ben épült ikonikus híd",
+        "pl": "Most Đurđevića Tara — słynny most z 1940 roku"
+      },
+      {
+        "sr": "Nacionalni park Durmitor (UNESCO)",
+        "en": "Durmitor National Park (UNESCO)",
+        "de": "Nationalpark Durmitor (UNESCO)",
+        "hu": "Durmitor Nemzeti Park (UNESCO)",
+        "pl": "Park Narodowy Durmitor (UNESCO)"
+      },
+      {
+        "sr": "Crno jezero — \"Oči Gore\"",
+        "en": "Black Lake — “Eyes of the Mountain”",
+        "de": "Schwarzer See — „Augen des Berges“",
+        "hu": "Fekete-tó — „a hegy szeme”",
+        "pl": "Czarne Jezioro — „Oczy Góry”"
+      },
+      {
+        "sr": "Prašuma Perućica — jedna od posljednjih prašuma Evrope",
+        "en": "Perućica — one of Europe's last primeval forests",
+        "de": "Urwald Perućica — einer der letzten Urwälder Europas",
+        "hu": "Perućica őserdő — Európa egyik utolsó őserdeje",
+        "pl": "Puszcza Perućica — jeden z ostatnich lasów pierwotnych Europy"
+      }
+    ],
+    "image": "pogled-na-trnovacko-jezero"
+  },
+  "gallery": {
+    "name": "aktivnosti",
+    "images": [
+      "prijevor-hiking-view-point-sunfall",
+      "djurdjevica-tara-bridge",
+      "durmitor-national-park-bench",
+      "orlovacko-jezero-zelengora",
+      "perucica-vodopad",
+      "tara-waterfall",
+      "Canyoning-03",
+      "velenici-horse",
+      "trnovacko-jezero-jesen"
+    ]
+  }
+}

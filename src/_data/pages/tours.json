@@ -1,0 +1,133 @@
+{
+  "slug": {
+    "sr": "sve-ture.html",
+    "en": "all-tours.html",
+    "de": "alle-touren.html",
+    "hu": "osszes-tura.html",
+    "pl": "oferta.html"
+  },
+  "nav": {
+    "sr": "Sve ture",
+    "en": "All tours",
+    "de": "Alle Touren",
+    "hu": "Összes túra",
+    "pl": "Oferta"
+  },
+  "seo": {
+    "title": {
+      "sr": "Sve ture: rafting, kanjoning, foto safari i planinarenje — Bukovi Tare",
+      "en": "All Tours: Rafting, Canyoning, Photo Safari and Hiking — Bukovi Tare",
+      "de": "Alle Touren: Rafting, Canyoning, Fotosafari und Wandern — Bukovi Tare",
+      "hu": "Összes túra: rafting, kanyonozás, fotószafari és túrázás — Bukovi Tare",
+      "pl": "Wszystkie wycieczki: rafting, canyoning, fotosafari i wędrówki — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Svi aranžmani kampa Bukovi Tare na jednom mjestu: rafting Tarom, kanjoning Nevidio i Hrčavka, foto safari Perućica, Velenići i Zelengora, planinarenje do Trnovačkog jezera. Cijene i trajanje.",
+      "en": "All Bukovi Tare packages in one place: Tara rafting, Nevidio and Hrčavka canyoning, photo safaris to Perućica, Velenići and Zelengora, and a hike to Trnovačko Lake. Prices and durations.",
+      "de": "Alle Angebote von Bukovi Tare auf einen Blick: Rafting auf der Tara, Canyoning in Nevidio und Hrčavka, Fotosafaris nach Perućica, Velenići und auf die Zelengora sowie eine Wanderung zum Trnovačko-See. Preise und Dauer.",
+      "hu": "A Bukovi Tare összes programja egy helyen: rafting a Tarán, kanyonozás a Nevidióban és a Hrčavkán, fotószafari Perućicába, Velenićibe és a Zelengorára, valamint túra a Trnovačko-tóhoz. Árak és időtartam.",
+      "pl": "Wszystkie oferty bazy Bukovi Tare w jednym miejscu: rafting na Tarze, canyoning w Nevidio i Hrčavce, fotosafari do Perućicy, Velenići i na Zelengorę oraz wędrówka nad Jezioro Trnovačko. Ceny i czas trwania."
+    }
+  },
+  "hero": {
+    "image": "hero-bukovi-tare",
+    "title": {
+      "sr": "Sve ture",
+      "en": "All tours",
+      "de": "Alle Touren",
+      "hu": "Összes túra",
+      "pl": "Wszystkie wycieczki"
+    },
+    "subtitle": {
+      "sr": "Rafting, kanjoning, foto safari i planinarenje",
+      "en": "Rafting, canyoning, photo safaris and hiking",
+      "de": "Rafting, Canyoning, Fotosafaris und Wandern",
+      "hu": "Rafting, kanyonozás, fotószafari és túrázás",
+      "pl": "Rafting, canyoning, fotosafari i piesze wędrówki"
+    }
+  },
+  "intro": {
+    "title": {
+      "sr": "Izaberite svoju avanturu",
+      "en": "Choose your adventure",
+      "de": "Wählen Sie Ihr Abenteuer",
+      "hu": "Válassza ki a kalandját",
+      "pl": "Wybierz swoją przygodę"
+    },
+    "text": {
+      "sr": "Rafting na Tari je naša specijalnost, ali iz kampa organizujemo i kanjoning, foto safari i planinarenje po nacionalnim parkovima u okolini. Sve cijene su po osobi.",
+      "en": "Rafting on the Tara is our speciality, but from the camp we also run canyoning, photo safaris and hikes in the national parks nearby. All prices are per person.",
+      "de": "Rafting auf der Tara ist unsere Spezialität, doch vom Camp aus organisieren wir auch Canyoning, Fotosafaris und Wanderungen in den nahen Nationalparks. Alle Preise verstehen sich pro Person.",
+      "hu": "A Tara-rafting a specialitásunk, de a táborból kanyonozást, fotószafarit és túrákat is szervezünk a közeli nemzeti parkokba. Minden ár személyenként értendő.",
+      "pl": "Rafting na Tarze to nasza specjalność, ale z bazy organizujemy też canyoning, fotosafari i wędrówki po pobliskich parkach narodowych. Wszystkie ceny są za osobę."
+    }
+  },
+  "goodToKnow": {
+    "title": {
+      "sr": "Dobro je znati",
+      "en": "Good to know",
+      "de": "Gut zu wissen",
+      "hu": "Jó tudni",
+      "pl": "Warto wiedzieć"
+    },
+    "items": [
+      {
+        "sr": "Rezervacija se potvrđuje akontacijom od 30%, a ostatak se plaća prije početka aranžmana.",
+        "en": "Bookings are confirmed with a 30% deposit; the rest is paid before the trip starts.",
+        "de": "Die Buchung wird mit einer Anzahlung von 30 % bestätigt, der Rest ist vor Beginn des Programms fällig.",
+        "hu": "A foglalás 30% előleggel válik érvényessé, a fennmaradó összeget a program kezdete előtt kell kifizetni.",
+        "pl": "Rezerwację potwierdza zaliczka 30%, resztę płaci się przed rozpoczęciem wycieczki."
+      },
+      {
+        "sr": "Djeca do 12 godina imaju 30% popusta na višednevne aranžmane.",
+        "en": "Children under 12 get 30% off multi-day packages.",
+        "de": "Kinder unter 12 Jahren erhalten 30 % Rabatt auf mehrtägige Programme.",
+        "hu": "12 év alatti gyermekeknek 30% kedvezmény jár a többnapos programokra.",
+        "pl": "Dzieci do 12 lat mają 30% zniżki na wycieczki kilkudniowe."
+      },
+      {
+        "sr": "U Velenićima možete dodatno izabrati zip-line s via ferratom (€35) ili jahanje konja (€20 po satu).",
+        "en": "In Velenići you can add a zip line with via ferrata (€35) or horse riding (€20 per hour).",
+        "de": "In Velenići können Sie zusätzlich Zipline mit Klettersteig (35 €) oder Reiten (20 € pro Stunde) buchen.",
+        "hu": "Velenićiben külön díjért zip-line via ferratával (35 €) vagy lovaglás (óránként 20 €) is választható.",
+        "pl": "W Velenići można dodatkowo wybrać tyrolkę z via ferratą (35 €) lub jazdę konną (20 € za godzinę)."
+      },
+      {
+        "sr": "Vegetarijanski obrok ili jelovnik bez određenih namirnica javite unaprijed.",
+        "en": "Let us know in advance if you need vegetarian meals or have other dietary requirements.",
+        "de": "Vegetarische Mahlzeiten oder besondere Ernährungswünsche teilen Sie uns bitte im Voraus mit.",
+        "hu": "Vegetáriánus étkezést vagy egyéb étkezési igényt kérjük, előre jelezze.",
+        "pl": "Jeśli potrzebujesz posiłków wegetariańskich lub masz inne wymagania dietetyczne, daj nam znać wcześniej."
+      },
+      {
+        "sr": "Ponesite lična dokumenta, sportsku odjeću i obuću, peškir, kremu za sunčanje i kupaći kostim.",
+        "en": "Bring ID, sportswear and shoes, a towel, sunscreen and a swimsuit.",
+        "de": "Bitte mitbringen: Ausweis, Sportkleidung und -schuhe, Handtuch, Sonnencreme und Badesachen.",
+        "hu": "Hozza magával személyi okmányait, sportruházatot és sportcipőt, törölközőt, naptejet és fürdőruhát.",
+        "pl": "Zabierz dokumenty, strój i buty sportowe, ręcznik, krem z filtrem i strój kąpielowy."
+      },
+      {
+        "sr": "Cijena ne obuhvata vanpansionsku potrošnju i troškove koji nisu navedeni u programu.",
+        "en": "Prices don't include extras or anything not listed in the programme.",
+        "de": "Nicht im Preis enthalten sind Extras und alles, was nicht im Programm steht.",
+        "hu": "Az ár nem tartalmazza az extra fogyasztást és a programban nem szereplő költségeket.",
+        "pl": "Cena nie obejmuje dodatkowych wydatków ani niczego, czego nie ma w programie."
+      }
+    ],
+    "image": "konj-kod-trnovackog-jezera"
+  },
+  "gallery": {
+    "name": "ture",
+    "images": [
+      "kanjoning-nevidio-vodopad",
+      "Kanjoning-02",
+      "rafting-tara-adrenaline-boat-in-rapids",
+      "zelengora-jezero-jesen",
+      "perucica-vodopad",
+      "velenici-horse",
+      "orlovacko-jezero-zelengora",
+      "Canyoning-03",
+      "trnovacko-jezero-jesen"
+    ]
+  }
+}

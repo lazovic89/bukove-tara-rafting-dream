@@ -1,0 +1,36 @@
+{#-
+  Page heroes. h = { image, title, subtitle, secondaryLink? } from a page JSON ("hero").
+  homeHero(h)                     full-screen hero with two buttons (home page)
+  pageHero(h, height="h-[50vh]")  shorter hero for sub-pages
+  The hero image is loaded with high priority and is also the page's default og:image.
+-#}
+
+{%- macro homeHero(h) -%}
+{%- set im = h.image | img -%}
+<section class="relative flex min-h-screen items-center justify-center overflow-hidden">
+  <img src="{{ im.src }}" alt="{{ im.alt | t }}" class="hero-img" fetchpriority="high" />
+  <div class="absolute inset-0 bg-foreground/60"></div>
+  <div class="relative z-10 px-4 text-center">
+    <h1 class="mb-4 text-4xl font-extrabold tracking-tight text-primary-foreground md:text-6xl lg:text-7xl">{{ h.title | t }}</h1>
+    <p class="mx-auto mb-8 max-w-2xl text-lg text-primary-foreground/80 md:text-xl">{{ h.subtitle | t }}</p>
+    <div class="flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
+      <a href="{{ 'contact' | pageUrl }}" class="btn-accent" style="padding:0.75rem 2rem;font-size:1rem">{{ strings.book | t }}</a>
+      {%- if h.secondaryLink %}
+      <a href="{{ h.secondaryLink.page | pageUrl }}" class="btn-outline">{{ h.secondaryLink.label | t }}</a>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+{%- endmacro %}
+
+{%- macro pageHero(h, height="h-[50vh]") -%}
+{%- set im = h.image | img -%}
+<section class="relative flex {{ height }} items-center justify-center overflow-hidden">
+  <img src="{{ im.src }}" alt="{{ im.alt | t }}" class="hero-img" fetchpriority="high" />
+  <div class="absolute inset-0 bg-foreground/60"></div>
+  <div class="relative z-10 text-center px-4">
+    <h1 class="text-4xl font-extrabold text-primary-foreground md:text-5xl">{{ h.title | t }}</h1>
+    <p class="mt-2 text-primary-foreground/80">{{ h.subtitle | t }}</p>
+  </div>
+</section>
+{%- endmacro %}
