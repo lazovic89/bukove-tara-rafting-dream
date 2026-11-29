@@ -1,0 +1,84 @@
+{
+  "slug": {
+    "sr": "smjestaj.html",
+    "en": "accommodation.html",
+    "de": "unterkunft.html",
+    "hu": "szallas.html",
+    "pl": "noclegi.html"
+  },
+  "nav": {
+    "sr": "Smještaj",
+    "en": "Accommodation",
+    "de": "Unterkunft",
+    "hu": "Szállás",
+    "pl": "Noclegi"
+  },
+  "seo": {
+    "title": {
+      "sr": "Smještaj — Bukovi Tare",
+      "en": "Accommodation on the Tara River — Bukovi Tare",
+      "de": "Unterkunft an der Tara — Bukovi Tare",
+      "hu": "Szállás a Tara folyónál — Bukovi Tare",
+      "pl": "Noclegi nad Tarą — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Sobe i apartmani u rafting kampu Bukovi Tare na rijeci Tari. Domaća kuhinja.",
+      "en": "Rooms and apartments at Bukovi Tare rafting camp on the Tara River. Home-cooked local food.",
+      "de": "Zimmer und Apartments im Rafting-Camp Bukovi Tare an der Tara. Hausgemachte regionale Küche.",
+      "hu": "Szobák és apartmanok a Bukovi Tare raftingtáborban, a Tara folyó partján. Házias konyha.",
+      "pl": "Pokoje i apartamenty w bazie raftingowej Bukovi Tare nad rzeką Tarą. Domowa kuchnia."
+    }
+  },
+  "hero": {
+    "image": "tara-boats-on-steady-water",
+    "title": {
+      "sr": "Smještaj",
+      "en": "Accommodation",
+      "de": "Unterkunft",
+      "hu": "Szállás",
+      "pl": "Noclegi"
+    },
+    "subtitle": {
+      "sr": "Udobnost u srcu prirode",
+      "en": "Comfort in the heart of nature",
+      "de": "Komfort mitten in der Natur",
+      "hu": "Kényelem a természet szívében",
+      "pl": "Komfort w sercu natury"
+    }
+  },
+  "rooms": {
+    "title": {
+      "sr": "Sobe i apartmani",
+      "en": "Rooms and apartments",
+      "de": "Zimmer und Apartments",
+      "hu": "Szobák és apartmanok",
+      "pl": "Pokoje i apartamenty"
+    }
+  },
+  "food": {
+    "title": {
+      "sr": "Domaća kuhinja",
+      "en": "Home cooking",
+      "de": "Hausgemachte Küche",
+      "hu": "Házias konyha",
+      "pl": "Domowa kuchnia"
+    },
+    "paragraphs": [
+      {
+        "sr": "U našem restoranu uživajte u autentičnim specijalitetima bosanske kuhinje. Sva jela se pripremaju od svježih, lokalnih namirnica — od domaćeg kajmaka i sira, do roštilja na drvenom ugljenu i tradicionalnih pita.",
+        "en": "In our restaurant you can enjoy authentic Bosnian specialities. Every dish is made from fresh, local ingredients — from homemade kajmak and cheese to charcoal-grilled meats and traditional pies (pita).",
+        "de": "In unserem Restaurant genießen Sie authentische bosnische Spezialitäten. Alle Gerichte werden aus frischen, regionalen Zutaten zubereitet — von hausgemachtem Kajmak und Käse bis zu Gegrilltem vom Holzkohlegrill und traditioneller Pita.",
+        "hu": "Éttermünkben eredeti bosnyák specialitásokat kóstolhat. Minden fogás friss, helyi alapanyagokból készül — a házi kajmaktól és sajttól a faszénen sült grillételeken át a hagyományos pitáig.",
+        "pl": "W naszej restauracji skosztujesz autentycznych specjałów kuchni bośniackiej. Wszystkie dania przygotowujemy ze świeżych, lokalnych produktów — od domowego kajmaku i sera, po mięsa z grilla na węglu drzewnym i tradycyjne pity."
+      },
+      {
+        "sr": "Doručak, ručak i večera su dostupni za sve goste. Posebni jelovnici za vegetarijance i djecu su dostupni na zahtjev.",
+        "en": "Breakfast, lunch and dinner are available to all guests. Special menus for vegetarians and children are available on request.",
+        "de": "Frühstück, Mittag- und Abendessen stehen allen Gästen zur Verfügung. Vegetarische Gerichte und Kindermenüs gibt es auf Anfrage.",
+        "hu": "Reggeli, ebéd és vacsora minden vendégünk számára elérhető. Kérésre vegetáriánus és gyerekmenüt is készítünk.",
+        "pl": "Śniadanie, obiad i kolacja są dostępne dla wszystkich gości. Na życzenie przygotujemy menu wegetariańskie i dla dzieci."
+      }
+    ],
+    "image": "food"
+  }
+}

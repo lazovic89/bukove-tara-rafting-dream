@@ -1,0 +1,138 @@
+{
+  "slug": {
+    "sr": "rafting-tarom-rucak.html",
+    "en": "tara-rafting-lunch.html",
+    "de": "tara-rafting-mittagessen.html",
+    "hu": "tara-rafting-ebed.html",
+    "pl": "rafting-tara-obiad.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Rafting Tarom + ručak: program i cijena — Bukovi Tare",
+      "en": "Tara rafting + lunch: itinerary & price — Bukovi Tare",
+      "de": "Tara-Rafting + Mittagessen: Programm & Preis — Bukovi Tare",
+      "hu": "Tara rafting + ebéd: program és ár — Bukovi Tare",
+      "pl": "Rafting na Tarze + obiad: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Jednodnevni rafting na Tari: 17 km od Brštanovice do kampa uz kupanje i vodopade, licencirani skiperi, oprema i ručak ispod sača. Program i cijena.",
+      "en": "One-day rafting on the Tara: 17 km from Brštanovica to our camp with swimming stops and waterfalls, licensed skippers, gear and a traditional lunch.",
+      "de": "Tagesausflug Rafting auf der Tara: 17 km von Brštanovica bis zum Camp mit Badepausen und Wasserfällen, lizenzierte Skipper, Ausrüstung und Mittagessen.",
+      "hu": "Egynapos rafting a Tarán: 17 km Brštanovicától a táborig fürdőzéssel és vízesésekkel, engedélyes kormányosok, felszerelés és hagyományos ebéd.",
+      "pl": "Jednodniowy rafting na Tarze: 17 km z Brštanovicy do bazy z kąpielą i wodospadami, licencjonowani sternicy, sprzęt i tradycyjny obiad."
+    }
+  },
+  "hero": {
+    "image": "tara-raft-crew"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "sr": "Dolazak u rafting kamp najkasnije do 10:00",
+          "en": "Arrival at the rafting camp by 10:00 at the latest",
+          "de": "Ankunft im Rafting-Camp spätestens um 10:00 Uhr",
+          "hu": "Érkezés a raftingtáborba legkésőbb 10:00-ig",
+          "pl": "Przyjazd do bazy raftingowej najpóźniej do 10:00"
+        },
+        {
+          "sr": "Zaduživanje rafting opreme (neoprensko odijelo, čizme, prsluk za spasavanje, kaciga i veslo)",
+          "en": "Collecting your rafting gear (wetsuit, boots, life jacket, helmet and paddle)",
+          "de": "Ausgabe der Rafting-Ausrüstung (Neoprenanzug, Schuhe, Schwimmweste, Helm und Paddel)",
+          "hu": "A raftingfelszerelés kiosztása (neoprénruha, cipő, mentőmellény, sisak és evező)",
+          "pl": "Wydanie sprzętu raftingowego (pianka, buty, kamizelka ratunkowa, kask i wiosło)"
+        },
+        {
+          "sr": "Dolazak na Brštanovicu (polazište raftinga) oko 12:00",
+          "en": "Arrival at Brštanovica, the rafting start, around 12:00",
+          "de": "Gegen 12:00 Uhr Ankunft in Brštanovica, dem Startpunkt",
+          "hu": "12:00 körül érkezés Brštanovicára, a rafting kiindulópontjára",
+          "pl": "Około 12:00 przyjazd do Brštanovicy, miejsca startu"
+        },
+        {
+          "sr": "Formiranje timova, upoznavanje sa skiperom (vodičem) i osnovama timskog rada — važno je pridržavati se uputstava skipera",
+          "en": "Forming the crews, meeting your skipper (river guide) and learning the basics of teamwork — following the skipper's instructions is essential",
+          "de": "Einteilung der Teams, Kennenlernen des Skippers (Bootsführers) und Grundregeln der Teamarbeit — seine Anweisungen sind unbedingt zu befolgen",
+          "hu": "Csapatok kialakítása, ismerkedés a kormányossal (vezetővel) és a csapatmunka alapjaival — az utasításait mindenképp követni kell",
+          "pl": "Podział na załogi, poznanie sternika (przewodnika) i zasad pracy w zespole — jego polecenia trzeba bezwzględnie wykonywać"
+        },
+        {
+          "sr": "Oko 3 sata raftinga od Brštanovice do kampa, uz pauze za kupanje, skakanje sa stijena, tuširanje ispod vodopada i fotografije koje ćete pamtiti cijeli život",
+          "en": "About 3 hours of rafting from Brštanovica down to the camp, with stops for swimming, cliff jumping, a shower under a waterfall and photos you'll treasure for life",
+          "de": "Rund 3 Stunden Rafting von Brštanovica bis zum Camp, mit Pausen zum Baden, Klippenspringen, Duschen unter einem Wasserfall und für Fotos, die Sie nie vergessen werden",
+          "hu": "Kb. 3 óra rafting Brštanovicától a táborig, megállókkal fürdésre, sziklaugrásra, vízesés alatti zuhanyra és életre szóló fotókra",
+          "pl": "Około 3 godzin spływu z Brštanovicy do bazy z przerwami na kąpiel, skoki ze skał, prysznic pod wodospadem i zdjęcia na całe życie"
+        },
+        {
+          "sr": "Pristajanje u kampu, presvlačenje i tuširanje",
+          "en": "Landing at the camp, changing and a shower",
+          "de": "Anlegen am Camp, Umziehen und Duschen",
+          "hu": "Kikötés a tábornál, átöltözés és zuhany",
+          "pl": "Dobicie do brzegu przy bazie, przebranie się i prysznic"
+        },
+        {
+          "sr": "Ručak — splavarska čorba, teletina ili jagnjetina ispod sača, salata i domaći hljeb",
+          "en": "Lunch — rafters' soup, veal or lamb baked under the sač (iron bell), salad and homemade bread",
+          "de": "Mittagessen — Flößersuppe, Kalb- oder Lammfleisch unter der Sač-Glocke, Salat und hausgemachtes Brot",
+          "hu": "Ebéd — tutajosleves, szač (vasharang) alatt sült borjú- vagy bárányhús, saláta és házi kenyér",
+          "pl": "Obiad — zupa flisacka, cielęcina lub jagnięcina pieczona pod sačem (żeliwnym kloszem), sałatka i domowy chleb"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "sr": "Rafting Tarom — 17 km",
+      "en": "17 km of rafting on the Tara",
+      "de": "17 km Rafting auf der Tara",
+      "hu": "17 km rafting a Tarán",
+      "pl": "17 km raftingu na Tarze"
+    },
+    {
+      "use": "gearRafting"
+    },
+    {
+      "use": "skippers"
+    },
+    {
+      "use": "transferStart"
+    },
+    {
+      "use": "feesInsurance"
+    },
+    {
+      "sr": "Ručak — specijaliteti domaće kuhinje",
+      "en": "Lunch — local specialities",
+      "de": "Mittagessen mit regionalen Spezialitäten",
+      "hu": "Ebéd helyi különlegességekkel",
+      "pl": "Obiad — specjały kuchni regionalnej"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringRafting"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "notesRafting"
+    }
+  ],
+  "gallery": {
+    "name": "tara-rafting-lunch",
+    "images": [
+      "boat-in-tara-rapids",
+      "tara-raft-crew",
+      "boat-on-tara-from-air-view",
+      "jump-from-rock-tara-rafting",
+      "rafting-tara-porodicno",
+      "boat-tara-jully",
+      "tara-boat-and-swimmers",
+      "rafting-tara-view-from-boat",
+      "domestic-food"
+    ]
+  }
+}

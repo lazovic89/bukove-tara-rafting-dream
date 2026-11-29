@@ -1,0 +1,38 @@
+{#-
+  Shared layout for every page (all languages).
+  Available data: pageKey (which page), lang (which language), and everything in src/_data.
+  Tour detail pages also set navKey (the menu item to highlight) and tour (see src/pages/tour.11tydata.js).
+-#}
+{%- set p = pageKey | page -%}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+{% include "partials/gtm.njk" %}
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+{% include "partials/seo-head.njk" %}
+<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png" />
+<link rel="apple-touch-icon" sizes="192x192" href="/assets/favicon.png" />
+<link rel="stylesheet" href="/css/styles.css" />
+<link rel="stylesheet" href="/css/tailwind.css" />
+{%- if p.gallery %}
+<link rel="stylesheet" href="/assets/vendor/glightbox/glightbox.min.css" />
+{%- endif %}
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.lang-switch[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});</script>
+</head>
+<body>
+
+{% include "partials/header.njk" %}
+
+<main style="padding-top:64px">
+{{ content | safe }}
+</main>
+
+{% include "partials/footer.njk" %}
+{%- if p.gallery %}
+<script src="/assets/vendor/glightbox/glightbox.min.js"></script>
+<script>GLightbox({ selector: '.glightbox', touchNavigation: true, loop: true });</script>
+{%- endif %}
+</body>
+</html>

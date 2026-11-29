@@ -1,0 +1,159 @@
+{
+  "slug": {
+    "sr": "kanjoning-nevidio.html",
+    "en": "canyoning-nevidio.html",
+    "de": "canyoning-nevidio.html",
+    "hu": "kanyonozas-nevidio.html",
+    "pl": "canyoning-nevidio.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Kanjoning Nevidio: program i cijena — Bukovi Tare",
+      "en": "Canyoning Nevidio: itinerary & price — Bukovi Tare",
+      "de": "Canyoning Nevidio: Programm & Preis — Bukovi Tare",
+      "hu": "Kanyonozás – Nevidio: program és ár — Bukovi Tare",
+      "pl": "Canyoning Nevidio: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Dva dana: noćenje u kampu, pa vožnja kanjonom Pive i preko Durmitora do Pošćenja i oko 3 sata kanjoninga kroz Nevidio uz vodiče i kompletnu opremu.",
+      "en": "Two days: a night at the camp, then a drive through the Piva canyon and over Durmitor to Pošćenje and about 3 hours of canyoning through Nevidio with guides and full gear.",
+      "de": "Zwei Tage: Übernachtung im Camp, dann Fahrt durch die Piva-Schlucht und über den Durmitor nach Pošćenje und rund 3 Stunden Canyoning im Nevidio mit Guides und Ausrüstung.",
+      "hu": "Két nap: éjszaka a táborban, majd út a Piva-kanyonon és a Durmitoron át Pošćenjébe, és kb. 3 óra kanyonozás a Nevidióban vezetőkkel, teljes felszereléssel.",
+      "pl": "Dwa dni: nocleg w bazie, potem przejazd kanionem Pivy i przez Durmitor do Pošćenja i ok. 3 godziny canyoningu w Nevidio z przewodnikami i pełnym sprzętem."
+    }
+  },
+  "hero": {
+    "image": "kanjoning-nevidio-vodopad"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "use": "arrivalWelcome"
+        },
+        {
+          "use": "settleIn"
+        },
+        {
+          "use": "dinnerGoulash"
+        },
+        {
+          "use": "nightBungalows"
+        }
+      ]
+    },
+    {
+      "steps": [
+        {
+          "sr": "Buđenje do 8:00, jutarnja kafa i doručak (pršut, slanina, kobasica, jaja, sir, čaj…)",
+          "en": "Wake-up by 8:00, morning coffee and breakfast (prosciutto, bacon, sausage, eggs, cheese, tea…)",
+          "de": "Wecken bis 8:00 Uhr, Morgenkaffee und Frühstück (Rohschinken, Speck, Wurst, Eier, Käse, Tee …)",
+          "hu": "Ébresztő 8:00-ig, reggeli kávé és reggeli (pršut sonka, szalonna, kolbász, tojás, sajt, tea…)",
+          "pl": "Pobudka do 8:00, poranna kawa i śniadanie (pršut, boczek, kiełbasa, jajka, ser, herbata…)"
+        },
+        {
+          "use": "collectGear"
+        },
+        {
+          "sr": "Našim vozilima krećemo prema Pošćenju, gdje se nalazi kanjon Nevidio",
+          "en": "Our vehicles take us towards Pošćenje, home to the Nevidio canyon",
+          "de": "Mit unseren Fahrzeugen fahren wir nach Pošćenje, wo die Nevidio-Schlucht liegt",
+          "hu": "Járműveinkkel Pošćenje felé indulunk, ahol a Nevidio-kanyon található",
+          "pl": "Naszymi autami jedziemy do Pošćenja, gdzie znajduje się kanion Nevidio"
+        },
+        {
+          "sr": "Vozimo se kanjonom Pive i obalom Pivskog jezera, uz pauze za fotografisanje",
+          "en": "We drive through the Piva canyon and along Piva Lake, stopping for photos",
+          "de": "Wir fahren durch die Piva-Schlucht und am Piva-See entlang, mit Fotostopps",
+          "hu": "A Piva-kanyonon és a Piva-tó partján haladunk, fotószünetekkel",
+          "pl": "Jedziemy kanionem Pivy i brzegiem jeziora Piva, z przerwami na zdjęcia"
+        },
+        {
+          "sr": "Nastavljamo preko Pivske planine — Trse, Pišča i Sedla (1.907 mnv) — do Durmitora, uživajući u ljepotama ovog planinskog masiva u svojevrsnom foto safariju",
+          "en": "We continue over the Piva plateau — Trsa, Pišče and the Sedlo pass (1,907 m) — to Durmitor, enjoying this mountain range on a photo safari of sorts",
+          "de": "Weiter über das Piva-Gebirge — Trsa, Pišče und den Sedlo-Pass (1.907 m) — zum Durmitor: eine kleine Fotosafari durch dieses herrliche Bergmassiv",
+          "hu": "Tovább a Piva-hegységen át — Trsa, Pišče és a Sedlo-hágó (1907 m) — a Durmitorig: igazi kis fotószafari ebben a csodás hegyvidékben",
+          "pl": "Dalej przez Pivską planinę — Trsę, Pišče i przełęcz Sedlo (1907 m n.p.m.) — do Durmitoru; po drodze podziwiamy ten masyw w czymś w rodzaju fotosafari"
+        },
+        {
+          "sr": "Oko 12:00 stižemo u Pošćenje, a zatim i do samog kanjona",
+          "en": "Around 12:00 we reach Pošćenje and then the canyon itself",
+          "de": "Gegen 12:00 Uhr erreichen wir Pošćenje und dann die Schlucht",
+          "hu": "12:00 körül érünk Pošćenjébe, majd magához a kanyonhoz",
+          "pl": "Około 12:00 docieramy do Pošćenja, a potem do samego kanionu"
+        },
+        {
+          "use": "canyonBriefing"
+        },
+        {
+          "use": "canyonAdventure"
+        },
+        {
+          "sr": "Ručak",
+          "en": "Lunch",
+          "de": "Mittagessen",
+          "hu": "Ebéd",
+          "pl": "Obiad"
+        },
+        {
+          "sr": "Povratak u kamp do 18:00 i sumiranje utisaka",
+          "en": "Back at the camp by 18:00 to share impressions",
+          "de": "Rückkehr ins Camp bis 18:00 Uhr und Austausch der Eindrücke",
+          "hu": "Visszaérkezés a táborba 18:00-ig, élménybeszámoló",
+          "pl": "Powrót do bazy do 18:00 i wymiana wrażeń"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "use": "canyoning"
+    },
+    {
+      "sr": "Transfer do Pošćenja (Crna Gora)",
+      "en": "Transfer to Pošćenje (Montenegro)",
+      "de": "Transfer nach Pošćenje (Montenegro)",
+      "hu": "Transzfer Pošćenjébe (Montenegró)",
+      "pl": "Transfer do Pošćenja (Czarnogóra)"
+    },
+    {
+      "use": "oneNightBungalow"
+    },
+    {
+      "use": "gearCanyoning"
+    },
+    {
+      "use": "guides"
+    },
+    {
+      "use": "feesInsurance"
+    },
+    {
+      "use": "threeMeals"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringCanyoning"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "childDiscount"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "gallery": {
+    "name": "canyoning-nevidio",
+    "images": [
+      "Canyoning-03",
+      "kanjoning-nevidio-vodopad",
+      "kanjoning-nevidio"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{%- from "components/icon.njk" import icon with context -%}
+{%- from "components/lang-switch.njk" import langSwitch, langSwitchMobile with context -%}
+<header class="fixed top-0 left-0 right-0 z-50 bg-primary">
+  <div class="container mx-auto flex items-center justify-between px-4 py-3">
+    <a href="{{ 'home' | pageUrl }}" class="text-xl font-bold text-primary-foreground tracking-wide">{{ site.logoText }}</a>
+    <nav class="hidden lg:flex items-center gap-6">
+      {% for key in site.nav %}<a href="{{ key | pageUrl }}" class="nav-link text-sm font-medium text-primary-foreground/80 hover:text-accent transition-colors{% if key == (navKey or pageKey) %} active{% endif %}">{{ pages[key].nav | t }}</a>{% endfor %}
+    </nav>
+    <div class="hidden lg:flex items-center gap-3">
+      {{ langSwitch() }}
+      <a href="tel:{{ site.phone.tel }}" class="hidden xl:flex items-center gap-2 text-sm text-primary-foreground/80">{{ icon("phone") }}{{ site.phone.display }}</a>
+      <a href="{{ 'contact' | pageUrl }}" class="btn-accent">{{ strings.book | t }}</a>
+    </div>
+    <button id="menuToggle" class="lg:hidden text-primary-foreground" aria-label="{{ strings.menu | t }}">{{ icon("menu", cls="", size=24, strokeWidth=2) }}</button>
+  </div>
+  <nav id="mobileMenu" class="hidden lg:hidden border-t border-primary-foreground/10 bg-primary px-4 pb-4">
+    {% for key in site.nav %}<a href="{{ key | pageUrl }}" class="block py-3 text-sm font-medium text-primary-foreground/80 hover:text-accent{% if key == (navKey or pageKey) %} active{% endif %}">{{ pages[key].nav | t }}</a>{% endfor %}
+    {{ langSwitchMobile() }}
+    <a href="tel:{{ site.phone.tel }}" class="flex items-center gap-2 py-3 text-sm text-primary-foreground/80">{{ icon("phone") }}{{ site.phone.display }}</a>
+    <a href="{{ 'contact' | pageUrl }}" class="btn-accent w-full mt-2" style="width:100%">{{ strings.book | t }}</a>
+  </nav>
+</header>
+<script>
+  (function(){
+    var btn=document.getElementById('menuToggle');var menu=document.getElementById('mobileMenu');
+    if(btn){btn.addEventListener('click',function(){menu.classList.toggle('hidden');});}
+  })();
+</script>

@@ -1,0 +1,48 @@
+---
+pageKey: rafting
+---
+{#- Rafting page. Content: src/_data/pages/rafting.json, tours.json (category "rafting") -#}
+{%- set p = pages[pageKey] -%}
+{%- from "components/icon.njk" import icon with context -%}
+{%- from "components/hero.njk" import pageHero with context -%}
+{%- from "components/split-section.njk" import splitSection with context -%}
+{%- from "components/section-heading.njk" import sectionHeading with context -%}
+{%- from "components/tour-card.njk" import tourCard with context -%}
+{%- from "components/icon-list.njk" import iconList with context -%}
+{%- from "components/gallery.njk" import gallery with context %}
+
+{{ pageHero(p.hero) }}
+
+{{ splitSection(p.intro) }}
+
+<section class="bg-muted py-16 lg:py-24">
+  <div class="container mx-auto px-4">
+    {{ sectionHeading(p.tours.title) }}
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {%- for tour in tours | where("category", "rafting") %}
+      {{ tourCard(tour) }}
+      {%- endfor %}
+    </div>
+    <div class="mt-10 text-center">
+      <a href="{{ 'tours' | pageUrl }}" class="btn-outline-dark">{{ p.tours.more | t }} {{ icon("chevron-right") }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 lg:py-24">
+  <div class="container mx-auto grid items-center gap-10 px-4 lg:grid-cols-2">
+    <div>
+      <h2 class="mb-6 text-3xl font-bold text-foreground">{{ p.included.title | t }}</h2>
+      {{ iconList(p.included.items, "check") }}
+    </div>
+    <div>
+      <h2 class="mb-6 text-3xl font-bold text-foreground">{{ p.safety.title | t }}</h2>
+      <div class="flex items-start gap-3">
+        <span class="text-accent mt-1" style="flex-shrink:0">{{ icon("shield", cls="", size=24) }}</span>
+        <p class="text-muted-foreground leading-relaxed">{{ p.safety.text | t }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ gallery(p.gallery, muted=true) }}

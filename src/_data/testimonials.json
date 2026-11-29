@@ -1,0 +1,35 @@
+[
+  {
+    "author": "Marko P.",
+    "stars": 5,
+    "quote": {
+      "sr": "\"Nezaboravno iskustvo! Rafting na Tari je bio vrhunac našeg ljeta. Ekipa iz Bukovi Tare je profesionalna i gostoprimljiva.\"",
+      "en": "“An unforgettable experience! Rafting on the Tara was the highlight of our summer. The Bukovi Tare team is professional and so welcoming.”",
+      "de": "„Ein unvergessliches Erlebnis! Das Rafting auf der Tara war der Höhepunkt unseres Sommers. Das Team von Bukovi Tare ist professionell und herzlich.“",
+      "hu": "„Felejthetetlen élmény! A Tara folyón való raftingolás volt a nyarunk fénypontja. A Bukovi Tare csapata profi és vendégszerető.”",
+      "pl": "„Niezapomniane przeżycie! Rafting na Tarze był najlepszym momentem naszego lata. Ekipa Bukovi Tare jest profesjonalna i bardzo gościnna.”"
+    }
+  },
+  {
+    "author": "Ana S.",
+    "stars": 5,
+    "quote": {
+      "sr": "\"Smještaj je odličan, hrana domaća i ukusna, a priroda oko kampa je predivna. Vraćamo se svake godine!\"",
+      "en": "“Great accommodation, delicious home-cooked food and stunning nature all around the camp. We come back every year!”",
+      "de": "„Die Unterkunft ist ausgezeichnet, das Essen hausgemacht und lecker, und die Natur rund um das Camp ist traumhaft. Wir kommen jedes Jahr wieder!“",
+      "hu": "„A szállás kiváló, az étel házias és finom, a tábor körüli táj pedig gyönyörű. Minden évben visszatérünk!”",
+      "pl": "„Świetne noclegi, pyszne domowe jedzenie i przepiękna przyroda wokół bazy. Wracamy co roku!”"
+    }
+  },
+  {
+    "author": "Stefan M.",
+    "stars": 5,
+    "quote": {
+      "sr": "\"Savršeno organizovano — od dolaska do odlaska. Planinarenje i rafting su bili fantastični. Preporučujem svima!\"",
+      "en": "“Perfectly organized from arrival to departure. The hiking and the rafting were fantastic. I recommend it to everyone!”",
+      "de": "„Perfekt organisiert — von der Ankunft bis zur Abreise. Wandern und Rafting waren fantastisch. Kann ich jedem nur empfehlen!“",
+      "hu": "„Tökéletes szervezés az érkezéstől az indulásig. A túrázás és a rafting is fantasztikus volt. Mindenkinek ajánlom!”",
+      "pl": "„Wszystko perfekcyjnie zorganizowane — od przyjazdu do wyjazdu. Wędrówki i rafting były fantastyczne. Polecam każdemu!”"
+    }
+  }
+]

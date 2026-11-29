@@ -1,0 +1,29 @@
+{#-
+  videoEmbed(v)   v = { youtube, image, title, label, play }
+  A YouTube video shown as a photo with a play button. Nothing is loaded from YouTube until the
+  visitor clicks: then the photo is replaced by the player (youtube-nocookie.com, autoplay).
+  Without JavaScript, or with Ctrl/Cmd-click, the link opens the video on YouTube.
+    youtube  video id (the part after "watch?v=")
+    image    poster photo id from images.json
+    title    video title · label  small line above it · play  button text
+-#}
+{%- from "components/icon.njk" import icon with context -%}
+
+{%- macro videoEmbed(v) -%}
+{%- set im = v.image | img -%}
+<div class="video-embed">
+      <div class="video-frame">
+        <a href="https://www.youtube.com/watch?v={{ v.youtube }}" class="video-poster group" data-youtube="{{ v.youtube }}" data-title="{{ v.title | t }}" aria-label="{{ v.play | t }}: {{ v.title | t }}" target="_blank" rel="noopener">
+          <img src="{{ im.src }}" alt="{{ im.alt | t }}" class="hover-scale" loading="lazy" />
+          <span class="video-shade"></span>
+          <span class="video-play">{{ icon("play", cls="", size=28, filled=true) }}</span>
+          <span class="video-caption">
+            <span class="eyebrow-light hidden sm:block">{{ v.label | t }}</span>
+            <span class="block text-xl font-bold text-primary-foreground sm:text-2xl md:text-3xl">{{ v.title | t }}</span>
+            <span class="mt-1 inline-flex items-center gap-2 text-sm font-semibold text-primary-foreground/80">{{ v.play | t }} {{ icon("chevron-right") }}</span>
+          </span>
+        </a>
+      </div>
+    </div>
+<script>document.querySelectorAll('a[data-youtube]').forEach(function(a){a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.getAttribute('data-youtube')+'?autoplay=1&rel=0';f.title=a.getAttribute('data-title');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;a.replaceWith(f);f.focus();});});</script>
+{%- endmacro %}

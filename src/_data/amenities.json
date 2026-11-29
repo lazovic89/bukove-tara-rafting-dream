@@ -1,0 +1,58 @@
+{
+  "bathroom": {
+    "sr": "Privatno kupatilo",
+    "en": "Private bathroom",
+    "de": "Eigenes Bad",
+    "hu": "Saját fürdőszoba",
+    "pl": "Prywatna łazienka"
+  },
+  "wifi": {
+    "sr": "Wi-Fi",
+    "en": "Wi-Fi",
+    "de": "WLAN",
+    "hu": "Wi-Fi",
+    "pl": "Wi-Fi"
+  },
+  "heating": {
+    "sr": "Grijanje",
+    "en": "Heating",
+    "de": "Heizung",
+    "hu": "Fűtés",
+    "pl": "Ogrzewanie"
+  },
+  "terrace": {
+    "sr": "Terasa",
+    "en": "Terrace",
+    "de": "Terrasse",
+    "hu": "Terasz",
+    "pl": "Taras"
+  },
+  "balcony": {
+    "sr": "Balkon",
+    "en": "Balcony",
+    "de": "Balkon",
+    "hu": "Erkély",
+    "pl": "Balkon"
+  },
+  "kitchen": {
+    "sr": "Kuhinja",
+    "en": "Kitchen",
+    "de": "Küche",
+    "hu": "Konyha",
+    "pl": "Kuchnia"
+  },
+  "livingRoom": {
+    "sr": "Dnevni boravak",
+    "en": "Living room",
+    "de": "Wohnzimmer",
+    "hu": "Nappali",
+    "pl": "Salon"
+  },
+  "terraceView": {
+    "sr": "Terasa sa pogledom",
+    "en": "Terrace with a view",
+    "de": "Terrasse mit Aussicht",
+    "hu": "Terasz kilátással",
+    "pl": "Taras z widokiem"
+  }
+}

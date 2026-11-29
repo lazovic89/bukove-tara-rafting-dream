@@ -1,0 +1,134 @@
+{
+  "slug": {
+    "sr": "foto-safari-zelengora.html",
+    "en": "photo-safari-zelengora.html",
+    "de": "fotosafari-zelengora.html",
+    "hu": "fotoszafari-zelengora.html",
+    "pl": "fotosafari-zelengora.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Foto safari jezera Zelengore: program i cijena — Bukovi Tare",
+      "en": "Photo safari: Zelengora lakes: itinerary & price — Bukovi Tare",
+      "de": "Fotosafari: Seen der Zelengora: Programm & Preis — Bukovi Tare",
+      "hu": "Fotószafari: a Zelengora tavai: program és ár — Bukovi Tare",
+      "pl": "Fotosafari: jeziora Zelengory: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Jednodnevni foto safari na Zelengori: jezera Gornje i Donje Bare, vidikovac Borić s pogledom na Perućicu i Maglić, ručak kod jezera i Tjentište.",
+      "en": "A one-day photo safari on Zelengora: Gornje and Donje Bare lakes, the Borić viewpoint over Perućica and Maglić, lunch by the lake and Tjentište.",
+      "de": "Eintägige Fotosafari auf der Zelengora: die Seen Gornje und Donje Bare, Aussichtspunkt Borić mit Blick auf Perućica und Maglić, Mittagessen am See und Tjentište.",
+      "hu": "Egynapos fotószafari a Zelengorán: a Gornje és Donje Bare tavak, a Borić-kilátó a Perućicára és a Maglićra, ebéd a tónál és Tjentište.",
+      "pl": "Jednodniowe fotosafari na Zelengorze: jeziora Gornje i Donje Bare, punkt widokowy Borić z widokiem na Perućicę i Maglić, obiad nad jeziorem i Tjentište."
+    }
+  },
+  "hero": {
+    "image": "orlovacko-lake-zelengora"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "use": "arrivalTjentiste"
+        },
+        {
+          "use": "meetGuide"
+        },
+        {
+          "sr": "Polazak prema Zelengori, džipom ili kombijem",
+          "en": "Departure for Zelengora by jeep or minibus",
+          "de": "Abfahrt zur Zelengora mit Jeep oder Kleinbus",
+          "hu": "Indulás a Zelengorára terepjáróval vagy kisbusszal",
+          "pl": "Wyjazd na Zelengorę jeepem lub busem"
+        },
+        {
+          "sr": "Stižemo na jezero Gornje Bare i obilazimo ga, uz dužu pauzu za fotografisanje i branje ljekovitog bilja",
+          "en": "We reach Gornje Bare Lake and walk around it, with a longer break for photos and picking medicinal herbs",
+          "de": "Wir erreichen den See Gornje Bare und umrunden ihn — mit längerer Pause zum Fotografieren und Sammeln von Heilkräutern",
+          "hu": "Megérkezünk a Gornje Bare-tóhoz és körbejárjuk, hosszabb szünettel fotózásra és gyógynövénygyűjtésre",
+          "pl": "Docieramy nad jezioro Gornje Bare i obchodzimy je, z dłuższą przerwą na zdjęcia i zbieranie ziół leczniczych"
+        },
+        {
+          "sr": "Zatim jezero Donje Bare i kraća pauza",
+          "en": "Then on to Donje Bare Lake for a short break",
+          "de": "Dann weiter zum See Donje Bare für eine kurze Pause",
+          "hu": "Ezután a Donje Bare-tó következik egy rövid pihenővel",
+          "pl": "Potem jezioro Donje Bare i krótka przerwa"
+        },
+        {
+          "sr": "Po želji, tridesetak minuta lagane šetnje planinarskom stazom od jezera do vidikovca Borić",
+          "en": "Optionally, an easy 30-minute walk along a mountain trail from the lake to the Borić viewpoint",
+          "de": "Optional ein leichter, etwa 30-minütiger Spaziergang auf einem Bergpfad vom See zum Aussichtspunkt Borić",
+          "hu": "Igény szerint kb. 30 perces könnyű séta turistaösvényen a tótól a Borić-kilátóig",
+          "pl": "Dla chętnych — ok. 30 minut lekkiego spaceru górską ścieżką od jeziora do punktu widokowego Borić"
+        },
+        {
+          "sr": "Sa vidikovca Borić pruža se fenomenalan pogled na prašumu Perućica, planine Maglić, Volujak i Lebršnik, Tjentište i Dolinu heroja te kanjon Sutjeske",
+          "en": "The Borić viewpoint offers a phenomenal panorama of the Perućica forest, the Maglić, Volujak and Lebršnik mountains, Tjentište and the Valley of Heroes, and the Sutjeska canyon",
+          "de": "Vom Aussichtspunkt Borić bietet sich ein phänomenales Panorama auf den Urwald Perućica, die Berge Maglić, Volujak und Lebršnik, Tjentište mit dem Tal der Helden und die Sutjeska-Schlucht",
+          "hu": "A Borić-kilátóból lenyűgöző panoráma nyílik a Perućica őserdőre, a Maglić, a Volujak és a Lebršnik hegyekre, Tjentištére és a Hősök völgyére, valamint a Sutjeska-kanyonra",
+          "pl": "Z punktu widokowego Borić roztacza się fenomenalna panorama na puszczę Perućica, góry Maglić, Volujak i Lebršnik, Tjentište i Dolinę Bohaterów oraz kanion Sutjeski"
+        },
+        {
+          "sr": "Povratak na jezero Donje Bare i ručak (lanč paket) oko 15:00",
+          "en": "Back to Donje Bare Lake for a packed lunch around 15:00",
+          "de": "Zurück zum See Donje Bare und gegen 15:00 Uhr Mittagessen (Lunchpaket)",
+          "hu": "Vissza a Donje Bare-tóhoz, 15:00 körül csomagolt ebéd",
+          "pl": "Powrót nad jezioro Donje Bare i około 15:00 obiad (suchy prowiant)"
+        },
+        {
+          "sr": "Spuštanje na Tjentište: spomen-kosturnica iz Drugog svjetskog rata i najveći otvoreni bazen u Evropi (slobodno vrijeme)",
+          "en": "Down to Tjentište: the WWII memorial ossuary and the largest open-air swimming pool in Europe (free time)",
+          "de": "Hinunter nach Tjentište: Gedenkstätte (Beinhaus) aus dem Zweiten Weltkrieg und das größte Freibad Europas (Freizeit)",
+          "hu": "Le Tjentištére: a második világháborús emlékcsontház és Európa legnagyobb szabadtéri medencéje (szabadidő)",
+          "pl": "Zjazd do Tjentište: pomnik-ossuarium z czasów II wojny światowej i największy odkryty basen w Europie (czas wolny)"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "use": "sutjeskaTicket"
+    },
+    {
+      "use": "transferSutjeska"
+    },
+    {
+      "sr": "Obilazak vidikovca i dva jezera Zelengore",
+      "en": "A viewpoint and two Zelengora lakes",
+      "de": "Ein Aussichtspunkt und zwei Seen der Zelengora",
+      "hu": "Egy kilátó és két zelengorai tó megtekintése",
+      "pl": "Punkt widokowy i dwa jeziora Zelengory"
+    },
+    {
+      "use": "guides"
+    },
+    {
+      "use": "feesInsurance"
+    },
+    {
+      "use": "packedLunch"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringNature"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "gallery": {
+    "name": "photo-safari-zelengora",
+    "images": [
+      "orlovacko-jezero-zelengora",
+      "foto-safari-zelengora",
+      "zelengora-jezero-jesen"
+    ]
+  }
+}

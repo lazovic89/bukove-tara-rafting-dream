@@ -1,0 +1,127 @@
+{
+  "slug": {
+    "sr": "planinarenje-trnovacko-jezero.html",
+    "en": "hiking-trnovacko-lake.html",
+    "de": "wandern-trnovacko-see.html",
+    "hu": "turazas-trnovacko-to.html",
+    "pl": "wedrowka-jezioro-trnovacko.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Planinarenje do Trnovačkog jezera: program i cijena — Bukovi Tare",
+      "en": "Hike to Trnovačko Lake: itinerary & price — Bukovi Tare",
+      "de": "Wanderung zum Trnovačko-See: Programm & Preis — Bukovi Tare",
+      "hu": "Túra a Trnovačko-tóhoz: program és ár — Bukovi Tare",
+      "pl": "Wędrówka nad Jezioro Trnovačko: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Jednodnevno planinarenje kroz NP Sutjeska: vidikovac nad Perućicom, Prijevor i staza od oko 5 km do Trnovačkog jezera u obliku srca. Dva obroka i lanč paket uključeni.",
+      "en": "A one-day hike in Sutjeska National Park: a viewpoint over Perućica, Prijevor and a 5 km trail to heart-shaped Trnovačko Lake. Two meals and a packed lunch included.",
+      "de": "Tageswanderung im Nationalpark Sutjeska: Aussichtspunkt über Perućica, Prijevor und ein 5 km langer Weg zum herzförmigen Trnovačko-See. Zwei Mahlzeiten und Lunchpaket inklusive.",
+      "hu": "Egynapos túra a Sutjeska Nemzeti Parkban: kilátó a Perućica felett, Prijevor és egy 5 km-es ösvény a szív alakú Trnovačko-tóhoz. Két étkezés és csomagolt ebéd az árban.",
+      "pl": "Jednodniowa wędrówka po Parku Narodowym Sutjeska: punkt widokowy nad Perućicą, Prijevor i 5-kilometrowy szlak nad Jezioro Trnovačko w kształcie serca. Dwa posiłki w cenie."
+    }
+  },
+  "hero": {
+    "image": "pogled-na-trnovacko-jezero"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "sr": "Polazak u 8:00 prema Nacionalnom parku Sutjeska, džipom ili kombijem (oko 1 sat vožnje)",
+          "en": "Departure at 8:00 for Sutjeska National Park by jeep or minibus (about an hour's drive)",
+          "de": "Abfahrt um 8:00 Uhr in den Nationalpark Sutjeska mit Jeep oder Kleinbus (ca. 1 Stunde Fahrt)",
+          "hu": "Indulás 8:00-kor a Sutjeska Nemzeti Parkba terepjáróval vagy kisbusszal (kb. 1 óra út)",
+          "pl": "Wyjazd o 8:00 do Parku Narodowego Sutjeska jeepem lub busem (ok. godziny jazdy)"
+        },
+        {
+          "use": "perucicaViewpoint"
+        },
+        {
+          "use": "prijevor"
+        },
+        {
+          "sr": "S Prijevora planinarskom stazom idemo do Trnovačkog jezera — dragulja u obliku srca koji nam je poklonila priroda",
+          "en": "From Prijevor we follow a mountain trail to Trnovačko Lake, a heart-shaped gem of nature",
+          "de": "Von Prijevor wandern wir auf einem Bergpfad zum Trnovačko-See — einem herzförmigen Naturjuwel",
+          "hu": "Prijevorról turistaösvényen indulunk a Trnovačko-tóhoz, a természet szív alakú ékszeréhez",
+          "pl": "Z Prijevoru górskim szlakiem idziemy nad Jezioro Trnovačko — przyrodniczy klejnot w kształcie serca"
+        },
+        {
+          "sr": "Staza je duga oko 5 km, ali je zahtjevna, pa uspon traje oko 2 sata",
+          "en": "The trail is only about 5 km long, but it is demanding, so the climb takes about 2 hours",
+          "de": "Der Weg ist nur etwa 5 km lang, aber anspruchsvoll — der Aufstieg dauert rund 2 Stunden",
+          "hu": "Az ösvény csak kb. 5 km hosszú, de megterhelő, így a felfelé út kb. 2 óra",
+          "pl": "Szlak ma tylko ok. 5 km, ale jest wymagający, więc podejście trwa około 2 godzin"
+        },
+        {
+          "sr": "Kod jezera: pauza za fotografisanje, razgledanje okoline od koje zastaje dah, ručak (lanč paket) i odmor",
+          "en": "At the lake: time for photos and the breathtaking scenery, a packed lunch and a rest",
+          "de": "Am See: Zeit für Fotos und die atemberaubende Landschaft, Lunchpaket und Erholung",
+          "hu": "A tónál: fotózás, lélegzetelállító táj, csomagolt ebéd és pihenő",
+          "pl": "Nad jeziorem: czas na zdjęcia i zapierające dech widoki, suchy prowiant i odpoczynek"
+        },
+        {
+          "use": "tjentiste"
+        },
+        {
+          "sr": "Kasni popodnevni ručak na Tjentištu, odmor i sumiranje utisaka",
+          "en": "A late-afternoon lunch at Tjentište, a rest and sharing impressions",
+          "de": "Spätes Mittagessen in Tjentište, Erholung und Austausch der Eindrücke",
+          "hu": "Késő délutáni ebéd Tjentištén, pihenés és élménybeszámoló",
+          "pl": "Późny obiad w Tjentište, odpoczynek i wymiana wrażeń"
+        },
+        {
+          "use": "packHome"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "use": "sutjeskaTicket"
+    },
+    {
+      "use": "perucicaVisit"
+    },
+    {
+      "use": "leadersGuides"
+    },
+    {
+      "use": "transferSutjeska"
+    },
+    {
+      "use": "feesInsurance"
+    },
+    {
+      "sr": "Dva obroka i lanč paket — specijaliteti domaće kuhinje",
+      "en": "Two meals and a packed lunch — local specialities",
+      "de": "Zwei Mahlzeiten und ein Lunchpaket mit regionalen Spezialitäten",
+      "hu": "Két étkezés és egy csomagolt ebéd helyi különlegességekkel",
+      "pl": "Dwa posiłki i suchy prowiant — specjały kuchni regionalnej"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringNature"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "gallery": {
+    "name": "hiking-trnovacko-lake",
+    "images": [
+      "Trnovacko-jezero",
+      "prijevor-hiking-view-point-sunfall",
+      "planinarenje-trnovacko-jezero",
+      "konj-kod-trnovackog-jezera"
+    ]
+  }
+}

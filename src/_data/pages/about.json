@@ -1,0 +1,144 @@
+{
+  "slug": {
+    "sr": "o-nama.html",
+    "en": "about-us.html",
+    "de": "ueber-uns.html",
+    "hu": "rolunk.html",
+    "pl": "o-nas.html"
+  },
+  "nav": {
+    "sr": "O nama",
+    "en": "About us",
+    "de": "Über uns",
+    "hu": "Rólunk",
+    "pl": "O nas"
+  },
+  "seo": {
+    "title": {
+      "sr": "O nama — Bukovi Tare",
+      "en": "About us — Bukovi Tare",
+      "de": "Über uns — Bukovi Tare",
+      "hu": "Rólunk — Bukovi Tare",
+      "pl": "O nas — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Upoznajte Bukovi Tare — porodični rafting kamp sa 15+ godina iskustva na rijeci Tari.",
+      "en": "Meet Bukovi Tare — a family-run rafting camp with 15+ years of experience on the Tara River.",
+      "de": "Lernen Sie Bukovi Tare kennen — ein familiengeführtes Rafting-Camp mit über 15 Jahren Erfahrung an der Tara.",
+      "hu": "Ismerje meg a Bukovi Tare tábort — családi raftingtábor több mint 15 év tapasztalattal a Tara folyón.",
+      "pl": "Poznaj Bukovi Tare — rodzinną bazę raftingową z ponad 15-letnim doświadczeniem na rzece Tarze."
+    }
+  },
+  "hero": {
+    "image": "hero-tara",
+    "title": {
+      "sr": "O nama",
+      "en": "About us",
+      "de": "Über uns",
+      "hu": "Rólunk",
+      "pl": "O nas"
+    },
+    "subtitle": {
+      "sr": "Upoznajte Bukovi Tare",
+      "en": "Meet Bukovi Tare",
+      "de": "Lernen Sie Bukovi Tare kennen",
+      "hu": "Ismerje meg a Bukovi Tare tábort",
+      "pl": "Poznaj Bukovi Tare"
+    }
+  },
+  "story": {
+    "title": {
+      "sr": "Naša priča",
+      "en": "Our story",
+      "de": "Unsere Geschichte",
+      "hu": "Történetünk",
+      "pl": "Nasza historia"
+    },
+    "paragraphs": [
+      {
+        "sr": "Bukovi Tare je nastao iz ljubavi prema rijeci Tari i njenom veličanstvenom kanjonu. Već više od 15 godina dočekujemo goste iz cijelog regiona i svijeta, pružajući im nezaboravna iskustva na vodi i u prirodi.",
+        "en": "Bukovi Tare was born out of a love for the Tara River and its magnificent canyon. For more than 15 years we have welcomed guests from across the region and around the world, giving them unforgettable experiences on the water and in nature.",
+        "de": "Bukovi Tare entstand aus der Liebe zur Tara und ihrer majestätischen Schlucht. Seit über 15 Jahren begrüßen wir Gäste aus der ganzen Region und aus aller Welt und schenken ihnen unvergessliche Erlebnisse auf dem Wasser und in der Natur.",
+        "hu": "A Bukovi Tare a Tara folyó és lenyűgöző kanyonja iránti szeretetből született. Több mint 15 éve fogadunk vendégeket a régióból és a világ minden tájáról, felejthetetlen élményeket nyújtva nekik a vízen és a természetben.",
+        "pl": "Bukovi Tare narodziło się z miłości do rzeki Tary i jej majestatycznego kanionu. Od ponad 15 lat goszczymy turystów z całego regionu i ze świata, zapewniając im niezapomniane przeżycia na wodzie i na łonie natury."
+      },
+      {
+        "sr": "Naš kamp se nalazi u srcu stoljetne bukove šume, na obali kristalno čiste rijeke Tare — UNESCO zaštićene rijeke i najdubljeg kanjona u Evropi (1.300 metara dubine).",
+        "en": "Our camp sits in the heart of a centuries-old beech forest on the banks of the crystal-clear Tara — a UNESCO-protected river flowing through Europe's deepest canyon (1,300 metres deep).",
+        "de": "Unser Camp liegt inmitten eines jahrhundertealten Buchenwaldes am Ufer der kristallklaren Tara — eines von der UNESCO geschützten Flusses, der durch die tiefste Schlucht Europas (1.300 Meter) fließt.",
+        "hu": "Táborunk egy évszázados bükkerdő szívében, a kristálytiszta Tara folyó partján található. Az UNESCO által védett folyó Európa legmélyebb, 1300 méteres kanyonjában kanyarog.",
+        "pl": "Nasza baza leży w sercu wiekowego lasu bukowego, nad brzegiem krystalicznie czystej Tary — rzeki chronionej przez UNESCO, która płynie najgłębszym kanionem Europy (1300 metrów głębokości)."
+      },
+      {
+        "sr": "Sa malim, porodičnim pristupom i pažnjom prema svakom gostu, trudimo se da svaki boravak bude jedinstven.",
+        "en": "As a small, family-run camp that cares about every guest, we do our best to make each stay unique.",
+        "de": "Als kleiner Familienbetrieb, der sich um jeden Gast persönlich kümmert, möchten wir jeden Aufenthalt zu etwas Besonderem machen.",
+        "hu": "Kis, családias táborként minden vendégünkre odafigyelünk, és azon vagyunk, hogy minden itt töltött nap egyedi legyen.",
+        "pl": "Jako niewielka, rodzinna baza dbamy o każdego gościa i staramy się, by każdy pobyt był wyjątkowy."
+      }
+    ],
+    "image": "boat-on-tara-from-air-view"
+  },
+  "why": {
+    "title": {
+      "sr": "Zašto Bukovi Tare?",
+      "en": "Why Bukovi Tare?",
+      "de": "Warum Bukovi Tare?",
+      "hu": "Miért a Bukovi Tare?",
+      "pl": "Dlaczego Bukovi Tare?"
+    },
+    "features": [
+      {
+        "icon": "shield",
+        "title": {
+          "sr": "Sigurnost na prvom mjestu",
+          "en": "Safety first",
+          "de": "Sicherheit an erster Stelle",
+          "hu": "Első a biztonság",
+          "pl": "Bezpieczeństwo przede wszystkim"
+        },
+        "text": {
+          "sr": "Svi naši vodiči su licencirani i sertifikovani sa višegodišnjim iskustvom.",
+          "en": "All our guides are licensed and certified, with years of experience.",
+          "de": "Alle unsere Guides sind lizenziert und zertifiziert und verfügen über langjährige Erfahrung.",
+          "hu": "Minden vezetőnk engedéllyel, minősítéssel és többéves tapasztalattal rendelkezik.",
+          "pl": "Wszyscy nasi przewodnicy mają licencje, certyfikaty i wieloletnie doświadczenie."
+        }
+      },
+      {
+        "icon": "heart",
+        "title": {
+          "sr": "Strastveni tim",
+          "en": "A passionate team",
+          "de": "Ein leidenschaftliches Team",
+          "hu": "Elhivatott csapat",
+          "pl": "Zespół z pasją"
+        },
+        "text": {
+          "sr": "Ljubav prema prirodi i avanturi je ono što nas pokreće svaki dan.",
+          "en": "Our love of nature and adventure is what drives us every day.",
+          "de": "Die Liebe zur Natur und zum Abenteuer treibt uns jeden Tag an.",
+          "hu": "A természet és a kaland szeretete hajt minket nap mint nap.",
+          "pl": "Każdego dnia napędza nas miłość do przyrody i przygody."
+        }
+      },
+      {
+        "icon": "users",
+        "title": {
+          "sr": "Porodična atmosfera",
+          "en": "Family atmosphere",
+          "de": "Familiäre Atmosphäre",
+          "hu": "Családias légkör",
+          "pl": "Rodzinna atmosfera"
+        },
+        "text": {
+          "sr": "Mali kamp, personalizovana usluga i osjećaj kao kod kuće.",
+          "en": "A small camp, personal service and a home-from-home feeling.",
+          "de": "Ein kleines Camp, persönlicher Service und das Gefühl, zu Hause zu sein.",
+          "hu": "Kis tábor, személyre szabott kiszolgálás és otthonos hangulat.",
+          "pl": "Kameralna baza, indywidualna obsługa i atmosfera jak w domu."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,569 @@
+{
+  "arrival": {
+    "sr": "Dolazak u kamp u popodnevnim satima",
+    "en": "Arrival at the camp in the afternoon",
+    "de": "Ankunft im Camp am Nachmittag",
+    "hu": "Érkezés a táborba délután",
+    "pl": "Przyjazd do bazy po południu"
+  },
+  "arrivalWelcome": {
+    "sr": "Dolazak u kamp u popodnevnim satima i domaća rakija za dobrodošlicu",
+    "en": "Arrival at the camp in the afternoon, with homemade rakija as a welcome drink",
+    "de": "Ankunft im Camp am Nachmittag, zur Begrüßung ein hausgemachter Rakija",
+    "hu": "Érkezés a táborba délután, üdvözlésül házi rakija",
+    "pl": "Przyjazd do bazy po południu i domowa rakija na powitanie"
+  },
+  "settleIn": {
+    "sr": "Upoznavanje s okolinom i smještaj",
+    "en": "Getting to know the surroundings and checking in",
+    "de": "Kennenlernen der Umgebung und Bezug der Unterkunft",
+    "hu": "Ismerkedés a környékkel, a szállás elfoglalása",
+    "pl": "Poznanie okolicy i zakwaterowanie"
+  },
+  "dinnerGoulashOrGrill": {
+    "sr": "Večera — lovački gulaš ili roštilj, s prilozima i salatom",
+    "en": "Dinner — hunter's goulash or barbecue, with sides and salad",
+    "de": "Abendessen — Jägergulasch oder Gegrilltes mit Beilagen und Salat",
+    "hu": "Vacsora — vadászgulyás vagy grill, körettel és salátával",
+    "pl": "Kolacja — gulasz myśliwski lub grill z dodatkami i sałatką"
+  },
+  "dinnerGoulash": {
+    "sr": "Večera — lovački gulaš s prilozima i salatom",
+    "en": "Dinner — hunter's goulash with sides and salad",
+    "de": "Abendessen — Jägergulasch mit Beilagen und Salat",
+    "hu": "Vacsora — vadászgulyás körettel és salátával",
+    "pl": "Kolacja — gulasz myśliwski z dodatkami i sałatką"
+  },
+  "dinnerParty": {
+    "sr": "Večera i zabava do kasno u noć",
+    "en": "Dinner and fun late into the night",
+    "de": "Abendessen und Unterhaltung bis spät in die Nacht",
+    "hu": "Vacsora és mulatság késő éjszakáig",
+    "pl": "Kolacja i zabawa do późnej nocy"
+  },
+  "nightBungalows": {
+    "sr": "Noćenje u bungalovima sa sopstvenim kupatilom",
+    "en": "Night in bungalows with private bathrooms",
+    "de": "Übernachtung in Bungalows mit eigenem Bad",
+    "hu": "Éjszaka saját fürdőszobás bungalókban",
+    "pl": "Nocleg w domkach z własną łazienką"
+  },
+  "raftingDay": [
+    {
+      "sr": "Jutarnja kafa i doručak do 10:00 — specijaliteti domaće kuhinje (pršut, slanina, kobasica, jaja, sir, čaj…)",
+      "en": "Morning coffee and breakfast until 10:00 — local specialities (prosciutto, bacon, sausage, eggs, cheese, tea…)",
+      "de": "Morgenkaffee und Frühstück bis 10:00 Uhr — regionale Spezialitäten (Rohschinken, Speck, Wurst, Eier, Käse, Tee …)",
+      "hu": "Reggeli kávé és reggeli 10:00-ig — helyi különlegességek (pršut sonka, szalonna, kolbász, tojás, sajt, tea…)",
+      "pl": "Poranna kawa i śniadanie do 10:00 — regionalne specjały (pršut, boczek, kiełbasa, jajka, ser, herbata…)"
+    },
+    {
+      "sr": "Odmah nakon doručka presvlačenje u rafting opremu: svaki učesnik dobija neoprensko odijelo, neoprenske čizme, prsluk, kacigu i veslo",
+      "en": "Straight after breakfast we change into rafting gear: everyone gets a wetsuit, neoprene boots, a life jacket, a helmet and a paddle",
+      "de": "Gleich nach dem Frühstück geht es in die Rafting-Ausrüstung: Jeder erhält Neoprenanzug, Neoprenschuhe, Schwimmweste, Helm und Paddel",
+      "hu": "Közvetlenül reggeli után átöltözünk a raftingfelszerelésbe: mindenki kap neoprénruhát, neoprénbakancsot, mentőmellényt, sisakot és evezőt",
+      "pl": "Zaraz po śniadaniu przebieramy się w sprzęt raftingowy: każdy dostaje piankę, neoprenowe buty, kamizelkę, kask i wiosło"
+    },
+    {
+      "sr": "Prevoz našim vozilima do Brštanovice, odakle počinje druženje sa Tarom",
+      "en": "Our vehicles take you to Brštanovica, where your day on the Tara begins",
+      "de": "Fahrt mit unseren Fahrzeugen nach Brštanovica, wo Ihr Tag auf der Tara beginnt",
+      "hu": "Saját járműveinkkel Brštanovicára visszük, ahol kezdődik a nap a Tarán",
+      "pl": "Nasze auta zawożą cię do Brštanovicy, skąd zaczyna się przygoda z Tarą"
+    },
+    {
+      "sr": "Formiranje timova i upoznavanje sa skiperom (vodičem) — važno je da se svi pridržavaju njegovih uputstava",
+      "en": "Forming the crews and meeting your skipper (river guide) — it is important that everyone follows the skipper's instructions",
+      "de": "Einteilung der Bootsteams und Kennenlernen des Skippers (Bootsführers) — seine Anweisungen sind unbedingt zu befolgen",
+      "hu": "Csapatok kialakítása, ismerkedés a kormányossal (vezetővel) — fontos, hogy mindenki kövesse az utasításait",
+      "pl": "Podział na załogi i poznanie sternika (przewodnika) — ważne, by wszyscy stosowali się do jego poleceń"
+    },
+    {
+      "sr": "Ukrcavanje u čamce do 12:00 i početak raftinga na najatraktivnijoj dionici Tare",
+      "en": "Boarding the rafts by 12:00 and setting off on the most exciting stretch of the Tara",
+      "de": "Bis 12:00 Uhr steigen wir in die Boote und starten auf dem spannendsten Abschnitt der Tara",
+      "hu": "12:00-ig beszállás a csónakokba, és indulás a Tara legizgalmasabb szakaszán",
+      "pl": "Do 12:00 wsiadamy do pontonów i ruszamy najciekawszym odcinkiem Tary"
+    },
+    {
+      "sr": "Rafting traje oko 4 sata, uz pauze za kupanje, fotografisanje i skakanje sa stijena",
+      "en": "About 4 hours of rafting, with breaks for swimming, photos and cliff jumping",
+      "de": "Rund 4 Stunden Rafting mit Pausen zum Baden, Fotografieren und Klippenspringen",
+      "hu": "Kb. 4 óra rafting fürdési, fotózási és sziklaugrási szünetekkel",
+      "pl": "Około 4 godzin spływu z przerwami na kąpiel, zdjęcia i skoki ze skał"
+    },
+    {
+      "sr": "Dolazak u kamp oko 16:00, presvlačenje i tuširanje",
+      "en": "Back at the camp around 16:00 to change and shower",
+      "de": "Gegen 16:00 Uhr Ankunft im Camp, Umziehen und Duschen",
+      "hu": "16:00 körül visszaérünk a táborba, átöltözés és zuhany",
+      "pl": "Około 16:00 powrót do bazy, przebranie się i prysznic"
+    }
+  ],
+  "raftingLunch": {
+    "sr": "Ručak — specijaliteti domaće i orijentalne kuhinje: splavarska čorba, teletina ili jagnjetina ispod sača, salata…",
+    "en": "Lunch — local and Oriental-style specialities: rafters' soup, veal or lamb baked under the sač (iron bell), salad…",
+    "de": "Mittagessen — heimische und orientalische Spezialitäten: Flößersuppe, Kalb- oder Lammfleisch unter der Sač-Glocke, Salat …",
+    "hu": "Ebéd — helyi és keleti különlegességek: tutajosleves, szač (vasharang) alatt sült borjú- vagy bárányhús, saláta…",
+    "pl": "Obiad — specjały kuchni regionalnej i orientalnej: zupa flisacka, cielęcina lub jagnięcina pieczona pod sačem (żeliwnym kloszem), sałatka…"
+  },
+  "restAfterLunch": {
+    "sr": "Odmor poslije ručka i slobodne aktivnosti",
+    "en": "Rest after lunch and free time",
+    "de": "Ruhe nach dem Mittagessen und Freizeit",
+    "hu": "Pihenés ebéd után, szabadidő",
+    "pl": "Odpoczynek po obiedzie i czas wolny"
+  },
+  "restAndHome": {
+    "sr": "Odmor poslije ručka i povratak kući",
+    "en": "Rest after lunch and heading home",
+    "de": "Ruhe nach dem Mittagessen und Heimreise",
+    "hu": "Pihenés ebéd után, majd hazaindulás",
+    "pl": "Odpoczynek po obiedzie i powrót do domu"
+  },
+  "packHome": {
+    "sr": "Pakovanje i povratak kući",
+    "en": "Packing up and heading home",
+    "de": "Packen und Heimreise",
+    "hu": "Csomagolás és hazaindulás",
+    "pl": "Pakowanie i powrót do domu"
+  },
+  "breakfast930": {
+    "sr": "Doručak u 9:30 — specijaliteti domaće kuhinje",
+    "en": "Breakfast at 9:30 — local specialities",
+    "de": "Frühstück um 9:30 Uhr mit regionalen Spezialitäten",
+    "hu": "Reggeli 9:30-kor helyi különlegességekkel",
+    "pl": "Śniadanie o 9:30 — specjały kuchni regionalnej"
+  },
+  "velenici": [
+    {
+      "sr": "Polazak našim džipovima u kanjon Tare, preko Meštrevca, planine Ljubišnje i Vranovine — sam put je posebna atrakcija, kroz nevjerovatne predjele i jedinstvene pejzaže",
+      "en": "We set off in our jeeps into the Tara canyon via Meštrevac, Mount Ljubišnja and Vranovina — the drive itself is an attraction, through incredible scenery and unique landscapes",
+      "de": "Mit unseren Jeeps geht es in die Tara-Schlucht, über Meštrevac, das Ljubišnja-Gebirge und Vranovina — schon die Fahrt durch die einzigartige Landschaft ist ein Erlebnis",
+      "hu": "Terepjáróinkkal indulunk a Tara-kanyonba Meštrevacon, a Ljubišnja-hegységen és Vranovinán át — már maga az út is élmény a lenyűgöző tájakon",
+      "pl": "Ruszamy naszymi jeepami w kanion Tary przez Meštrevac, góry Ljubišnja i Vranovinę — sama droga przez niesamowite krajobrazy to atrakcja"
+    },
+    {
+      "sr": "Nakon 20 km vožnje stižemo u selo Velenići i zaselak Podgrad, na oko 1.000 mnv, gdje se nalazi ergela arapskih konja",
+      "en": "After 20 km we reach the village of Velenići and the hamlet of Podgrad (about 1,000 m above sea level), home to an Arabian horse stud farm",
+      "de": "Nach 20 km erreichen wir das Dorf Velenići und den Weiler Podgrad (rund 1.000 m ü. M.), wo sich ein Araberpferde-Gestüt befindet",
+      "hu": "20 km után érünk Velenići faluba és Podgrad településrészre (kb. 1000 m tengerszint feletti magasság), ahol egy arab lovakat tenyésztő ménes található",
+      "pl": "Po 20 km docieramy do wsi Velenići i przysiółka Podgrad (ok. 1000 m n.p.m.), gdzie znajduje się stadnina koni arabskich"
+    },
+    {
+      "sr": "Šetnja obodom kanjona od ergele do ruševina srednjovjekovnog grada i crkve, odakle puca pogled na Maglić, kanjon Tare i sve do Zelengore",
+      "en": "A walk along the canyon rim from the stud farm to the ruins of a medieval fortress and church, with views over Maglić, the Tara canyon and all the way to Zelengora",
+      "de": "Spaziergang am Rand der Schlucht vom Gestüt zu den Ruinen einer mittelalterlichen Burg und Kirche — mit Blick auf den Maglić, die Tara-Schlucht und bis zur Zelengora",
+      "hu": "Séta a kanyon peremén a ménestől egy középkori vár és templom romjaihoz, ahonnan a Maglićra, a Tara-kanyonra és egészen a Zelengoráig látni",
+      "pl": "Spacer krawędzią kanionu od stadniny do ruin średniowiecznej twierdzy i kościoła, skąd roztacza się widok na Maglić, kanion Tary i aż po Zelengorę"
+    },
+    {
+      "sr": "Slobodno vrijeme na ergeli: po želji jahanje ili zip-line i via ferrata razapeti na samom obodu kanjona, više od 800 m iznad rijeke. Samo za hrabre! Šalimo se, naravno — ali pogled i adrenalin pamtićete cijeli život",
+      "en": "Free time at the stud farm: horse riding or the zip-line and via ferrata strung along the canyon rim more than 800 m above the river. Only for the brave! Just kidding — but you'll remember the view and the adrenaline for the rest of your life",
+      "de": "Freizeit am Gestüt: nach Wunsch Reiten oder Zipline und Klettersteig direkt am Schluchtrand, mehr als 800 m über dem Fluss. Nur für Mutige! Kleiner Scherz — aber den Ausblick und das Adrenalin vergessen Sie nie",
+      "hu": "Szabadidő a ménesnél: igény szerint lovaglás, vagy zipline és via ferrata a kanyon peremén, több mint 800 méterrel a folyó felett. Csak bátraknak! Persze csak viccelünk — de a kilátást és az adrenalint sosem felejti el",
+      "pl": "Czas wolny w stadninie: do wyboru jazda konna albo tyrolka i via ferrata rozpięte na samej krawędzi kanionu, ponad 800 m nad rzeką. Tylko dla odważnych! Żartujemy — ale widok i adrenalinę zapamiętasz na całe życie"
+    },
+    {
+      "sr": "Ručak na ergeli od 14:00, uz prelijep pogled",
+      "en": "Lunch at the stud farm from 14:00, with a wonderful view",
+      "de": "Ab 14:00 Uhr Mittagessen am Gestüt mit herrlicher Aussicht",
+      "hu": "14:00-tól ebéd a ménesnél, csodás kilátással",
+      "pl": "Od 14:00 obiad w stadninie z pięknym widokiem"
+    },
+    {
+      "sr": "Na ergeli ostajemo do 16:00, a zatim se vraćamo u kamp",
+      "en": "We stay at the stud farm until 16:00, then return to the camp",
+      "de": "Bis 16:00 Uhr bleiben wir am Gestüt, dann geht es zurück ins Camp",
+      "hu": "16:00-ig maradunk a ménesnél, majd visszatérünk a táborba",
+      "pl": "W stadninie zostajemy do 16:00, potem wracamy do bazy"
+    }
+  ],
+  "arrivalTjentiste": {
+    "sr": "Dolazak na Tjentište do 11:00",
+    "en": "Arrival at Tjentište by 11:00",
+    "de": "Ankunft in Tjentište bis 11:00 Uhr",
+    "hu": "Érkezés Tjentištére 11:00-ig",
+    "pl": "Przyjazd do Tjentište do 11:00"
+  },
+  "meetGuide": {
+    "sr": "Upoznavanje s okolinom i vodičem",
+    "en": "Meeting your guide and getting to know the area",
+    "de": "Kennenlernen der Umgebung und des Guides",
+    "hu": "Ismerkedés a környékkel és a vezetővel",
+    "pl": "Poznanie okolicy i przewodnika"
+  },
+  "perucicaViewpoint": {
+    "sr": "Vidikovac nad prašumom Perućica, s veličanstvenim pogledom na vodopad Skakavac (72 m)",
+    "en": "Viewpoint over the Perućica primeval forest, with a magnificent view of the 72 m Skakavac waterfall",
+    "de": "Aussichtspunkt über dem Urwald Perućica mit großartigem Blick auf den 72 m hohen Wasserfall Skakavac",
+    "hu": "Kilátó a Perućica őserdő felett, lenyűgöző kilátással a 72 méteres Skakavac-vízesésre",
+    "pl": "Punkt widokowy nad puszczą Perućica ze wspaniałym widokiem na 72-metrowy wodospad Skakavac"
+  },
+  "prijevor": {
+    "sr": "Nastavak puta do Prijevora (1.668 mnv), odakle se pruža predivan pogled na Volujak, Zelengoru i Maglić",
+    "en": "On to Prijevor (1,668 m), with a beautiful view of Volujak, Zelengora and Maglić",
+    "de": "Weiter nach Prijevor (1.668 m) mit herrlichem Blick auf Volujak, Zelengora und Maglić",
+    "hu": "Tovább Prijevorra (1668 m), ahonnan gyönyörű kilátás nyílik a Volujakra, a Zelengorára és a Maglićra",
+    "pl": "Dalej na Prijevor (1668 m n.p.m.), skąd roztacza się piękny widok na Volujak, Zelengorę i Maglić"
+  },
+  "herbWalk": {
+    "sr": "Lagana šetnja, branje šumskih plodova i ljekovitog bilja",
+    "en": "An easy walk, picking wild berries and medicinal herbs",
+    "de": "Leichter Spaziergang, Sammeln von Waldbeeren und Heilkräutern",
+    "hu": "Könnyű séta, erdei gyümölcs- és gyógynövénygyűjtés",
+    "pl": "Lekki spacer, zbieranie leśnych owoców i ziół leczniczych"
+  },
+  "packedLunch": {
+    "sr": "Ručak (lanč paket)",
+    "en": "Packed lunch",
+    "de": "Mittagessen (Lunchpaket)",
+    "hu": "Csomagolt ebéd",
+    "pl": "Obiad (suchy prowiant)"
+  },
+  "tjentiste": {
+    "sr": "Povratak na Prijevor i obilazak katuna, pa spuštanje na Tjentište: spomen-kosturnica iz Drugog svjetskog rata i najveći otvoreni bazen u Evropi (slobodno vrijeme za kupanje i kafu)",
+    "en": "Back to Prijevor and a visit to a katun (a traditional shepherds' summer settlement), then down to Tjentište: the WWII memorial ossuary and the largest open-air swimming pool in Europe (free time for a swim and a coffee)",
+    "de": "Zurück nach Prijevor und Besuch eines Katun (traditionelle Sommersiedlung der Hirten), dann hinunter nach Tjentište: Gedenkstätte (Beinhaus) aus dem Zweiten Weltkrieg und das größte Freibad Europas (Freizeit zum Baden und für einen Kaffee)",
+    "hu": "Vissza Prijevorra, látogatás egy katunban (hagyományos nyári pásztorszállás), majd le Tjentištére: a második világháborús emlékcsontház és Európa legnagyobb szabadtéri medencéje (szabadidő fürdésre és egy kávéra)",
+    "pl": "Powrót na Prijevor i wizyta w katunie (tradycyjnej letniej osadzie pasterzy), potem zjazd do Tjentište: pomnik-ossuarium z czasów II wojny światowej i największy odkryty basen w Europie (czas wolny na kąpiel i kawę)"
+  },
+  "collectGear": {
+    "sr": "Zaduživanje opreme",
+    "en": "Collecting the equipment",
+    "de": "Ausgabe der Ausrüstung",
+    "hu": "A felszerelés kiosztása",
+    "pl": "Wydanie sprzętu"
+  },
+  "canyonBriefing": {
+    "sr": "Presvlačimo se i upoznajemo s pravilima za siguran prolaz kroz kanjon",
+    "en": "We change and go over the rules for getting through the canyon safely",
+    "de": "Wir ziehen uns um und lernen die Regeln für eine sichere Durchquerung der Schlucht",
+    "hu": "Átöltözünk, és megismerjük a kanyon biztonságos bejárásának szabályait",
+    "pl": "Przebieramy się i poznajemy zasady bezpiecznego przejścia kanionu"
+  },
+  "canyonAdventure": {
+    "sr": "Avantura počinje! Prolazak kroz kanjon traje oko 3 sata",
+    "en": "The adventure begins! Getting through the canyon takes about 3 hours",
+    "de": "Das Abenteuer beginnt! Die Durchquerung dauert etwa 3 Stunden",
+    "hu": "Kezdődik a kaland! A kanyon bejárása kb. 3 óra",
+    "pl": "Przygoda się zaczyna! Przejście kanionu trwa około 3 godzin"
+  },
+  "gearRafting": {
+    "sr": "Najsavremenija oprema za rafting",
+    "en": "State-of-the-art rafting equipment",
+    "de": "Modernste Rafting-Ausrüstung",
+    "hu": "Korszerű raftingfelszerelés",
+    "pl": "Nowoczesny sprzęt raftingowy"
+  },
+  "gearCanyoning": {
+    "sr": "Najsavremenija oprema za kanjoning",
+    "en": "State-of-the-art canyoning equipment",
+    "de": "Modernste Canyoning-Ausrüstung",
+    "hu": "Korszerű kanyonozófelszerelés",
+    "pl": "Nowoczesny sprzęt do canyoningu"
+  },
+  "skippers": {
+    "sr": "Licencirani skiperi",
+    "en": "Licensed skippers (river guides)",
+    "de": "Lizenzierte Skipper (Bootsführer)",
+    "hu": "Engedéllyel rendelkező kormányosok",
+    "pl": "Licencjonowani sternicy"
+  },
+  "guides": {
+    "sr": "Vodiči",
+    "en": "Guides",
+    "de": "Guides",
+    "hu": "Túravezetők",
+    "pl": "Przewodnicy"
+  },
+  "leadersGuides": {
+    "sr": "Pratioci putovanja i vodiči",
+    "en": "Tour leaders and guides",
+    "de": "Reiseleiter und Guides",
+    "hu": "Kísérők és túravezetők",
+    "pl": "Opiekunowie i przewodnicy"
+  },
+  "transferStart": {
+    "sr": "Transfer kombijem ili džipom do starta",
+    "en": "Transfer by minibus or jeep to the start",
+    "de": "Transfer mit Kleinbus oder Jeep zum Start",
+    "hu": "Transzfer kisbusszal vagy terepjáróval a rajthoz",
+    "pl": "Transfer busem lub jeepem na start"
+  },
+  "transferSutjeska": {
+    "sr": "Transfer kombijem ili džipom u NP Sutjeska",
+    "en": "Transfer by minibus or jeep to Sutjeska National Park",
+    "de": "Transfer mit Kleinbus oder Jeep in den Nationalpark Sutjeska",
+    "hu": "Transzfer kisbusszal vagy terepjáróval a Sutjeska Nemzeti Parkba",
+    "pl": "Transfer busem lub jeepem do Parku Narodowego Sutjeska"
+  },
+  "sutjeskaTicket": {
+    "sr": "Posjeta i ulaznica za Nacionalni park Sutjeska",
+    "en": "Visit and entrance ticket to Sutjeska National Park",
+    "de": "Besuch des Nationalparks Sutjeska inkl. Eintritt",
+    "hu": "Látogatás és belépőjegy a Sutjeska Nemzeti Parkba",
+    "pl": "Wizyta i bilet wstępu do Parku Narodowego Sutjeska"
+  },
+  "perucicaVisit": {
+    "sr": "Obilazak vidikovaca i prašume Perućica",
+    "en": "Tour of the viewpoints and the Perućica primeval forest",
+    "de": "Besuch der Aussichtspunkte und des Urwalds Perućica",
+    "hu": "A kilátók és a Perućica őserdő megtekintése",
+    "pl": "Zwiedzanie punktów widokowych i puszczy Perućica"
+  },
+  "canyoning": {
+    "sr": "Kanjoning",
+    "en": "Canyoning",
+    "de": "Canyoning",
+    "hu": "Kanyonozás",
+    "pl": "Canyoning"
+  },
+  "raftingAndPhotoSafari": {
+    "sr": "Aktivnosti: rafting i foto safari",
+    "en": "Activities: rafting and a photo safari",
+    "de": "Aktivitäten: Rafting und Fotosafari",
+    "hu": "Programok: rafting és fotószafari",
+    "pl": "Atrakcje: rafting i fotosafari"
+  },
+  "oneNightBungalow": {
+    "sr": "Jedno noćenje u bungalovu sa sopstvenim kupatilom",
+    "en": "One night in a bungalow with a private bathroom",
+    "de": "Eine Übernachtung im Bungalow mit eigenem Bad",
+    "hu": "Egy éjszaka saját fürdőszobás bungalóban",
+    "pl": "Jeden nocleg w domku z własną łazienką"
+  },
+  "twoNightsBungalow": {
+    "sr": "Dva noćenja u bungalovima sa sopstvenim kupatilom",
+    "en": "Two nights in bungalows with private bathrooms",
+    "de": "Zwei Übernachtungen in Bungalows mit eigenem Bad",
+    "hu": "Két éjszaka saját fürdőszobás bungalókban",
+    "pl": "Dwa noclegi w domkach z własną łazienką"
+  },
+  "threeMeals": {
+    "sr": "Tri obroka — specijaliteti domaće kuhinje",
+    "en": "Three meals — local specialities",
+    "de": "Drei Mahlzeiten mit regionalen Spezialitäten",
+    "hu": "Három étkezés helyi különlegességekkel",
+    "pl": "Trzy posiłki — specjały kuchni regionalnej"
+  },
+  "sixMeals": {
+    "sr": "Šest obroka — specijaliteti domaće kuhinje",
+    "en": "Six meals — local specialities",
+    "de": "Sechs Mahlzeiten mit regionalen Spezialitäten",
+    "hu": "Hat étkezés helyi különlegességekkel",
+    "pl": "Sześć posiłków — specjały kuchni regionalnej"
+  },
+  "lunchOriental": {
+    "sr": "Ručak — specijaliteti domaće i orijentalne kuhinje",
+    "en": "Lunch — local and Oriental-style specialities",
+    "de": "Mittagessen — heimische und orientalische Spezialitäten",
+    "hu": "Ebéd — helyi és keleti különlegességek",
+    "pl": "Obiad — specjały kuchni regionalnej i orientalnej"
+  },
+  "feesInsurance": {
+    "sr": "Sve neophodne takse i osiguranje učesnika",
+    "en": "All necessary fees and participant insurance",
+    "de": "Alle anfallenden Gebühren und die Teilnehmerversicherung",
+    "hu": "Minden szükséges illeték és résztvevői biztosítás",
+    "pl": "Wszystkie niezbędne opłaty i ubezpieczenie uczestników"
+  },
+  "bringRafting": [
+    {
+      "sr": "Lična dokumenta",
+      "en": "Personal ID",
+      "de": "Ausweisdokumente",
+      "hu": "Személyi okmányok",
+      "pl": "Dokumenty tożsamości"
+    },
+    {
+      "sr": "Sportsku odjeću i obuću",
+      "en": "Sportswear and trainers",
+      "de": "Sportkleidung und Sportschuhe",
+      "hu": "Sportruházat és sportcipő",
+      "pl": "Strój i obuwie sportowe"
+    },
+    {
+      "sr": "Peškir da se poslije raftinga posušite",
+      "en": "A towel to dry off after rafting",
+      "de": "Ein Handtuch zum Abtrocknen nach dem Rafting",
+      "hu": "Törölköző a rafting utánra",
+      "pl": "Ręcznik do wytarcia się po spływie"
+    },
+    {
+      "sr": "Kremu za zaštitu od sunca i komaraca",
+      "en": "Sunscreen and insect repellent",
+      "de": "Sonnencreme und Mückenschutz",
+      "hu": "Naptej és szúnyogriasztó",
+      "pl": "Krem z filtrem i środek na komary"
+    },
+    {
+      "sr": "Kupaći kostim, koji se nosi ispod neoprenskog odijela",
+      "en": "Swimwear to wear under the wetsuit",
+      "de": "Badebekleidung für unter den Neoprenanzug",
+      "hu": "Fürdőruha a neoprénruha alá",
+      "pl": "Strój kąpielowy pod piankę"
+    },
+    {
+      "sr": "Foto-aparat ili kameru — i dobro raspoloženje",
+      "en": "A camera — and a good mood",
+      "de": "Eine Kamera — und gute Laune",
+      "hu": "Fényképezőgép vagy kamera — és jókedv",
+      "pl": "Aparat lub kamera — i dobry humor"
+    }
+  ],
+  "bringCanyoning": [
+    {
+      "sr": "Lična dokumenta",
+      "en": "Personal ID",
+      "de": "Ausweisdokumente",
+      "hu": "Személyi okmányok",
+      "pl": "Dokumenty tożsamości"
+    },
+    {
+      "sr": "Sportsku odjeću i obuću",
+      "en": "Sportswear and trainers",
+      "de": "Sportkleidung und Sportschuhe",
+      "hu": "Sportruházat és sportcipő",
+      "pl": "Strój i obuwie sportowe"
+    },
+    {
+      "sr": "Udobnu obuću za hodanje",
+      "en": "Comfortable walking shoes",
+      "de": "Bequeme Schuhe zum Gehen",
+      "hu": "Kényelmes cipő a gyalogláshoz",
+      "pl": "Wygodne buty do chodzenia"
+    },
+    {
+      "sr": "Peškir da se poslije kanjoninga posušite",
+      "en": "A towel to dry off after the canyoning",
+      "de": "Ein Handtuch zum Abtrocknen nach dem Canyoning",
+      "hu": "Törölköző a kanyonozás utánra",
+      "pl": "Ręcznik do wytarcia się po canyoningu"
+    },
+    {
+      "sr": "Kremu za zaštitu od sunca i komaraca",
+      "en": "Sunscreen and insect repellent",
+      "de": "Sonnencreme und Mückenschutz",
+      "hu": "Naptej és szúnyogriasztó",
+      "pl": "Krem z filtrem i środek na komary"
+    },
+    {
+      "sr": "Foto-aparat ili kameru — i dobro raspoloženje",
+      "en": "A camera — and a good mood",
+      "de": "Eine Kamera — und gute Laune",
+      "hu": "Fényképezőgép vagy kamera — és jókedv",
+      "pl": "Aparat lub kamera — i dobry humor"
+    }
+  ],
+  "bringNature": [
+    {
+      "sr": "Lična dokumenta",
+      "en": "Personal ID",
+      "de": "Ausweisdokumente",
+      "hu": "Személyi okmányok",
+      "pl": "Dokumenty tożsamości"
+    },
+    {
+      "sr": "Odjeću prilagođenu boravku u prirodi",
+      "en": "Outdoor clothing",
+      "de": "Outdoor-Kleidung",
+      "hu": "A szabadban töltött naphoz illő ruházat",
+      "pl": "Odzież odpowiednią na pobyt w terenie"
+    },
+    {
+      "sr": "Udobnu, čvrstu obuću za hodanje",
+      "en": "Sturdy, comfortable walking shoes",
+      "de": "Feste, bequeme Schuhe zum Gehen",
+      "hu": "Strapabíró, kényelmes cipő a gyalogláshoz",
+      "pl": "Wygodne, solidne buty do chodzenia"
+    },
+    {
+      "sr": "Ranac, rezervnu majicu, kabanicu i bocu za vodu",
+      "en": "A backpack, a spare T-shirt, a rain jacket and a water bottle",
+      "de": "Rucksack, Ersatz-T-Shirt, Regenjacke und Trinkflasche",
+      "hu": "Hátizsák, váltópóló, esőkabát és kulacs",
+      "pl": "Plecak, zapasową koszulkę, kurtkę przeciwdeszczową i butelkę na wodę"
+    },
+    {
+      "sr": "Kremu za zaštitu od sunca i komaraca",
+      "en": "Sunscreen and insect repellent",
+      "de": "Sonnencreme und Mückenschutz",
+      "hu": "Naptej és szúnyogriasztó",
+      "pl": "Krem z filtrem i środek na komary"
+    },
+    {
+      "sr": "Foto-aparat ili kameru — i dobro raspoloženje",
+      "en": "A camera — and a good mood",
+      "de": "Eine Kamera — und gute Laune",
+      "hu": "Fényképezőgép vagy kamera — és jókedv",
+      "pl": "Aparat lub kamera — i dobry humor"
+    }
+  ],
+  "notesGeneral": [
+    {
+      "sr": "Organizator zadržava pravo da izmijeni raspored aktivnosti iz programa, uz obavezu da o tome blagovremeno obavijesti goste.",
+      "en": "The organiser reserves the right to change the order of the activities in the programme and will inform guests in good time.",
+      "de": "Der Veranstalter behält sich vor, den Ablauf der Aktivitäten zu ändern, und informiert die Gäste rechtzeitig darüber.",
+      "hu": "A szervező fenntartja a jogot a programok sorrendjének módosítására; erről a vendégeket időben tájékoztatja.",
+      "pl": "Organizator zastrzega sobie prawo do zmiany kolejności atrakcji w programie i odpowiednio wcześnie poinformuje o tym gości."
+    },
+    {
+      "sr": "Rezervacija se potvrđuje uplatom akontacije od 30% vrijednosti aranžmana; ostatak se plaća prije početka aranžmana.",
+      "en": "Bookings are confirmed with a 30% deposit; the balance is paid before the programme starts.",
+      "de": "Buchungen werden mit einer Anzahlung von 30 % bestätigt; der Restbetrag ist vor Beginn des Programms zu zahlen.",
+      "hu": "A foglalás 30%-os előleg befizetésével válik érvényessé; a fennmaradó összeget a program kezdete előtt kell rendezni.",
+      "pl": "Rezerwację potwierdza zaliczka w wysokości 30%; resztę płacisz przed rozpoczęciem programu."
+    },
+    {
+      "sr": "Organizator ne snosi odgovornost za oštećenu ili izgubljenu foto, tehničku ili bilo koju drugu opremu učesnika.",
+      "en": "The organiser is not liable for damaged or lost cameras, electronics or any other personal equipment.",
+      "de": "Der Veranstalter haftet nicht für beschädigte oder verlorene Kameras, Elektronik oder sonstige persönliche Ausrüstung.",
+      "hu": "A szervező nem vállal felelősséget a résztvevők megsérült vagy elveszett fényképezőgépeiért, elektronikai eszközeiért és egyéb felszereléséért.",
+      "pl": "Organizator nie odpowiada za uszkodzony lub zgubiony sprzęt fotograficzny, elektroniczny ani inny sprzęt uczestników."
+    },
+    {
+      "sr": "Vegetarijanske obroke ili jelovnik bez određenih namirnica molimo da naručite prije ili na samom početku aranžmana.",
+      "en": "If you need vegetarian meals or a menu without certain ingredients, please let us know before or at the very start of the programme.",
+      "de": "Vegetarische Mahlzeiten oder ein Menü ohne bestimmte Zutaten bestellen Sie bitte vor oder gleich zu Beginn des Programms.",
+      "hu": "Vegetáriánus étkezést vagy bizonyos alapanyagok nélküli menüt kérjük, a program előtt vagy legkésőbb annak elején jelezzen.",
+      "pl": "Posiłki wegetariańskie lub menu bez określonych składników zamów przed rozpoczęciem programu albo na samym jego początku."
+    }
+  ],
+  "notesRafting": [
+    {
+      "sr": "Svi učesnici raftinga dužni su da se pridržavaju uputstava skipera.",
+      "en": "All rafting participants must follow the skipper's instructions.",
+      "de": "Alle Teilnehmer müssen den Anweisungen des Skippers (Bootsführers) folgen.",
+      "hu": "A rafting minden résztvevőjének követnie kell a kormányos utasításait.",
+      "pl": "Wszyscy uczestnicy spływu muszą stosować się do poleceń sternika."
+    },
+    {
+      "sr": "Zaštitna kaciga, prsluk za spasavanje i veslo obavezni su za sve učesnike raftinga.",
+      "en": "A helmet, a life jacket and a paddle are compulsory for every participant.",
+      "de": "Helm, Schwimmweste und Paddel sind für alle Teilnehmer Pflicht.",
+      "hu": "A sisak, a mentőmellény és az evező minden résztvevő számára kötelező.",
+      "pl": "Kask, kamizelka ratunkowa i wiosło są obowiązkowe dla każdego uczestnika."
+    },
+    {
+      "sr": "Unošenje vlastite hrane i pića (alkoholnih i bezalkoholnih) u kamp nije dozvoljeno.",
+      "en": "Bringing your own food and drinks (alcoholic or not) into the camp is not permitted.",
+      "de": "Das Mitbringen eigener Speisen und Getränke (alkoholisch oder alkoholfrei) ins Camp ist nicht gestattet.",
+      "hu": "Saját étel és ital (alkoholos és alkoholmentes) bevitele a táborba nem megengedett.",
+      "pl": "Wnoszenie na teren bazy własnego jedzenia i napojów (alkoholowych i bezalkoholowych) jest zabronione."
+    }
+  ],
+  "childDiscount": {
+    "sr": "Djeca do 12 godina imaju 30% popusta.",
+    "en": "Children up to 12 years of age get a 30% discount.",
+    "de": "Kinder bis 12 Jahre erhalten 30 % Rabatt.",
+    "hu": "12 éves korig a gyermekek 30% kedvezményt kapnak.",
+    "pl": "Dzieci do 12 lat mają 30% zniżki."
+  },
+  "notIncluded": {
+    "sr": "Cijena ne obuhvata vanpansionsku potrošnju niti druge troškove koji nisu predviđeni programom.",
+    "en": "The price does not include extras outside the programme or any other costs not listed in it.",
+    "de": "Nicht im Preis enthalten sind Extras sowie alle Kosten, die nicht im Programm aufgeführt sind.",
+    "hu": "Az ár nem tartalmazza a programon felüli fogyasztást és a programban nem szereplő egyéb költségeket.",
+    "pl": "Cena nie obejmuje dodatkowej konsumpcji ani innych kosztów nieprzewidzianych w programie."
+  }
+}

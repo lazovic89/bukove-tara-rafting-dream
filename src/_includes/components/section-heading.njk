@@ -1,0 +1,15 @@
+{#-
+  sectionHeading(title, subtitle=false, large=false, eyebrow=false)
+  Centered section title (h2) with an optional line of text under it.
+  large:   bigger title on wide screens (used on the home page).
+  eyebrow: optional small label above the title.
+-#}
+{%- macro sectionHeading(title, subtitle=false, large=false, eyebrow=false) -%}
+{%- if eyebrow %}
+<p class="eyebrow mb-3 text-center">{{ eyebrow | t }}</p>
+{%- endif %}
+<h2 class="{{ 'mb-2' if subtitle else 'mb-10' }} text-center text-3xl font-bold text-foreground{{ ' md:text-4xl' if large }}">{{ title | t }}</h2>
+{%- if subtitle %}
+    <p class="mx-auto mb-10 max-w-xl text-center text-muted-foreground">{{ subtitle | t }}</p>
+{%- endif %}
+{%- endmacro %}

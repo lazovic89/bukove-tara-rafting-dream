@@ -1,0 +1,34 @@
+{#-
+  tourCard(tour, cls="", showCategory=false)   one arrangement from src/_data/tours.json
+  Shows photo, name, description, duration, distance (or place), price per person and a button
+  to the arrangement's detail page (src/pages/tour.njk); photo and name link there too.
+  cls: extra classes on the card, e.g. its width in a flex row.
+  showCategory: label with the tour's category (tourCategories.json) on the photo, for mixed lists.
+  "featured": true adds an accent ring and the "Most popular" badge.
+-#}
+{%- from "components/icon.njk" import icon with context -%}
+
+{%- macro tourCard(tour, cls="", showCategory=false) -%}
+{%- set im = tour.image | img -%}
+{%- set href = tour.id | pageUrl -%}
+<div class="card{{ ' ' + cls if cls }}" style="padding:0;overflow:hidden;{% if tour.featured %}box-shadow:0 0 0 2px hsl(var(--accent));{% endif %}">
+        <a href="{{ href }}" tabindex="-1" aria-hidden="true" class="relative block overflow-hidden"><img src="{{ im.src }}" alt="{{ im.alt | t }}" class="w-full h-48 object-cover" loading="lazy" />
+          {%- if showCategory %}
+          {%- set category = (tourCategories | where("id", tour.category)) | first %}
+          <span class="image-tag">{{ icon(category.icon) }}{{ category.title | t }}</span>
+          {%- endif %}</a>
+        <div class="p-6 flex flex-col flex-1">
+          {%- if tour.featured %}
+          <span class="mb-3 inline-block self-start rounded-full bg-accent px-3 py-1 text-xs font-semibold text-accent-foreground">{{ strings.mostPopular | t }}</span>
+          {%- endif %}
+          <h3 class="mb-2 text-xl font-bold text-foreground"><a href="{{ href }}" class="hover:text-primary">{{ tour.name | t }}</a></h3>
+          <p class="mb-4 text-sm text-muted-foreground">{{ tour.description | t }}</p>
+          <div class="mt-auto space-y-2 text-sm">
+            <div class="flex items-center gap-2 text-muted-foreground"><span class="text-accent">{{ icon("clock") }}</span>{{ tour.duration | t }}</div>
+            <div class="flex items-center gap-2 text-muted-foreground"><span class="text-accent">{{ icon("map-pin") }}</span>{{ tour.distance | t }}</div>
+            <p class="mt-4 text-lg font-bold text-foreground">{{ strings.pricePerPerson | t | fmt({ price: tour.price }) }}</p>
+          </div>
+          <a href="{{ href }}" class="btn-accent mt-4">{{ strings.details | t }} {{ icon("chevron-right") }}</a>
+        </div>
+      </div>
+{%- endmacro %}

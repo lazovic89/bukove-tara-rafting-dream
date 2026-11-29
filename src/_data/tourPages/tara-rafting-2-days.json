@@ -1,0 +1,116 @@
+{
+  "slug": {
+    "sr": "rafting-tarom-2-dana.html",
+    "en": "tara-rafting-2-days.html",
+    "de": "tara-rafting-2-tage.html",
+    "hu": "tara-rafting-2-nap.html",
+    "pl": "rafting-tara-2-dni.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Rafting Tarom 2 dana: program i cijena — Bukovi Tare",
+      "en": "Tara rafting, 2 days: itinerary & price — Bukovi Tare",
+      "de": "Tara-Rafting, 2 Tage: Programm & Preis — Bukovi Tare",
+      "hu": "Tara rafting, 2 nap: program és ár — Bukovi Tare",
+      "pl": "Rafting na Tarze, 2 dni: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Dvodnevni rafting na Tari: dolazak poslijepodne, večera i noćenje u bungalovu, sutradan rafting kroz kanjon i ručak. Tri obroka, oprema i skiperi uključeni.",
+      "en": "Two days of Tara rafting: arrive in the afternoon, dinner and a night in a bungalow, then a day on the river and lunch. Three meals, gear and skippers included.",
+      "de": "Zwei Tage Tara-Rafting: Anreise am Nachmittag, Abendessen und Übernachtung im Bungalow, dann Rafting und Mittagessen. Drei Mahlzeiten, Ausrüstung und Skipper inklusive.",
+      "hu": "Kétnapos rafting a Tarán: délutáni érkezés, vacsora és éjszaka bungalóban, másnap rafting és ebéd. Három étkezés, felszerelés és kormányosok az árban.",
+      "pl": "Dwudniowy rafting na Tarze: przyjazd po południu, kolacja i nocleg w domku, następnego dnia spływ i obiad. Trzy posiłki, sprzęt i sternicy w cenie."
+    }
+  },
+  "hero": {
+    "image": "tara-veslanje-u-brzacima"
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "use": "arrivalWelcome"
+        },
+        {
+          "use": "settleIn"
+        },
+        {
+          "use": "dinnerGoulashOrGrill"
+        },
+        {
+          "use": "nightBungalows"
+        }
+      ]
+    },
+    {
+      "steps": [
+        {
+          "use": "raftingDay"
+        },
+        {
+          "use": "raftingLunch"
+        },
+        {
+          "use": "restAfterLunch"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "sr": "17 km raftinga",
+      "en": "17 km of rafting",
+      "de": "17 km Rafting",
+      "hu": "17 km rafting",
+      "pl": "17 km raftingu"
+    },
+    {
+      "use": "oneNightBungalow"
+    },
+    {
+      "use": "gearRafting"
+    },
+    {
+      "use": "skippers"
+    },
+    {
+      "use": "transferStart"
+    },
+    {
+      "use": "threeMeals"
+    },
+    {
+      "use": "feesInsurance"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringRafting"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "notesRafting"
+    },
+    {
+      "use": "childDiscount"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "gallery": {
+    "name": "tara-rafting-2-days",
+    "images": [
+      "tara-veslanje-u-brzacima",
+      "rafting-tara-teambuilding",
+      "vodopad-na-tari",
+      "rafting-tarom-teambuilding",
+      "domestic-food",
+      "rakija-domestic-drink"
+    ]
+  }
+}

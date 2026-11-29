@@ -1,0 +1,22 @@
+{#-
+  Language switcher: links to the current page (pageKey) in every language from languages.json.
+  langSwitch()        desktop dropdown (<details>; closed on outside click by a script in base.njk)
+  langSwitchMobile()  row of buttons in the mobile menu
+-#}
+{%- from "components/icon.njk" import icon with context -%}
+
+{%- macro langSwitch() -%}
+<details class="lang-switch"><summary aria-label="{{ languages[lang].name }}">{{ icon("globe") }}{{ languages[lang].label }}{{ icon("chevron-down") }}</summary><ul>
+  {%- for code, language in languages -%}
+  <li><a href="{{ pageKey | pageUrl(code) }}" hreflang="{{ code }}" lang="{{ code }}"{% if code == lang %} class="active" aria-current="true"{% endif %}>{{ language.name }}<span>{{ language.label }}</span></a></li>
+  {%- endfor -%}
+</ul></details>
+{%- endmacro %}
+
+{%- macro langSwitchMobile() -%}
+<div class="lang-switch-mobile">
+  {%- for code, language in languages -%}
+  <a href="{{ pageKey | pageUrl(code) }}" hreflang="{{ code }}" lang="{{ code }}" title="{{ language.name }}"{% if code == lang %} class="active" aria-current="true"{% endif %}>{{ language.label }}</a>
+  {%- endfor -%}
+</div>
+{%- endmacro %}

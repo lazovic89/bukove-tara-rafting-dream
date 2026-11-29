@@ -1,0 +1,24 @@
+---
+pageKey: accommodation
+---
+{#- Accommodation page. Content: src/_data/pages/accommodation.json, rooms.json, amenities.json -#}
+{%- set p = pages[pageKey] -%}
+{%- from "components/hero.njk" import pageHero with context -%}
+{%- from "components/split-section.njk" import splitSection with context -%}
+{%- from "components/section-heading.njk" import sectionHeading with context -%}
+{%- from "components/room-card.njk" import roomCard with context %}
+
+{{ pageHero(p.hero) }}
+
+<section class="py-16 lg:py-24">
+  <div class="container mx-auto px-4">
+    {{ sectionHeading(p.rooms.title) }}
+    <div class="grid gap-6 md:grid-cols-3">
+      {%- for room in rooms %}
+      {{ roomCard(room) }}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{{ splitSection(p.food, muted=true) }}

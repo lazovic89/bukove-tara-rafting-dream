@@ -1,0 +1,13 @@
+{#-
+  iconList(items, iconName="check")
+  Bulleted list with an icon in front of each item (e.g. "What's included", nearby attractions).
+-#}
+{%- from "components/icon.njk" import icon with context -%}
+
+{%- macro iconList(items, iconName="check") -%}
+<ul class="space-y-3">
+        {%- for item in items %}
+        <li class="flex items-start gap-3 text-muted-foreground"><span class="text-secondary mt-0.5" style="flex-shrink:0">{{ icon(iconName, cls="", size=20) }}</span>{{ item | t }}</li>
+        {%- endfor %}
+      </ul>
+{%- endmacro %}

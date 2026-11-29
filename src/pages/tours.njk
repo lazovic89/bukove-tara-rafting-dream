@@ -1,0 +1,52 @@
+---
+pageKey: tours
+---
+{#- All tours page: every arrangement from tours.json, grouped by tourCategories.json.
+    Content: src/_data/pages/tours.json -#}
+{%- set p = pages[pageKey] -%}
+{%- from "components/icon.njk" import icon with context -%}
+{%- from "components/hero.njk" import pageHero with context -%}
+{%- from "components/split-section.njk" import splitSection with context -%}
+{%- from "components/section-heading.njk" import sectionHeading with context -%}
+{%- from "components/tour-card.njk" import tourCard with context -%}
+{%- from "components/icon-list.njk" import iconList with context -%}
+{%- from "components/gallery.njk" import gallery with context %}
+
+{{ pageHero(p.hero) }}
+
+<section class="pt-16 pb-8 lg:pt-24 lg:pb-12">
+  <div class="container mx-auto px-4">
+    {{ sectionHeading(p.intro.title, p.intro.text) }}
+    <nav class="flex flex-wrap justify-center gap-3">
+      {%- for category in tourCategories %}
+      {%- set count = (tours | where("category", category.id)) | length %}
+      <a href="#{{ category.id }}" class="btn-outline-dark" style="border-radius:9999px">{{ category.title | t }} <span class="text-muted-foreground">({{ count }})</span></a>
+      {%- endfor %}
+    </nav>
+  </div>
+</section>
+
+{%- for category in tourCategories %}
+<section id="{{ category.id }}" class="{{ 'bg-muted ' if loop.index is odd }}py-16 lg:py-24" style="scroll-margin-top:64px">
+  <div class="container mx-auto px-4">
+    {{ sectionHeading(category.title, category.text) }}
+    <div class="flex flex-wrap justify-center gap-6">
+      {%- for tour in tours | where("category", category.id) %}
+      {{ tourCard(tour, cls="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]") }}
+      {%- endfor %}
+    </div>
+    {%- if category.page %}
+    <div class="mt-10 text-center">
+      <a href="{{ category.page | pageUrl }}" class="btn-outline-dark">{{ category.linkLabel | t }} {{ icon("chevron-right") }}</a>
+    </div>
+    {%- endif %}
+  </div>
+</section>
+{%- endfor %}
+
+{% call splitSection(p.goodToKnow, muted=tourCategories.length is even) %}
+      <h2 class="mb-6 text-3xl font-bold text-foreground">{{ p.goodToKnow.title | t }}</h2>
+      {{ iconList(p.goodToKnow.items, "check") }}
+{%- endcall %}
+
+{{ gallery(p.gallery, muted=tourCategories.length is odd) }}

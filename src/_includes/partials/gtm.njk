@@ -1,0 +1,11 @@
+{#-
+  Google tag (Google Tag Manager container, id in site.json).
+  Google requires it right after <head>, exactly once per page. This is the only copy:
+  base.njk and 404.njk include it. Never paste the tag into a page directly.
+-#}
+<script async src="https://www.googletagmanager.com/gtm.js?id={{ site.googleTagId }}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>

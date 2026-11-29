@@ -1,0 +1,96 @@
+{
+  "slug": {
+    "sr": "kontakt.html",
+    "en": "contact.html",
+    "de": "kontakt.html",
+    "hu": "kapcsolat.html",
+    "pl": "kontakt.html"
+  },
+  "nav": {
+    "sr": "Kontakt",
+    "en": "Contact",
+    "de": "Kontakt",
+    "hu": "Kapcsolat",
+    "pl": "Kontakt"
+  },
+  "seo": {
+    "title": {
+      "sr": "Kontakt — Bukovi Tare",
+      "en": "Contact and Booking — Bukovi Tare",
+      "de": "Kontakt und Buchung — Bukovi Tare",
+      "hu": "Kapcsolat és foglalás — Bukovi Tare",
+      "pl": "Kontakt i rezerwacja — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Kontaktirajte Bukovi Tare za rezervaciju raftinga i smještaja na rijeci Tari.",
+      "en": "Contact Bukovi Tare to book rafting and accommodation on the Tara River.",
+      "de": "Kontaktieren Sie Bukovi Tare und buchen Sie Rafting und Unterkunft an der Tara.",
+      "hu": "Lépjen kapcsolatba a Bukovi Tare csapatával, és foglaljon raftingot és szállást a Tara folyón.",
+      "pl": "Skontaktuj się z Bukovi Tare i zarezerwuj rafting oraz nocleg nad rzeką Tarą."
+    }
+  },
+  "hero": {
+    "image": "hero-tara",
+    "title": {
+      "sr": "Kontakt",
+      "en": "Contact",
+      "de": "Kontakt",
+      "hu": "Kapcsolat",
+      "pl": "Kontakt"
+    },
+    "subtitle": {
+      "sr": "Javite nam se — tu smo za vas",
+      "en": "Get in touch — we're here for you",
+      "de": "Melden Sie sich — wir sind für Sie da",
+      "hu": "Írjon vagy hívjon — szívesen segítünk",
+      "pl": "Napisz lub zadzwoń — chętnie pomożemy"
+    }
+  },
+  "info": {
+    "title": {
+      "sr": "Kontakt informacije",
+      "en": "Contact information",
+      "de": "Kontaktdaten",
+      "hu": "Elérhetőségek",
+      "pl": "Dane kontaktowe"
+    },
+    "address": {
+      "sr": "Hum bb, Foča — kanjon rijeke Tare, Bosna i Hercegovina",
+      "en": "Hum bb, Foča — Tara River Canyon, Bosnia and Herzegovina",
+      "de": "Hum bb, Foča — Tara-Schlucht, Bosnien und Herzegowina",
+      "hu": "Hum bb, Foča — Tara-kanyon, Bosznia-Hercegovina",
+      "pl": "Hum bb, Foča — kanion rzeki Tary, Bośnia i Hercegowina"
+    },
+    "messaging": "WhatsApp / Viber"
+  },
+  "directions": {
+    "title": {
+      "sr": "Kako doći?",
+      "en": "How to get here",
+      "de": "Anreise",
+      "hu": "Megközelítés",
+      "pl": "Jak dojechać?"
+    },
+    "text": {
+      "sr": "Kamp Bukovi Tare se nalazi u kanjonu rijeke Tare. Pristup je moguć automobilom iz pravca Foče, Pljevlja ili Žabljaka.",
+      "en": "Bukovi Tare camp is located in the Tara River canyon. You can reach us by car from Foča, Pljevlja or Žabljak.",
+      "de": "Das Camp Bukovi Tare liegt in der Tara-Schlucht. Sie erreichen uns mit dem Auto aus Richtung Foča, Pljevlja oder Žabljak.",
+      "hu": "A Bukovi Tare tábor a Tara-kanyonban található. Autóval Foča, Pljevlja vagy Žabljak felől közelíthető meg.",
+      "pl": "Baza Bukovi Tare znajduje się w kanionie rzeki Tary. Dojedziesz do nas samochodem od strony Foczy, Pljevlji lub Żabljaka."
+    },
+    "mapTitle": {
+      "sr": "Lokacija kampa Bukovi Tare na Google mapi",
+      "en": "Bukovi Tare camp location on Google Maps",
+      "de": "Lage des Camps Bukovi Tare auf Google Maps",
+      "hu": "A Bukovi Tare tábor helye a Google Térképen",
+      "pl": "Lokalizacja bazy Bukovi Tare w Mapach Google"
+    },
+    "button": {
+      "sr": "Navigacija do kampa (Google Maps)",
+      "en": "Get directions (Google Maps)",
+      "de": "Route zum Camp (Google Maps)",
+      "hu": "Útvonaltervezés a táborhoz (Google Térkép)",
+      "pl": "Wyznacz trasę do bazy (Mapy Google)"
+    }
+  }
+}

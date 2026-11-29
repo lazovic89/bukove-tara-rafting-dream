@@ -1,0 +1,602 @@
+{
+  "hero-tara": {
+    "src": "/assets/hero-tara.jpg",
+    "alt": {
+      "sr": "Kanjon rijeke Tare",
+      "en": "Tara River Canyon",
+      "de": "Tara-Schlucht",
+      "hu": "Tara-kanyon",
+      "pl": "Kanion rzeki Tary"
+    }
+  },
+  "hiking": {
+    "src": "/assets/hiking.jpg",
+    "alt": {
+      "sr": "Planinarenje u okolini kanjona Tare",
+      "en": "Hiking near the Tara canyon",
+      "de": "Wandern an der Tara-Schlucht",
+      "hu": "Túrázás a Tara-kanyon környékén",
+      "pl": "Piesze wędrówki w okolicy kanionu Tary"
+    }
+  },
+  "food": {
+    "src": "/assets/food.jpg",
+    "alt": {
+      "sr": "Tradicionalna domaća hrana",
+      "en": "Traditional home-cooked food",
+      "de": "Traditionelle hausgemachte Gerichte",
+      "hu": "Hagyományos házias ételek",
+      "pl": "Tradycyjne domowe jedzenie"
+    }
+  },
+  "tara-boats-on-steady-water": {
+    "src": "/assets/images/tara-boats-on-steady-water.jpg",
+    "alt": {
+      "sr": "Čamci na mirnoj vodi rijeke Tare",
+      "en": "Rafts on calm water on the Tara",
+      "de": "Schlauchboote auf ruhigem Wasser der Tara",
+      "hu": "Raftok a Tara nyugodt vizén",
+      "pl": "Pontony na spokojnej wodzie Tary"
+    }
+  },
+  "boat-in-tara-rapids": {
+    "src": "/assets/images/boat-in-tara-rapids.jpg",
+    "alt": {
+      "sr": "Čamac u brzacima Tare",
+      "en": "Raft in the Tara rapids",
+      "de": "Schlauchboot in den Stromschnellen der Tara",
+      "hu": "Raft a Tara zúgóiban",
+      "pl": "Ponton na bystrzach Tary"
+    }
+  },
+  "rafting-tara-boats-resting": {
+    "src": "/assets/images/rafting-tara-boats-resting.jpg",
+    "alt": {
+      "sr": "Rafting čamci na obali Tare",
+      "en": "Rafts resting on the Tara riverbank",
+      "de": "Schlauchboote am Ufer der Tara",
+      "hu": "Raftok a Tara partján",
+      "pl": "Pontony na brzegu Tary"
+    }
+  },
+  "boat-on-tara-from-air-view": {
+    "src": "/assets/images/boat-on-tara-from-air-view.jpg",
+    "alt": {
+      "sr": "Čamac na Tari iz ptičje perspektive",
+      "en": "Aerial view of a raft on the Tara",
+      "de": "Schlauchboot auf der Tara aus der Vogelperspektive",
+      "hu": "Raft a Tara folyón madártávlatból",
+      "pl": "Ponton na Tarze z lotu ptaka"
+    }
+  },
+  "djurdjevica-tara-bridge": {
+    "src": "/assets/images/djurdjevica-tara-bridge.jpg",
+    "alt": {
+      "sr": "Most na Đurđevića Tari",
+      "en": "Đurđevića Tara Bridge",
+      "de": "Đurđevića-Tara-Brücke",
+      "hu": "A Đurđevića Tara-híd",
+      "pl": "Most Đurđevića Tara"
+    }
+  },
+  "tara-boat-and-swimmers": {
+    "src": "/assets/images/tara-boat-and-swimmers.jpg",
+    "alt": {
+      "sr": "Čamac i kupači na Tari",
+      "en": "Raft and swimmers on the Tara",
+      "de": "Schlauchboot und Schwimmer auf der Tara",
+      "hu": "Raft és fürdőzők a Tarán",
+      "pl": "Ponton i pływacy na Tarze"
+    }
+  },
+  "rafting-tara-porodicno": {
+    "src": "/assets/images/rafting-tara-porodicno.jpg",
+    "alt": {
+      "sr": "Porodični rafting na Tari",
+      "en": "Family rafting on the Tara",
+      "de": "Familien-Rafting auf der Tara",
+      "hu": "Családi rafting a Tarán",
+      "pl": "Rodzinny rafting na Tarze"
+    }
+  },
+  "rafting-tara-adrenaline-boat-in-rapids": {
+    "src": "/assets/images/rafting-tara-adrenaline-boat-in-rapids.jpg",
+    "alt": {
+      "sr": "Adrenalinski rafting kroz brzake Tare",
+      "en": "Adrenaline rafting through the Tara rapids",
+      "de": "Adrenalin pur in den Stromschnellen der Tara",
+      "hu": "Adrenalin a Tara zúgóiban",
+      "pl": "Adrenalina na bystrzach Tary"
+    }
+  },
+  "tara-raft-crew": {
+    "src": "/assets/images/tara-raft-crew.jpg",
+    "alt": {
+      "sr": "Rafting posada na Tari",
+      "en": "Rafting crew on the Tara",
+      "de": "Rafting-Crew auf der Tara",
+      "hu": "Raftos csapat a Tarán",
+      "pl": "Załoga pontonu na Tarze"
+    }
+  },
+  "rafting-start-tara": {
+    "src": "/assets/images/rafting-start-tara.jpg",
+    "alt": {
+      "sr": "Početak rafting ture na Tari",
+      "en": "Start of a rafting trip on the Tara",
+      "de": "Start der Rafting-Tour auf der Tara",
+      "hu": "A raftingtúra indulása a Tarán",
+      "pl": "Start spływu na Tarze"
+    }
+  },
+  "tara-veslanje-u-brzacima": {
+    "src": "/assets/images/tara-veslanje-u-brzacima.jpg",
+    "alt": {
+      "sr": "Veslanje u brzacima Tare",
+      "en": "Paddling through the Tara rapids",
+      "de": "Paddeln in den Stromschnellen der Tara",
+      "hu": "Evezés a Tara zúgóiban",
+      "pl": "Wiosłowanie na bystrzach Tary"
+    }
+  },
+  "jump-from-rock-tara-rafting": {
+    "src": "/assets/images/jump-from-rock-tara-rafting.jpg",
+    "alt": {
+      "sr": "Skok sa stijene tokom raftinga na Tari",
+      "en": "Cliff jumping during Tara rafting",
+      "de": "Sprung vom Felsen beim Tara-Rafting",
+      "hu": "Sziklaugrás raftingolás közben a Tarán",
+      "pl": "Skok ze skały podczas spływu Tarą"
+    }
+  },
+  "rafting-tara-teambuilding": {
+    "src": "/assets/images/rafting-tara-teambuilding.jpg",
+    "alt": {
+      "sr": "Teambuilding rafting na Tari",
+      "en": "Team building rafting on the Tara",
+      "de": "Teambuilding-Rafting auf der Tara",
+      "hu": "Csapatépítő rafting a Tarán",
+      "pl": "Rafting integracyjny na Tarze"
+    }
+  },
+  "rafting-tara-view-from-boat": {
+    "src": "/assets/images/rafting-tara-view-from-boat.jpg",
+    "alt": {
+      "sr": "Pogled iz čamca na Tari",
+      "en": "View from the raft on the Tara",
+      "de": "Blick vom Schlauchboot auf der Tara",
+      "hu": "Kilátás a raftból a Tarán",
+      "pl": "Widok z pontonu na Tarze"
+    }
+  },
+  "pogled-na-trnovacko-jezero": {
+    "src": "/assets/images/pogled-na-trnovacko-jezero.jpg",
+    "alt": {
+      "sr": "Pogled na Trnovačko jezero",
+      "en": "View of Trnovačko Lake",
+      "de": "Blick auf den Trnovačko-See",
+      "hu": "Kilátás a Trnovačko-tóra",
+      "pl": "Widok na jezioro Trnovačko"
+    }
+  },
+  "prijevor-hiking-view-point-sunfall": {
+    "src": "/assets/images/prijevor-hiking-view-point-sunfall.jpg",
+    "alt": {
+      "sr": "Zalazak sunca sa vidikovca Prijevor",
+      "en": "Sunset from the Prijevor viewpoint",
+      "de": "Sonnenuntergang am Aussichtspunkt Prijevor",
+      "hu": "Naplemente a Prijevor-kilátóból",
+      "pl": "Zachód słońca z punktu widokowego Prijevor"
+    }
+  },
+  "durmitor-national-park-bench": {
+    "src": "/assets/images/durmitor-national-park-bench.jpg",
+    "alt": {
+      "sr": "Klupa u Nacionalnom parku Durmitor",
+      "en": "Bench in Durmitor National Park",
+      "de": "Bank im Nationalpark Durmitor",
+      "hu": "Pad a Durmitor Nemzeti Parkban",
+      "pl": "Ławka w Parku Narodowym Durmitor"
+    }
+  },
+  "orlovacko-jezero-zelengora": {
+    "src": "/assets/images/orlovacko-jezero-zelengora.jpg",
+    "alt": {
+      "sr": "Orlovačko jezero na Zelengori",
+      "en": "Orlovačko Lake on Zelengora",
+      "de": "Orlovačko-See in der Zelengora",
+      "hu": "Az Orlovačko-tó a Zelengora-hegységben",
+      "pl": "Jezioro Orlovačko w górach Zelengora"
+    }
+  },
+  "perucica-vodopad": {
+    "src": "/assets/images/perucica-vodopad.jpg",
+    "alt": {
+      "sr": "Vodopad u prašumi Perućica",
+      "en": "Waterfall in the Perućica forest",
+      "de": "Wasserfall im Urwald Perućica",
+      "hu": "Vízesés a Perućica őserdőben",
+      "pl": "Wodospad w puszczy Perućica"
+    }
+  },
+  "tara-waterfall": {
+    "src": "/assets/images/tara-waterfall.jpg",
+    "alt": {
+      "sr": "Vodopad na Tari",
+      "en": "Waterfall on the Tara",
+      "de": "Wasserfall an der Tara",
+      "hu": "Vízesés a Tara partján",
+      "pl": "Wodospad nad Tarą"
+    }
+  },
+  "Canyoning-03": {
+    "src": "/assets/images/Canyoning-03.jpg",
+    "alt": {
+      "sr": "Kanjoning u okolini Tare",
+      "en": "Canyoning near the Tara",
+      "de": "Canyoning an der Tara",
+      "hu": "Kanyonozás a Tara környékén",
+      "pl": "Canyoning w okolicy Tary"
+    }
+  },
+  "velenici-horse": {
+    "src": "/assets/images/velenici-horse.jpg",
+    "alt": {
+      "sr": "Konji u Velenićima",
+      "en": "Horses at Velenići",
+      "de": "Pferde in Velenići",
+      "hu": "Lovak a velenići ménesben",
+      "pl": "Konie w stadninie Velenići"
+    }
+  },
+  "trnovacko-jezero-jesen": {
+    "src": "/assets/images/trnovacko-jezero-jesen.jpg",
+    "alt": {
+      "sr": "Trnovačko jezero u jesen",
+      "en": "Trnovačko Lake in autumn",
+      "de": "Trnovačko-See im Herbst",
+      "hu": "A Trnovačko-tó ősszel",
+      "pl": "Jezioro Trnovačko jesienią"
+    }
+  },
+  "rafting-tara-rucak": {
+    "src": "/assets/images/ture/rafting-tara-rucak.jpg",
+    "alt": {
+      "sr": "Rafting na Tari + Ručak",
+      "en": "Tara Rafting + Lunch",
+      "de": "Tara-Rafting + Mittagessen",
+      "hu": "Tara rafting + ebéd",
+      "pl": "Rafting na Tarze + obiad"
+    }
+  },
+  "rafting-tara-2-dana": {
+    "src": "/assets/images/ture/rafting-tara-2-dana.jpg",
+    "alt": {
+      "sr": "Rafting na Tari 2 dana",
+      "en": "Tara rafting, 2 days",
+      "de": "Tara-Rafting, 2 Tage",
+      "hu": "Tara rafting, 2 nap",
+      "pl": "Rafting na Tarze, 2 dni"
+    }
+  },
+  "rafting-tara-3-dana": {
+    "src": "/assets/images/ture/rafting-tara-3-dana.jpg",
+    "alt": {
+      "sr": "Rafting na Tari 3 dana",
+      "en": "Tara rafting, 3 days",
+      "de": "Tara-Rafting, 3 Tage",
+      "hu": "Tara rafting, 3 nap",
+      "pl": "Rafting na Tarze, 3 dni"
+    }
+  },
+  "rafting-tara-80-km": {
+    "src": "/assets/images/ture/rafting-tara-80-km.jpg",
+    "alt": {
+      "sr": "Rafting na Tari 80 km",
+      "en": "Tara Rafting 80 km",
+      "de": "Tara-Rafting 80 km",
+      "hu": "Tara rafting 80 km",
+      "pl": "Rafting na Tarze 80 km"
+    }
+  },
+  "rafting-foto-safari-velenici": {
+    "src": "/assets/images/ture/rafting-foto-safari-velenici.jpg",
+    "alt": {
+      "sr": "Rafting + Foto safari Velenići",
+      "en": "Rafting + Photo Safari Velenići",
+      "de": "Rafting + Fotosafari Velenići",
+      "hu": "Rafting + fotószafari Velenići",
+      "pl": "Rafting + fotosafari Velenići"
+    }
+  },
+  "rafting-foto-safari-perucica": {
+    "src": "/assets/images/ture/rafting-foto-safari-perucica.jpg",
+    "alt": {
+      "sr": "Rafting + Foto safari Perućica",
+      "en": "Rafting + Photo Safari Perućica",
+      "de": "Rafting + Fotosafari Perućica",
+      "hu": "Rafting + fotószafari Perućica",
+      "pl": "Rafting + fotosafari Perućica"
+    }
+  },
+  "kanjoning-nevidio": {
+    "src": "/assets/images/ture/kanjoning-nevidio.jpg",
+    "alt": {
+      "sr": "Kanjoning kroz kanjon Nevidio",
+      "en": "Canyoning in the Nevidio gorge",
+      "de": "Canyoning in der Nevidio-Schlucht",
+      "hu": "Kanyonozás a Nevidio-szurdokban",
+      "pl": "Canyoning w kanionie Nevidio"
+    }
+  },
+  "kanjoning-hrcavka": {
+    "src": "/assets/images/ture/kanjoning-hrcavka.jpg",
+    "alt": {
+      "sr": "Spuštanje niz slap u kanjonu Hrčavke",
+      "en": "Sliding down a cascade in the Hrčavka gorge",
+      "de": "Rutschpartie über eine Kaskade in der Hrčavka-Schlucht",
+      "hu": "Csúszás egy zuhatagon a Hrčavka-szurdokban",
+      "pl": "Zjazd po kaskadzie w wąwozie Hrčavki"
+    }
+  },
+  "foto-safari-perucica": {
+    "src": "/assets/images/ture/foto-safari-perucica.jpg",
+    "alt": {
+      "sr": "Bukova šuma u prašumi Perućica",
+      "en": "Beech trees in the Perućica primeval forest",
+      "de": "Buchen im Urwald Perućica",
+      "hu": "Bükkfák a Perućica őserdőben",
+      "pl": "Buki w puszczy Perućica"
+    }
+  },
+  "foto-safari-velenici": {
+    "src": "/assets/images/ture/foto-safari-velenici.jpg",
+    "alt": {
+      "sr": "Konj na ergeli konjičkog kluba Velenići",
+      "en": "A horse at the Velenići horse club",
+      "de": "Ein Pferd im Reitclub Velenići",
+      "hu": "Ló a velenići lovasklubban",
+      "pl": "Koń w klubie jeździeckim Velenići"
+    }
+  },
+  "foto-safari-zelengora": {
+    "src": "/assets/images/ture/foto-safari-zelengora.jpg",
+    "alt": {
+      "sr": "Jezero na Zelengori u jesen",
+      "en": "A Zelengora lake in autumn",
+      "de": "Ein See auf der Zelengora im Herbst",
+      "hu": "Egy tó a Zelengorán ősszel",
+      "pl": "Jezioro na Zelengorze jesienią"
+    }
+  },
+  "planinarenje-trnovacko-jezero": {
+    "src": "/assets/images/ture/planinarenje-trnovacko-jezero.jpg",
+    "alt": {
+      "sr": "Pogled na Trnovačko jezero sa planinarske staze",
+      "en": "Trnovačko Lake seen from the hiking trail",
+      "de": "Blick vom Wanderweg auf den Trnovačko-See",
+      "hu": "A Trnovačko-tó a túraösvényről",
+      "pl": "Jezioro Trnovačko widziane ze szlaku"
+    }
+  },
+  "konj-kod-trnovackog-jezera": {
+    "src": "/assets/images/konj-kod-trnovackog-jezera.jpg",
+    "alt": {
+      "sr": "Konj pase kraj Trnovačkog jezera",
+      "en": "A horse grazing by Trnovačko Lake",
+      "de": "Ein Pferd grast am Trnovačko-See",
+      "hu": "Legelésző ló a Trnovačko-tó partján",
+      "pl": "Koń pasący się nad Jeziorem Trnovačko"
+    }
+  },
+  "zelengora-jezero-jesen": {
+    "src": "/assets/images/zelengora-jezero-jesen.jpg",
+    "alt": {
+      "sr": "Jesenje boje na jezeru Zelengore",
+      "en": "Autumn colours on a Zelengora lake",
+      "de": "Herbstfarben an einem See der Zelengora",
+      "hu": "Őszi színek egy zelengorai tónál",
+      "pl": "Jesienne barwy nad jeziorem Zelengory"
+    }
+  },
+  "kanjoning-nevidio-vodopad": {
+    "src": "/assets/images/kanjoning-nevidio-vodopad.jpg",
+    "alt": {
+      "sr": "Kanjoning pored vodopada",
+      "en": "Canyoning beside a waterfall",
+      "de": "Canyoning neben einem Wasserfall",
+      "hu": "Kanyonozás egy vízesés mellett",
+      "pl": "Canyoning obok wodospadu"
+    }
+  },
+  "Kanjoning-02": {
+    "src": "/assets/images/Kanjoning-02.jpg",
+    "alt": {
+      "sr": "Kanjoning u kanjonu Hrčavke",
+      "en": "Canyoning in the Hrčavka gorge",
+      "de": "Canyoning in der Hrčavka-Schlucht",
+      "hu": "Kanyonozás a Hrčavka-szurdokban",
+      "pl": "Canyoning w wąwozie Hrčavki"
+    }
+  },
+  "hero-bukovi-tare": {
+    "src": "/assets/images/hero-bukovi-tare.jpg",
+    "alt": {
+      "sr": "Rafting kamp Bukovi Tare — čamac u brzacima Tare",
+      "en": "Bukovi Tare rafting camp — a raft in the Tara rapids",
+      "de": "Rafting-Camp Bukovi Tare — ein Boot in den Stromschnellen der Tara",
+      "hu": "Bukovi Tare raftingtábor — raft a Tara zúgóiban",
+      "pl": "Baza raftingowa Bukovi Tare — ponton na bystrzach Tary"
+    }
+  },
+  "vodopad-na-tari": {
+    "src": "/assets/images/vodopad-na-tari.jpg",
+    "alt": {
+      "sr": "Vodopad u kanjonu Tare",
+      "en": "A waterfall in the Tara canyon",
+      "de": "Wasserfall in der Tara-Schlucht",
+      "hu": "Vízesés a Tara-kanyonban",
+      "pl": "Wodospad w kanionie Tary"
+    }
+  },
+  "perucica-vodopad-skakavac": {
+    "src": "/assets/images/perucica-vodopad-skakavac.jpg",
+    "alt": {
+      "sr": "Vodopad Skakavac u prašumi Perućica",
+      "en": "The Skakavac waterfall in the Perućica primeval forest",
+      "de": "Der Wasserfall Skakavac im Urwald Perućica",
+      "hu": "A Skakavac-vízesés a Perućica őserdőben",
+      "pl": "Wodospad Skakavac w puszczy Perućica"
+    }
+  },
+  "konjicki-klub-velenici": {
+    "src": "/assets/images/konjicki-klub-velenici.jpg",
+    "alt": {
+      "sr": "Arapski konji na ergeli u Velenićima",
+      "en": "Arabian horses at the Velenići stud farm",
+      "de": "Araberpferde auf dem Gestüt in Velenići",
+      "hu": "Arab lovak a velenići ménesben",
+      "pl": "Konie arabskie w stadninie w Velenići"
+    }
+  },
+  "Trnovacko-jezero": {
+    "src": "/assets/images/Trnovacko-jezero.jpg",
+    "alt": {
+      "sr": "Trnovačko jezero okruženo planinskim vrhovima",
+      "en": "Trnovačko Lake surrounded by mountain peaks",
+      "de": "Der Trnovačko-See inmitten von Berggipfeln",
+      "hu": "A hegycsúcsokkal körülvett Trnovačko-tó",
+      "pl": "Jezioro Trnovačko otoczone górskimi szczytami"
+    }
+  },
+  "rafting-tarom-teambuilding": {
+    "src": "/assets/images/rafting-tarom-teambuilding.jpg",
+    "alt": {
+      "sr": "Grupa raftera u čamcima na mirnoj vodi Tare",
+      "en": "A group of rafters in their boats on a calm stretch of the Tara",
+      "de": "Eine Gruppe Rafter in ihren Booten auf ruhigem Wasser der Tara",
+      "hu": "Raftingcsapat a csónakokban a Tara csendes szakaszán",
+      "pl": "Grupa uczestników w pontonach na spokojnym odcinku Tary"
+    }
+  },
+  "domestic-food": {
+    "src": "/assets/images/domestic-food.jpg",
+    "alt": {
+      "sr": "Domaća jela: meso i krompir ispod sača, salata i hljeb",
+      "en": "Home cooking: meat and potatoes baked under the sač, salad and bread",
+      "de": "Hausmannskost: Fleisch und Kartoffeln unter der Sač-Glocke, Salat und Brot",
+      "hu": "Házias ételek: szač alatt sült hús és burgonya, saláta és kenyér",
+      "pl": "Domowe jedzenie: mięso i ziemniaki spod sača, sałatka i chleb"
+    }
+  },
+  "rakija-domestic-drink": {
+    "src": "/assets/images/rakija-domestic-drink.jpg",
+    "alt": {
+      "sr": "Čašica domaće rakije uz zalazak sunca",
+      "en": "A glass of homemade rakija at sunset",
+      "de": "Ein Glas hausgemachter Rakija bei Sonnenuntergang",
+      "hu": "Egy pohár házi rakija naplementekor",
+      "pl": "Kieliszek domowej rakii o zachodzie słońca"
+    }
+  },
+  "camci-na-tari": {
+    "src": "/assets/images/camci-na-tari.jpg",
+    "alt": {
+      "sr": "Rafting čamci na obali tirkizne Tare, iz ptičje perspektive",
+      "en": "Rafts on the bank of the turquoise Tara, seen from above",
+      "de": "Rafting-Boote am Ufer der türkisfarbenen Tara, von oben gesehen",
+      "hu": "Raftok a türkizkék Tara partján, felülről",
+      "pl": "Pontony na brzegu turkusowej Tary, widok z góry"
+    }
+  },
+  "camac-u-brzacima-na-tari": {
+    "src": "/assets/images/camac-u-brzacima-na-tari.jpg",
+    "alt": {
+      "sr": "Čamac u brzacima Tare, okružen šumom",
+      "en": "A raft in the Tara rapids, surrounded by forest",
+      "de": "Ein Boot in den Stromschnellen der Tara, umgeben von Wald",
+      "hu": "Raft a Tara zúgóiban, erdővel körülvéve",
+      "pl": "Ponton na bystrzach Tary, otoczony lasem"
+    }
+  },
+  "rafting-photo-session-time": {
+    "src": "/assets/images/rafting-photo-session-time.jpg",
+    "alt": {
+      "sr": "Dvije učesnice raftinga poziraju u čamcu",
+      "en": "Two rafters posing in the boat",
+      "de": "Zwei Teilnehmerinnen posieren im Boot",
+      "hu": "Két résztvevő pózol a csónakban",
+      "pl": "Dwie uczestniczki spływu pozują w pontonie"
+    }
+  },
+  "mratinje-lake-bridge": {
+    "src": "/assets/images/mratinje-lake-bridge.jpg",
+    "alt": {
+      "sr": "Most preko Pivskog jezera kod Mratinja",
+      "en": "The bridge over Piva Lake near Mratinje",
+      "de": "Die Brücke über den Piva-See bei Mratinje",
+      "hu": "A Piva-tó hídja Mratinje közelében",
+      "pl": "Most nad jeziorem Piva w pobliżu Mratinja"
+    }
+  },
+  "tara-river-drops-in-air-cave": {
+    "src": "/assets/images/tara-river-drops-in-air-cave.jpg",
+    "alt": {
+      "sr": "Voda kaplje sa svoda pećine iznad Tare",
+      "en": "Water dripping from a cave roof above the Tara",
+      "de": "Wasser tropft von einer Felsdecke über der Tara",
+      "hu": "Barlangboltozatról csepegő víz a Tara felett",
+      "pl": "Woda kapiąca ze sklepienia jaskini nad Tarą"
+    }
+  },
+  "cave-on-tara-river": {
+    "src": "/assets/images/cave-on-tara-river.jpg",
+    "alt": {
+      "sr": "Pećina na obali Tare",
+      "en": "A cave on the bank of the Tara",
+      "de": "Eine Höhle am Ufer der Tara",
+      "hu": "Barlang a Tara partján",
+      "pl": "Jaskinia na brzegu Tary"
+    }
+  },
+  "pecina-na-rijeci-tari": {
+    "src": "/assets/images/pecina-na-rijeci-tari.jpg",
+    "alt": {
+      "sr": "Rafteri u vodi ispred velike pećine na Tari",
+      "en": "Rafters wading in front of a large cave on the Tara",
+      "de": "Rafter im Wasser vor einer großen Höhle an der Tara",
+      "hu": "Raftosok a vízben egy nagy tarai barlang előtt",
+      "pl": "Uczestnicy spływu w wodzie przed dużą jaskinią nad Tarą"
+    }
+  },
+  "small-waterfall-on-rafting-tara": {
+    "src": "/assets/images/small-waterfall-on-rafting-tara.jpg",
+    "alt": {
+      "sr": "Vodopad preko mahovinom obraslih stijena u kanjonu Tare",
+      "en": "A waterfall over moss-covered rocks in the Tara canyon",
+      "de": "Ein Wasserfall über moosbewachsene Felsen in der Tara-Schlucht",
+      "hu": "Vízesés mohás sziklákon a Tara-kanyonban",
+      "pl": "Wodospad na omszałych skałach w kanionie Tary"
+    }
+  },
+  "boat-tara-jully": {
+    "src": "/assets/images/boat-tara-jully.jpg",
+    "alt": {
+      "sr": "Čamac na kristalno bistroj Tari, iz ptičje perspektive",
+      "en": "A raft on the crystal-clear Tara, seen from above",
+      "de": "Ein Boot auf der kristallklaren Tara, von oben gesehen",
+      "hu": "Raft a kristálytiszta Tarán, felülről",
+      "pl": "Ponton na krystalicznie czystej Tarze, widok z góry"
+    }
+  },
+  "orlovacko-lake-zelengora": {
+    "src": "/assets/images/orlovacko-lake-zelengora.jpg",
+    "alt": {
+      "sr": "Orlovačko jezero na Zelengori",
+      "en": "Orlovačko Lake on Zelengora",
+      "de": "Der Orlovačko-See auf der Zelengora",
+      "hu": "Az Orlovačko-tó a Zelengorán",
+      "pl": "Jezioro Orlovačko na Zelengorze"
+    }
+  }
+}

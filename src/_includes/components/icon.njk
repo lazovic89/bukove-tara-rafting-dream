@@ -1,0 +1,11 @@
+{#-
+  icon(name, cls="icon", size=false, filled=false, strokeWidth=false)
+  Inline SVG icon. The drawing of each icon is in src/_data/icons.json.
+    cls          CSS class; "icon" = 1rem with stroke width 2 (styles.css). Pass "" for no class.
+    size         width/height in px (used together with cls="")
+    filled       solid fill instead of outline (stars)
+    strokeWidth  explicit stroke width
+-#}
+{%- macro icon(name, cls="icon", size=false, filled=false, strokeWidth=false) -%}
+<svg{% if cls %} class="{{ cls }}"{% endif %}{% if size %} width="{{ size }}" height="{{ size }}"{% endif %} viewBox="0 0 24 24" fill="{{ 'currentColor' if filled else 'none' }}" stroke="currentColor"{% if strokeWidth %} stroke-width="{{ strokeWidth }}"{% endif %} stroke-linecap="round" stroke-linejoin="round">{{ icons[name] | required('icon "' + name + '" in src/_data/icons.json') | safe }}</svg>
+{%- endmacro %}

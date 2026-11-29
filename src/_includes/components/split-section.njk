@@ -1,0 +1,50 @@
+{#-
+  splitSection(s, muted=false, reverse=false, large=false, listIcon="check")
+  Two columns: text and a photo.
+    s         { title, paragraphs: [...], list?: [...], link?: { page, label }, image }
+    muted     grey background
+    reverse   photo on the left on wide screens
+    large     bigger title on wide screens (home page)
+    listIcon  icon in front of each item of s.list
+  Custom text column: {% call splitSection(s) %} …your markup… {% endcall %} (the photo stays).
+-#}
+{%- from "components/icon.njk" import icon with context -%}
+
+{%- macro splitSection(s, muted=false, reverse=false, large=false, listIcon="check") -%}
+{%- set im = s.image | img -%}
+{%- set photo -%}
+<div class="{{ 'order-2 lg:order-1 ' if reverse }}overflow-hidden rounded-lg shadow-xl h-80 lg:h-[480px]">
+      <img src="{{ im.src }}" alt="{{ im.alt | t }}" class="h-full w-full object-cover" loading="lazy" />
+    </div>
+{%- endset -%}
+<section class="{{ 'bg-muted ' if muted }}py-16 lg:py-24">
+  <div class="container mx-auto grid items-center gap-10 px-4 lg:grid-cols-2">
+    {%- if reverse %}
+    {{ photo | safe }}
+    {%- endif %}
+    <div{% if reverse %} class="order-1 lg:order-2"{% endif %}>
+      {%- if caller %}
+      {{ caller() }}
+      {%- else %}
+      <h2 class="mb-4 text-3xl font-bold text-foreground{{ ' md:text-4xl' if large }}">{{ s.title | t }}</h2>
+      {%- for paragraph in s.paragraphs %}
+      <p class="{% if not loop.last or s.list %}mb-4 {% elif s.link %}mb-6 {% endif %}text-muted-foreground leading-relaxed">{{ paragraph | t }}</p>
+      {%- endfor %}
+      {%- if s.list %}
+      <ul class="{{ 'mb-6 ' if s.link }}space-y-2 text-muted-foreground">
+        {%- for item in s.list %}
+        <li class="flex items-center gap-2 text-accent">{{ icon(listIcon) }}<span class="text-muted-foreground">{{ item | t }}</span></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+      {%- if s.link %}
+      <a href="{{ s.link.page | pageUrl }}" class="btn-outline-dark">{{ s.link.label | t }} {{ icon("chevron-right") }}</a>
+      {%- endif %}
+      {%- endif %}
+    </div>
+    {%- if not reverse %}
+    {{ photo | safe }}
+    {%- endif %}
+  </div>
+</section>
+{%- endmacro %}

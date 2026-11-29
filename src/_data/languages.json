@@ -1,0 +1,49 @@
+{
+  "sr": {
+    "label": "SR",
+    "name": "Srpski",
+    "dir": "",
+    "locale": "sr_RS",
+    "hreflang": [
+      "sr",
+      "bs",
+      "hr"
+    ]
+  },
+  "en": {
+    "label": "EN",
+    "name": "English",
+    "dir": "en/",
+    "locale": "en_GB",
+    "hreflang": [
+      "en"
+    ]
+  },
+  "de": {
+    "label": "DE",
+    "name": "Deutsch",
+    "dir": "de/",
+    "locale": "de_DE",
+    "hreflang": [
+      "de"
+    ]
+  },
+  "hu": {
+    "label": "HU",
+    "name": "Magyar",
+    "dir": "hu/",
+    "locale": "hu_HU",
+    "hreflang": [
+      "hu"
+    ]
+  },
+  "pl": {
+    "label": "PL",
+    "name": "Polski",
+    "dir": "pl/",
+    "locale": "pl_PL",
+    "hreflang": [
+      "pl"
+    ]
+  }
+}
