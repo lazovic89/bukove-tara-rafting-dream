@@ -15,11 +15,11 @@
       "pl": "Fotosafari: puszcza Perućica: program i cena — Bukovi Tare"
     },
     "description": {
-      "sr": "Jednodnevni foto safari kroz NP Sutjeska: vidikovci nad prašumom Perućica i vodopadom Skakavac, Prijevor, katuni i Tjentište. Ulaznica, vodič i ručak uključeni.",
-      "en": "A one-day photo safari through Sutjeska National Park: viewpoints over the Perućica forest and Skakavac waterfall, Prijevor, katuns and Tjentište. Ticket, guide and lunch included.",
-      "de": "Eintägige Fotosafari im Nationalpark Sutjeska: Aussichtspunkte über dem Urwald Perućica und dem Wasserfall Skakavac, Prijevor und Tjentište. Eintritt, Guide und Mittagessen inklusive.",
-      "hu": "Egynapos fotószafari a Sutjeska Nemzeti Parkban: kilátók a Perućica őserdő és a Skakavac-vízesés felett, Prijevor és Tjentište. Belépő, vezető és ebéd az árban.",
-      "pl": "Jednodniowe fotosafari po Parku Narodowym Sutjeska: punkty widokowe nad puszczą Perućica i wodospadem Skakavac, Prijevor i Tjentište. Bilet, przewodnik i obiad w cenie."
+      "sr": "Jednodnevni foto safari iz kampa kroz NP Sutjeska: vidikovci nad prašumom Perućica i vodopadom Skakavac, Prijevor, katuni i Dolina heroja. Doručak, ručak, ulaznica i vodič uključeni.",
+      "en": "A one-day photo safari from our camp through Sutjeska National Park: viewpoints over the Perućica forest and Skakavac waterfall, Prijevor, katuns and the Valley of Heroes. Breakfast, lunch, ticket and guide included.",
+      "de": "Eintägige Fotosafari ab dem Camp durch den Nationalpark Sutjeska: Aussichtspunkte über dem Urwald Perućica und dem Wasserfall Skakavac, Prijevor und das Tal der Helden. Frühstück, Mittagessen, Eintritt und Guide inklusive.",
+      "hu": "Egynapos fotószafari a táborból a Sutjeska Nemzeti Parkba: kilátók a Perućica őserdő és a Skakavac-vízesés felett, Prijevor és a Hősök völgye. Reggeli, ebéd, belépő és vezető az árban.",
+      "pl": "Jednodniowe fotosafari z bazy po Parku Narodowym Sutjeska: punkty widokowe nad puszczą Perućica i wodospadem Skakavac, Prijevor i Dolina Bohaterów. Śniadanie, obiad, bilet i przewodnik w cenie."
     }
   },
   "hero": {
@@ -29,40 +29,62 @@
     {
       "steps": [
         {
-          "use": "arrivalTjentiste"
+          "sr": "09:00 — dolazak u kamp Bukovi Tare i tradicionalni planinski doručak (pršuta, uštipci, sir, kajmak)",
+          "en": "09:00 — arrival at the Bukovi Tare camp and a traditional mountain breakfast (prosciutto, fried dough, cheese, kajmak)",
+          "de": "09:00 — Ankunft im Camp Bukovi Tare und traditionelles Bergfrühstück (Rohschinken, Krapfen, Käse, Kajmak)",
+          "hu": "09:00 — érkezés a Bukovi Tare táborba és hagyományos hegyi reggeli (pršut sonka, fánk, sajt, kajmak)",
+          "pl": "09:00 — przyjazd do bazy Bukovi Tare i tradycyjne górskie śniadanie (pršut, pączki uštipci, ser, kajmak)"
         },
         {
-          "use": "meetGuide"
+          "sr": "Upoznavanje s vodičem i ukrcavanje u terenska vozila (džipovi ili kombi)",
+          "en": "Meeting your guide and boarding the off-road vehicles (jeeps or minibus)",
+          "de": "Kennenlernen des Guides und Einsteigen in die Geländewagen (Jeeps oder Kleinbus)",
+          "hu": "Ismerkedés a vezetővel és beszállás a terepjárókba (dzsipek vagy kisbusz)",
+          "pl": "Poznanie przewodnika i wsiadanie do terenówek (jeepy lub bus)"
         },
         {
-          "sr": "Polazak prema Prijevoru, džipom ili kombijem",
-          "en": "Departure for Prijevor by jeep or minibus",
-          "de": "Abfahrt nach Prijevor mit Jeep oder Kleinbus",
-          "hu": "Indulás Prijevorra terepjáróval vagy kisbusszal",
-          "pl": "Wyjazd na Prijevor jeepem lub busem"
+          "sr": "Vožnja kroz živopisne predjele do Tjentišta, u srce Nacionalnog parka Sutjeska",
+          "en": "A drive through picturesque countryside to Tjentište, the heart of Sutjeska National Park",
+          "de": "Fahrt durch malerische Landschaften nach Tjentište, ins Herz des Nationalparks Sutjeska",
+          "hu": "Utazás festői tájakon át Tjentištébe, a Sutjeska Nemzeti Park szívébe",
+          "pl": "Przejazd przez malownicze okolice do Tjentište, w serce Parku Narodowego Sutjeska"
         },
         {
-          "sr": "Vidikovci Beškita i Dragoš sedlo nad prašumom Perućica, s veličanstvenim pogledom na vodopad Skakavac (72 m)",
-          "en": "The Beškita and Dragoš Sedlo viewpoints over the Perućica primeval forest, with a magnificent view of the 72 m Skakavac waterfall",
-          "de": "Die Aussichtspunkte Beškita und Dragoš Sedlo über dem Urwald Perućica mit großartigem Blick auf den 72 m hohen Wasserfall Skakavac",
-          "hu": "A Beškita és a Dragoš Sedlo kilátó a Perućica őserdő felett, lenyűgöző kilátással a 72 méteres Skakavac-vízesésre",
-          "pl": "Punkty widokowe Beškita i Dragoš Sedlo nad puszczą Perućica ze wspaniałym widokiem na 72-metrowy wodospad Skakavac"
+          "sr": "Vidikovci Beškita i Dragoš sedlo nad prašumom Perućica, s veličanstvenim pogledom na vodopad Skakavac (75 m)",
+          "en": "The Beškita and Dragoš Sedlo viewpoints over the Perućica primeval forest, with a magnificent view of the 75 m Skakavac waterfall",
+          "de": "Die Aussichtspunkte Beškita und Dragoš Sedlo über dem Urwald Perućica mit großartigem Blick auf den 75 m hohen Wasserfall Skakavac",
+          "hu": "A Beškita és a Dragoš Sedlo kilátó a Perućica őserdő felett, lenyűgöző kilátással a 75 méteres Skakavac-vízesésre",
+          "pl": "Punkty widokowe Beškita i Dragoš Sedlo nad puszczą Perućica ze wspaniałym widokiem na 75-metrowy wodospad Skakavac"
         },
         {
-          "use": "prijevor"
+          "sr": "Nastavak puta do Prijevora (1.668 mnv), u podnožju Maglića, najvišeg vrha BiH, s pogledom na Volujak i Zelengoru",
+          "en": "On to Prijevor (1,668 m) at the foot of Maglić, the highest peak in Bosnia and Herzegovina, with views of Volujak and Zelengora",
+          "de": "Weiter zum Prijevor (1.668 m) am Fuß des Maglić, des höchsten Gipfels von Bosnien und Herzegowina, mit Blick auf Volujak und Zelengora",
+          "hu": "Tovább Prijevorra (1668 m), a Maglić — Bosznia-Hercegovina legmagasabb csúcsa — lábához, kilátással a Volujakra és a Zelengorára",
+          "pl": "Dalej na Prijevor (1668 m) u podnóża Maglicia, najwyższego szczytu Bośni i Hercegowiny, z widokiem na Volujak i Zelengorę"
         },
         {
           "use": "herbWalk"
         },
         {
-          "use": "tjentiste"
+          "sr": "Povratak na Prijevor i obilazak katuna — tradicionalnih stočarskih naselja",
+          "en": "Back to Prijevor and a visit to the katuns — traditional shepherds' settlements",
+          "de": "Zurück zum Prijevor und Besuch der Katuns — traditioneller Hirtensiedlungen",
+          "hu": "Vissza Prijevorra és látogatás a katunokban — hagyományos pásztortelepüléseken",
+          "pl": "Powrót na Prijevor i wizyta w katunach — tradycyjnych osadach pasterskich"
         },
         {
-          "sr": "Oko 16:00 dolazak u seosko turističko domaćinstvo „Radović” i ručak — specijaliteti domaće i orijentalne kuhinje",
-          "en": "Around 16:00, arrival at the Radović rural guesthouse for lunch — local and Oriental-style specialities",
-          "de": "Gegen 16:00 Uhr Ankunft auf dem Bauernhof „Radović“ und Mittagessen — heimische und orientalische Spezialitäten",
-          "hu": "16:00 körül érkezés a „Radović” falusi vendégházba, ebéd — helyi és keleti különlegességek",
-          "pl": "Około 16:00 przyjazd do gospodarstwa agroturystycznego „Radović” i obiad — specjały kuchni regionalnej i orientalnej"
+          "use": "dolinaHeroja"
+        },
+        {
+          "use": "returnCamp16"
+        },
+        {
+          "sr": "Ručak — specijaliteti domaće i orijentalne kuhinje (teletina ispod sača, rafterski čorbasti pasulj ili drugi tradicionalni specijaliteti)",
+          "en": "Lunch — local and Oriental-style specialities (veal baked under the sač, rafters' bean stew or other traditional dishes)",
+          "de": "Mittagessen — heimische und orientalische Spezialitäten (Kalbfleisch unter der Sač-Glocke, Rafter-Bohneneintopf oder andere traditionelle Gerichte)",
+          "hu": "Ebéd — helyi és keleti különlegességek (szač alatt sült borjúhús, rafting-babgulyás vagy más hagyományos ételek)",
+          "pl": "Obiad — specjały kuchni regionalnej i orientalnej (cielęcina spod sača, raftingowa zupa fasolowa lub inne tradycyjne dania)"
         },
         {
           "use": "packHome"
@@ -72,22 +94,27 @@
   ],
   "included": [
     {
-      "use": "sutjeskaTicket"
+      "sr": "Prevoz terenskim vozilima",
+      "en": "Transport by off-road vehicle",
+      "de": "Fahrt mit Geländewagen",
+      "hu": "Szállítás terepjárókkal",
+      "pl": "Przejazd terenówkami"
     },
     {
-      "use": "transferSutjeska"
+      "use": "sutjeskaTicket"
     },
     {
       "use": "perucicaVisit"
     },
     {
-      "use": "guides"
+      "use": "breakfastAndLunch"
     },
     {
-      "use": "feesInsurance"
-    },
-    {
-      "use": "lunchOriental"
+      "sr": "Licencirani vodič",
+      "en": "Licensed guide",
+      "de": "Lizenzierter Guide",
+      "hu": "Engedélyes vezető",
+      "pl": "Licencjonowany przewodnik"
     }
   ],
   "bring": [
@@ -100,7 +127,20 @@
       "use": "notesGeneral"
     },
     {
-      "use": "notIncluded"
+      "use": "dietThreeDays"
+    },
+    {
+      "use": "houseRules"
+    },
+    {
+      "use": "childDiscount"
+    },
+    {
+      "sr": "Cijena ne obuhvata osiguranje učesnika, dodatno piće uz obroke niti individualne troškove.",
+      "en": "The price does not include participant insurance, extra drinks with meals or personal expenses.",
+      "de": "Nicht im Preis enthalten sind die Teilnehmerversicherung, zusätzliche Getränke zu den Mahlzeiten und persönliche Ausgaben.",
+      "hu": "Az ár nem tartalmazza a résztvevői biztosítást, az étkezésekhez rendelt további italokat és az egyéni kiadásokat.",
+      "pl": "Cena nie obejmuje ubezpieczenia uczestników, dodatkowych napojów do posiłków ani wydatków osobistych."
     }
   ],
   "gallery": {
@@ -110,5 +150,12 @@
       "perucica-vodopad-skakavac",
       "foto-safari-perucica"
     ]
+  },
+  "intro": {
+    "sr": "Doživite netaknutu prirodu posljednje evropske prašume i uživajte u veličanstvenim vidikovcima Nacionalnog parka Sutjeska uz naš pažljivo osmišljen jednodnevni program.",
+    "en": "Experience the untouched nature of one of Europe's last primeval forests and enjoy the magnificent viewpoints of Sutjeska National Park on our carefully planned one-day trip.",
+    "de": "Erleben Sie die unberührte Natur eines der letzten Urwälder Europas und genießen Sie die großartigen Aussichtspunkte des Nationalparks Sutjeska in unserem sorgfältig geplanten Tagesprogramm.",
+    "hu": "Fedezze fel Európa egyik utolsó őserdejének érintetlen természetét, és élvezze a Sutjeska Nemzeti Park lenyűgöző kilátóit gondosan megtervezett egynapos programunkon.",
+    "pl": "Poznaj nietkniętą przyrodę jednej z ostatnich puszcz Europy i podziwiaj wspaniałe punkty widokowe Parku Narodowego Sutjeska w naszym starannie zaplanowanym jednodniowym programie."
   }
 }

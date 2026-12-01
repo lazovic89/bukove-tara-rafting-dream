@@ -1,0 +1,142 @@
+{
+  "slug": {
+    "sr": "rafting-tarom-dorucak-rucak.html",
+    "en": "tara-rafting-breakfast-lunch.html",
+    "de": "tara-rafting-fruehstueck-mittagessen.html",
+    "hu": "tara-rafting-reggeli-ebed.html",
+    "pl": "rafting-tara-sniadanie-obiad.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Rafting Tarom + doručak i ručak: program i cijena — Bukovi Tare",
+      "en": "Tara rafting + breakfast & lunch: itinerary & price — Bukovi Tare",
+      "de": "Tara-Rafting + Frühstück & Mittagessen: Programm & Preis — Bukovi Tare",
+      "hu": "Tara rafting + reggeli és ebéd: program és ár — Bukovi Tare",
+      "pl": "Rafting na Tarze + śniadanie i obiad: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Jednodnevni rafting na Tari s doručkom i ručkom: 16 km od Brštanovice do kampa uz kupanje i vodopade, licencirani skiperi, oprema i domaća kuhinja. Program i cijena.",
+      "en": "One-day Tara rafting with breakfast and lunch: 16 km from Brštanovica to our camp with swimming stops and waterfalls, licensed skippers, gear and home cooking.",
+      "de": "Tagesrafting auf der Tara mit Frühstück und Mittagessen: 16 km von Brštanovica bis zum Camp mit Badepausen und Wasserfällen, lizenzierte Skipper, Ausrüstung und Hausmannskost.",
+      "hu": "Egynapos rafting a Tarán reggelivel és ebéddel: 16 km Brštanovicától a táborig fürdőzéssel és vízesésekkel, engedélyes kormányosok, felszerelés és házias konyha.",
+      "pl": "Jednodniowy rafting na Tarze ze śniadaniem i obiadem: 16 km z Brštanovicy do bazy z kąpielą i wodospadami, licencjonowani sternicy, sprzęt i domowa kuchnia."
+    }
+  },
+  "hero": {
+    "image": "rafting-tara-boats-resting"
+  },
+  "intro": {
+    "sr": "Rafting avantura, netaknuta priroda i ukusi domaće kuhinje — cijeli dan na Tari, od doručka do ručka.",
+    "en": "Rafting adventure, unspoilt nature and the flavours of home cooking — a whole day on the Tara, from breakfast to lunch.",
+    "de": "Rafting-Abenteuer, unberührte Natur und der Geschmack hausgemachter Küche — ein ganzer Tag an der Tara, vom Frühstück bis zum Mittagessen.",
+    "hu": "Rafting-kaland, érintetlen természet és a házias konyha ízei — egy egész nap a Tarán, a reggelitől az ebédig.",
+    "pl": "Raftingowa przygoda, nietknięta przyroda i smaki domowej kuchni — cały dzień nad Tarą, od śniadania do obiadu."
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "sr": "09:00 — dolazak u rafting kamp Bukovi Tare",
+          "en": "09:00 — arrival at the Bukovi Tare rafting camp",
+          "de": "09:00 — Ankunft im Rafting-Camp Bukovi Tare",
+          "hu": "09:00 — érkezés a Bukovi Tare raftingtáborba",
+          "pl": "09:00 — przyjazd do bazy raftingowej Bukovi Tare"
+        },
+        {
+          "sr": "Doručak sa specijalitetima domaće kuhinje i preuzimanje opreme: neoprensko odijelo, čizme, prsluk za spasavanje, kaciga i veslo",
+          "en": "Breakfast of local specialities and gear handout: wetsuit, boots, life jacket, helmet and paddle",
+          "de": "Frühstück mit regionalen Spezialitäten und Ausgabe der Ausrüstung: Neoprenanzug, Schuhe, Schwimmweste, Helm und Paddel",
+          "hu": "Reggeli helyi különlegességekkel és a felszerelés átvétele: neoprén ruha, cipő, mentőmellény, sisak és evező",
+          "pl": "Śniadanie ze specjałami kuchni regionalnej i odbiór sprzętu: pianka, buty, kamizelka ratunkowa, kask i wiosło"
+        },
+        {
+          "use": "transferBrstanovica"
+        },
+        {
+          "use": "briefing"
+        },
+        {
+          "use": "rafting16"
+        },
+        {
+          "sr": "Pristajanje u kampu, presvlačenje i tuširanje",
+          "en": "Landing at the camp, changing and a shower",
+          "de": "Anlegen am Camp, Umziehen und Duschen",
+          "hu": "Kikötés a tábornál, átöltözés és zuhany",
+          "pl": "Lądowanie w bazie, przebranie się i prysznic"
+        },
+        {
+          "sr": "Ručak domaće kuhinje: splavarska čorbica, teletina ispod sača, salata, hljeb i dezert",
+          "en": "Home-cooked lunch: rafters' soup, veal baked under the sač (iron bell), salad, bread and dessert",
+          "de": "Hausgemachtes Mittagessen: Flößersuppe, Kalbfleisch unter der Sač-Glocke, Salat, Brot und Dessert",
+          "hu": "Házias ebéd: tutajosleves, szač (vasharang) alatt sült borjúhús, saláta, kenyér és desszert",
+          "pl": "Domowy obiad: zupa flisacka, cielęcina pieczona pod sačem (żeliwnym kloszem), sałatka, chleb i deser"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "use": "rafting16km"
+    },
+    {
+      "use": "gearRafting"
+    },
+    {
+      "use": "skippers"
+    },
+    {
+      "use": "transferStart"
+    },
+    {
+      "sr": "Sve potrebne takse (boravišna taksa i taksa za nacionalni park)",
+      "en": "All required fees (tourist tax and national park fee)",
+      "de": "Alle anfallenden Gebühren (Kurtaxe und Nationalparkgebühr)",
+      "hu": "Minden szükséges illeték (idegenforgalmi adó és nemzetipark-díj)",
+      "pl": "Wszystkie wymagane opłaty (opłata turystyczna i za park narodowy)"
+    },
+    {
+      "use": "breakfastAndLunch"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringRafting"
+    }
+  ],
+  "notes": [
+    {
+      "use": "noExperience"
+    },
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "dietNote"
+    },
+    {
+      "use": "notesRafting"
+    },
+    {
+      "sr": "Djeca do 12 godina imaju 30% popusta na hranu.",
+      "en": "Children up to 12 get 30% off the meals.",
+      "de": "Kinder bis 12 Jahre erhalten 30 % Rabatt auf die Mahlzeiten.",
+      "hu": "12 éves korig a gyermekek 30% kedvezményt kapnak az étkezésekre.",
+      "pl": "Dzieci do 12 lat mają 30% zniżki na posiłki."
+    },
+    {
+      "use": "houseRules"
+    }
+  ],
+  "gallery": {
+    "name": "tara-rafting-breakfast-lunch",
+    "images": [
+      "rafting-tara-boats-resting",
+      "domestic-food",
+      "tara-raft-crew",
+      "rafting-tara-view-from-boat",
+      "vodopad-na-tari",
+      "rafting-tara-porodicno"
+    ]
+  }
+}

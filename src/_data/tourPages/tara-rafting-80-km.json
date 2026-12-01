@@ -15,11 +15,11 @@
       "pl": "Rafting na Tarze 80 km: program i cena — Bukovi Tare"
     },
     "description": {
-      "sr": "Rafting kroz cijeli kanjon Tare: od Šljivanskog ispod mosta na Đurđevića Tari, pored Obzira i Bajlovića siga do našeg kampa. Program po danima i cijena.",
-      "en": "Raft the entire Tara canyon: from Šljivansko under the Đurđevića Tara Bridge, past Obzir and Bajlovića Sige, down to our camp. Day-by-day itinerary and price.",
-      "de": "Rafting durch die gesamte Tara-Schlucht: von Šljivansko unter der Đurđevića-Tara-Brücke hindurch, vorbei an Obzir und Bajlovića Sige bis zu unserem Camp.",
-      "hu": "Rafting a teljes Tara-kanyonon át: Šljivanskótól a Đurđevića Tara-híd alatt, Obzir és a Bajlovića Sige mellett a táborunkig. Napi program és ár.",
-      "pl": "Spływ przez cały kanion Tary: z Šljivanska pod mostem Đurđevića Tara, obok Obziru i Bajlovića Sige aż do naszej bazy. Program dzień po dniu i cena."
+      "sr": "Rafting kroz cijeli kanjon Tare za tri dana: 80 km od Splavišta ispod mosta na Đurđevića Tari, pored Obzira i Bajlovića siga do našeg kampa. Program po danima i cijena.",
+      "en": "Raft the entire Tara canyon in three days: 80 km from Splavište under the Đurđevića Tara Bridge, past Obzir and Bajlovića Sige, down to our camp. Day-by-day itinerary and price.",
+      "de": "In drei Tagen durch die gesamte Tara-Schlucht: 80 km von Splavište unter der Đurđevića-Tara-Brücke hindurch, vorbei an Obzir und Bajlovića Sige bis zu unserem Camp.",
+      "hu": "Három nap alatt a teljes Tara-kanyonon át: 80 km Splavištétől a Đurđevića Tara-híd alatt, Obzir és a Bajlovića Sige mellett a táborunkig. Napi program és ár.",
+      "pl": "Cały kanion Tary w trzy dni: 80 km ze Splavišta pod mostem Đurđevića Tara, obok Obziru i Bajlovića Sige aż do naszej bazy. Program dzień po dniu i cena."
     }
   },
   "hero": {
@@ -42,11 +42,11 @@
           "use": "settleIn"
         },
         {
-          "sr": "Večera",
-          "en": "Dinner",
-          "de": "Abendessen",
-          "hu": "Vacsora",
-          "pl": "Kolacja"
+          "sr": "Večera — specijaliteti domaće kuhinje",
+          "en": "Dinner — local specialities",
+          "de": "Abendessen mit regionalen Spezialitäten",
+          "hu": "Vacsora helyi különlegességekkel",
+          "pl": "Kolacja — specjały kuchni regionalnej"
         },
         {
           "use": "nightBungalows"
@@ -56,141 +56,110 @@
     {
       "steps": [
         {
-          "sr": "Buđenje do 6:30, doručak do 7:30 i zaduživanje opreme (neoprensko odijelo, neoprenske čizme, prsluk za spasavanje, kišna jakna, kaciga i veslo)",
-          "en": "Wake-up by 6:30, breakfast by 7:30 and collecting gear (wetsuit, neoprene boots, life jacket, rain jacket, helmet and paddle)",
-          "de": "Wecken bis 6:30 Uhr, Frühstück bis 7:30 Uhr und Ausgabe der Ausrüstung (Neoprenanzug, Neoprenschuhe, Schwimmweste, Regenjacke, Helm und Paddel)",
-          "hu": "Ébresztő 6:30-ig, reggeli 7:30-ig, majd a felszerelés kiosztása (neoprénruha, neoprénbakancs, mentőmellény, esőkabát, sisak és evező)",
-          "pl": "Pobudka do 6:30, śniadanie do 7:30 i wydanie sprzętu (pianka, neoprenowe buty, kamizelka ratunkowa, kurtka przeciwdeszczowa, kask i wiosło)"
+          "sr": "06:30–07:30 — buđenje i doručak, zaduživanje opreme (neoprensko odijelo, neoprenske čizme, prsluk za spasavanje, kišna jakna, kaciga i veslo)",
+          "en": "06:30–07:30 — wake-up and breakfast, gear handout (wetsuit, neoprene boots, life jacket, rain jacket, helmet and paddle)",
+          "de": "06:30–07:30 — Wecken und Frühstück, Ausgabe der Ausrüstung (Neoprenanzug, Neoprenschuhe, Schwimmweste, Regenjacke, Helm und Paddel)",
+          "hu": "06:30–07:30 — ébresztő és reggeli, a felszerelés átvétele (neoprén ruha, neoprén cipő, mentőmellény, esődzseki, sisak és evező)",
+          "pl": "06:30–07:30 — pobudka i śniadanie, odbiór sprzętu (pianka, buty neoprenowe, kamizelka ratunkowa, kurtka przeciwdeszczowa, kask i wiosło)"
         },
         {
-          "sr": "Oko 4 sata vožnje do Žabljaka: kroz kanjon Pive, obalom Pivskog jezera (uz pauze za fotografisanje), preko Pivske planine, Trse, Pišča i Sedla (1.907 mnv) do Durmitora",
-          "en": "About a 4-hour drive to Žabljak: through the Piva canyon, along Piva Lake (with photo stops), over the Piva plateau via Trsa, Pišče and the Sedlo pass (1,907 m) to Durmitor",
-          "de": "Rund 4 Stunden Fahrt nach Žabljak: durch die Piva-Schlucht, am Piva-See entlang (mit Fotostopps), über das Piva-Gebirge via Trsa, Pišče und den Sedlo-Pass (1.907 m) zum Durmitor",
-          "hu": "Kb. 4 órás út Žabljakig: a Piva-kanyonon át, a Piva-tó partján (fotószünetekkel), a Piva-hegységen keresztül Trsán, Piščén és a Sedlo-hágón (1907 m) át a Durmitorig",
-          "pl": "Około 4 godzin jazdy do Žabljaka: przez kanion Pivy, brzegiem jeziora Piva (z przerwami na zdjęcia), przez Pivską planinę, Trsę, Pišče i przełęcz Sedlo (1907 m n.p.m.) do Durmitoru"
+          "sr": "08:00 — oko 4 sata vožnje do Žabljaka: kroz kanjon Pive, obalom Pivskog jezera (Pivsko oko) uz pauze za fotografisanje, preko Pivske planine, Trse, Pišča i Sedla (1.907 mnv) do Durmitora",
+          "en": "08:00 — a drive of about 4 hours to Žabljak: through the Piva canyon, along Piva Lake (Pivsko oko) with photo stops, over the Piva plateau, Trsa, Pišče and the Sedlo pass (1,907 m) to Durmitor",
+          "de": "08:00 — rund 4 Stunden Fahrt nach Žabljak: durch die Piva-Schlucht, am Piva-See (Pivsko oko) entlang mit Fotostopps, über die Pivska planina, Trsa, Pišče und den Sedlo-Pass (1.907 m) zum Durmitor",
+          "hu": "08:00 — mintegy 4 órás út Žabljakba: a Piva-kanyonon át, a Piva-tó (Pivsko oko) partján fotószünetekkel, a Pivska planinán, Trsán, Piščén és a Sedlo-hágón (1907 m) át a Durmitorig",
+          "pl": "08:00 — około 4 godzin jazdy do Žabljaka: przez kanion Pivy, brzegiem jeziora Piva (Pivsko oko) z przerwami na zdjęcia, przez płaskowyż Pivy, Trsę, Pišče i przełęcz Sedlo (1907 m) na Durmitor"
         },
         {
-          "sr": "Od Žabljaka spuštamo se do obale Tare u mjestu Šljivansko; užina, priprema čamaca i presvlačenje u rafting opremu",
-          "en": "From Žabljak down to the Tara riverbank at Šljivansko; a snack, preparing the rafts and changing into rafting gear",
-          "de": "Von Žabljak hinunter ans Ufer der Tara bei Šljivansko; Imbiss, Vorbereitung der Boote und Umziehen in die Rafting-Ausrüstung",
-          "hu": "Žabljakról leereszkedünk a Tara partjára, Šljivanskóba; uzsonna, a csónakok előkészítése és átöltözés a raftingfelszerelésbe",
-          "pl": "Z Žabljaka zjeżdżamy nad brzeg Tary w miejscowości Šljivansko; przekąska, przygotowanie pontonów i przebranie się w sprzęt raftingowy"
+          "sr": "Obilazak mosta na Đurđevića Tari uz pauzu za kafu ili čaj i fotografisanje",
+          "en": "A stop at the Đurđevića Tara Bridge for coffee or tea and photos",
+          "de": "Halt an der Đurđevića-Tara-Brücke für Kaffee oder Tee und Fotos",
+          "hu": "Megálló a Đurđevića Tara-hídnál kávéra vagy teára és fotózásra",
+          "pl": "Postój przy moście Đurđevića Tara na kawę lub herbatę i zdjęcia"
         },
         {
-          "sr": "Početak raftinga oko 13:00 — prva dionica od 35 km traje oko 5 sati, uz pauze za kupanje, skakanje, fotografisanje i ručak",
-          "en": "Rafting starts around 13:00 — the first 35 km stretch takes about 5 hours, with breaks for swimming, jumping, photos and lunch",
-          "de": "Gegen 13:00 Uhr Start — der erste, 35 km lange Abschnitt dauert rund 5 Stunden, mit Pausen zum Baden, Springen, Fotografieren und Mittagessen",
-          "hu": "13:00 körül indulás — az első, 35 km-es szakasz kb. 5 óra, szünetekkel fürdésre, ugrálásra, fotózásra és ebédre",
-          "pl": "Start około 13:00 — pierwszy, 35-kilometrowy odcinek zajmuje ok. 5 godzin, z przerwami na kąpiel, skoki, zdjęcia i obiad"
+          "sr": "Dolazak na Splavište: kratka pauza za užinu, priprema čamaca i presvlačenje u rafting opremu",
+          "en": "Arrival at Splavište: a short snack break, preparing the boats and changing into rafting gear",
+          "de": "Ankunft in Splavište: kurze Imbisspause, Vorbereitung der Boote und Umziehen in die Rafting-Ausrüstung",
+          "hu": "Érkezés Splavištébe: rövid uzsonnaszünet, a csónakok előkészítése és átöltözés a rafting-felszerelésbe",
+          "pl": "Przyjazd do Splavišta: krótka przerwa na przekąskę, przygotowanie pontonów i przebranie się w sprzęt raftingowy"
         },
         {
-          "sr": "Na ovoj dionici prolazimo ispod mosta na Đurđevića Tari (visok 175 m), pored Ljutice — najkraće rijeke, duge svega 300 m (šetamo do stijene iz koje izvire) — i kroz bukove (brzake) Trešnjevački, Neviđen, Aranđel i druge",
-          "en": "On this stretch we pass under the 175 m high Đurđevića Tara Bridge, stop at the Ljutica — the shortest river, only 300 m long (we walk to the rock it springs from) — and run the Trešnjevački, Neviđen and Aranđel rapids, among others",
-          "de": "Auf diesem Abschnitt fahren wir unter der 175 m hohen Đurđevića-Tara-Brücke hindurch, besuchen die Ljutica — den kürzesten Fluss, nur 300 m lang (wir gehen bis zum Felsen, aus dem er entspringt) — und meistern die Stromschnellen Trešnjevački, Neviđen, Aranđel und weitere",
-          "hu": "Ezen a szakaszon áthaladunk a 175 m magas Đurđevića Tara-híd alatt, megállunk a Ljuticánál — a legrövidebb, mindössze 300 m hosszú folyónál (elsétálunk a sziklához, ahonnan ered) —, és leküzdjük a Trešnjevački, Neviđen, Aranđel és más zúgókat",
-          "pl": "Na tym odcinku przepływamy pod mostem Đurđevića Tara (175 m wysokości), zatrzymujemy się przy Ljuticy — najkrótszej rzece, długiej na zaledwie 300 m (idziemy do skały, z której wypływa) — i pokonujemy bystrza Trešnjevački, Neviđen, Aranđel i inne"
+          "sr": "13:00 — početak raftinga na prvoj dionici (30 km, oko 4 sata): ispod mosta na Đurđevića Tari (visok 175 m), pored Ljutice — najkraće rijeke, duge svega 300 m — i kroz bukove Trešnjevački, Neviđen, Aranđel i druge, uz pauze za kupanje i skakanje",
+          "en": "13:00 — the rafting starts on the first section (30 km, about 4 hours): under the 175 m high Đurđevića Tara Bridge, past the Ljutica — the shortest river, only 300 m long — and through the Trešnjevački, Neviđen, Aranđel and other rapids, with stops for swimming and jumping",
+          "de": "13:00 — Start des Raftings auf dem ersten Abschnitt (30 km, rund 4 Stunden): unter der 175 m hohen Đurđevića-Tara-Brücke hindurch, vorbei an der Ljutica — dem kürzesten Fluss, nur 300 m lang — und durch die Stromschnellen Trešnjevački, Neviđen, Aranđel und weitere, mit Pausen zum Baden und Springen",
+          "hu": "13:00 — indul a rafting az első szakaszon (30 km, kb. 4 óra): a 175 méter magas Đurđevića Tara-híd alatt, a mindössze 300 méter hosszú Ljutica — a legrövidebb folyó — mellett, a Trešnjevački, Neviđen, Aranđel és más zúgókon át, fürdő- és ugrószünetekkel",
+          "pl": "13:00 — start raftingu na pierwszym odcinku (30 km, ok. 4 godziny): pod mostem Đurđevića Tara (175 m wysokości), obok Ljuticy — najkrótszej rzeki, długiej zaledwie na 300 m — i przez bystrza Trešnjevački, Neviđen, Aranđel i inne, z przerwami na kąpiel i skoki"
         },
         {
-          "sr": "Oko 18:00 dolazak u kamp Radovan luka — večera i zabava uz logorsku vatru, noćenje u motelu Radovan luka",
-          "en": "Around 18:00 we reach the Radovan Luka camp — dinner and fun around the campfire, night at the Radovan Luka motel",
-          "de": "Gegen 18:00 Uhr Ankunft im Camp Radovan Luka — Abendessen und Unterhaltung am Lagerfeuer, Übernachtung im Motel Radovan Luka",
-          "hu": "18:00 körül érkezés a Radovan Luka táborba — vacsora és mulatság a tábortűz mellett, éjszaka a Radovan Luka motelben",
-          "pl": "Około 18:00 docieramy do obozu Radovan Luka — kolacja i zabawa przy ognisku, nocleg w motelu Radovan Luka"
+          "sr": "18:00 — dolazak u kamp Radovan luka: večera i zabava uz logorsku vatru, noćenje u motelu Radovan luka",
+          "en": "18:00 — arrival at the Radovan luka camp: dinner and a campfire party, night at the Radovan luka motel",
+          "de": "18:00 — Ankunft im Camp Radovan luka: Abendessen und Lagerfeuer, Übernachtung im Motel Radovan luka",
+          "hu": "18:00 — érkezés a Radovan luka táborba: vacsora és tábortűz, éjszaka a Radovan luka motelben",
+          "pl": "18:00 — przyjazd do obozowiska Radovan luka: kolacja i zabawa przy ognisku, nocleg w motelu Radovan luka"
         }
       ]
     },
     {
       "steps": [
         {
-          "sr": "Ustajanje u 8:00, jutarnja kafa i čaj, doručak i priprema za nastavak raftinga",
-          "en": "Up at 8:00 — morning coffee and tea, breakfast and getting ready to continue",
-          "de": "Aufstehen um 8:00 Uhr, Kaffee und Tee, Frühstück und Vorbereitung auf die nächste Etappe",
-          "hu": "Ébresztő 8:00-kor, reggeli kávé és tea, reggeli, készülődés a folytatásra",
-          "pl": "Pobudka o 8:00, poranna kawa i herbata, śniadanie i przygotowanie do dalszego spływu"
+          "sr": "08:00 — jutarnja kafa, čaj i doručak, priprema za nastavak raftinga",
+          "en": "08:00 — morning coffee, tea and breakfast, getting ready to continue rafting",
+          "de": "08:00 — Morgenkaffee, Tee und Frühstück, Vorbereitung auf die Weiterfahrt",
+          "hu": "08:00 — reggeli kávé, tea és reggeli, készülődés a rafting folytatására",
+          "pl": "08:00 — poranna kawa, herbata i śniadanie, przygotowanie do dalszego spływu"
         },
         {
-          "sr": "Druga dionica (23 km) vodi kroz potpuno netaknutu prirodu, daleko od civilizacije: ispod vrha Obzir kanjon je dubok 1.303 m, a slijede Bajlovića sige — prirodni dragulj i najljepši dio kanjona — kanjon Sušice (dubok 800 m), vodopad Nozdruć, Poskok bar, Tepački bukovi i drugi",
-          "en": "The second stretch (23 km) runs through completely untouched nature, far from civilisation: below Obzir peak the canyon is 1,303 m deep, followed by Bajlovića Sige — a natural gem and the most beautiful part of the canyon — the 800 m deep Sušica canyon, the Nozdruć waterfall, Poskok Bar, the Tepca rapids and more",
-          "de": "Der zweite Abschnitt (23 km) führt durch völlig unberührte Natur, fernab jeder Zivilisation: Unter dem Gipfel Obzir ist die Schlucht 1.303 m tief; es folgen die Bajlovića Sige — ein Naturjuwel und der schönste Teil der Schlucht —, die 800 m tiefe Sušica-Schlucht, der Wasserfall Nozdruć, Poskok Bar, die Stromschnellen von Tepca und mehr",
-          "hu": "A második, 23 km-es szakasz teljesen érintetlen természetben, a civilizációtól távol vezet: az Obzir-csúcs alatt a kanyon 1303 m mély; ezt követik a Bajlovića Sige — a kanyon legszebb része, igazi természeti ékszer —, a 800 m mély Sušica-kanyon, a Nozdruć-vízesés, a Poskok Bar, a tepcai zúgók és még sok más",
-          "pl": "Drugi odcinek (23 km) prowadzi przez zupełnie dziką przyrodę, z dala od cywilizacji: pod szczytem Obzir kanion ma 1303 m głębokości, dalej Bajlovića Sige — przyrodnicza perła i najpiękniejsza część kanionu — kanion Sušicy o głębokości 800 m, wodospad Nozdruć, Poskok Bar, bystrza Tepačke i inne"
+          "sr": "Druga dionica (50 km) vodi kroz potpuno netaknutu prirodu: pored vrha Obzir (kanjon je ovdje dubok 1.303 m), Bajlovića siga — prirodnog dragulja kanjona — kanjona Sušice (dubok 800 m), vodopada Nozdruć, Poskok bara i Tepačkih bukova",
+          "en": "The second section (50 km) runs through completely untouched nature: past the Obzir peak (where the canyon is 1,303 m deep), Bajlovića Sige — the canyon's natural jewel — the 800 m deep Sušica canyon, the Nozdruć waterfall, Poskok bar and the Tepački rapids",
+          "de": "Der zweite Abschnitt (50 km) führt durch völlig unberührte Natur: vorbei am Gipfel Obzir (hier ist die Schlucht 1.303 m tief), an Bajlovića Sige — dem Naturjuwel der Schlucht —, der 800 m tiefen Sušica-Schlucht, dem Wasserfall Nozdruć, Poskok bar und den Tepački-Stromschnellen",
+          "hu": "A második szakasz (50 km) teljesen érintetlen természeten át vezet: az Obzir-csúcs mellett (itt 1303 m mély a kanyon), a Bajlovića Sige — a kanyon természeti ékköve —, a 800 m mély Sušica-kanyon, a Nozdruć-vízesés, a Poskok bar és a Tepački-zúgók mellett",
+          "pl": "Drugi odcinek (50 km) prowadzi przez całkowicie nietkniętą przyrodę: obok szczytu Obzir (kanion ma tu 1303 m głębokości), Bajlovića Sige — przyrodniczej perły kanionu — 800-metrowego kanionu Sušicy, wodospadu Nozdruć, Poskok bar i bystrzy Tepački"
         },
         {
-          "sr": "Ručak i duža pauza na Brštanovici, kampu na desnoj obali Tare",
-          "en": "Lunch and a longer break at Brštanovica, a camp on the right bank of the Tara",
-          "de": "Mittagessen und längere Pause in Brštanovica, einem Camp am rechten Ufer der Tara",
-          "hu": "Ebéd és hosszabb pihenő Brštanovicán, a Tara jobb partján lévő táborban",
-          "pl": "Obiad i dłuższa przerwa w Brštanovicy, obozie na prawym brzegu Tary"
+          "sr": "Pauza za odmor i užinu na Brštanovici",
+          "en": "A rest and snack break at Brštanovica",
+          "de": "Rast- und Imbisspause in Brštanovica",
+          "hu": "Pihenő és uzsonna Brštanovicában",
+          "pl": "Przerwa na odpoczynek i przekąskę w Brštanovicy"
         },
         {
-          "sr": "Poslije ručka zajedno odlučujemo: nastavljamo do našeg kampa (još 17 km raftinga) ili ostajemo na Brštanovici, drugom konačištu u kanjonu",
-          "en": "After lunch we decide together: carry on to our camp (another 17 km of rafting) or stay at Brštanovica, the second overnight spot in the canyon",
-          "de": "Nach dem Mittagessen entscheiden wir gemeinsam: weiter bis zu unserem Camp (noch 17 km Rafting) oder Übernachtung in Brštanovica, dem zweiten Nachtlager in der Schlucht",
-          "hu": "Ebéd után közösen döntünk: továbbmegyünk a táborunkig (még 17 km rafting), vagy Brštanovicán, a kanyon második szálláshelyén maradunk",
-          "pl": "Po obiedzie wspólnie decydujemy: płyniemy dalej do naszej bazy (jeszcze 17 km spływu) albo zostajemy w Brštanovicy, drugim miejscu noclegowym w kanionie"
+          "sr": "Najuzbudljivija dionica: bukovi Brštanovački, Borovi, Ćelije i Vjernovićki, uz mnoga mjesta za kupanje i fotografisanje",
+          "en": "The most exciting stretch: the Brštanovački, Borovi, Ćelije and Vjernovićki rapids, with plenty of spots for swimming and photos",
+          "de": "Der aufregendste Abschnitt: die Stromschnellen Brštanovački, Borovi, Ćelije und Vjernovićki, mit vielen Stellen zum Baden und Fotografieren",
+          "hu": "A legizgalmasabb szakasz: a Brštanovački, Borovi, Ćelije és Vjernovićki zúgók, rengeteg fürdő- és fotózóhellyel",
+          "pl": "Najbardziej emocjonujący odcinek: bystrza Brštanovački, Borovi, Ćelije i Vjernovićki oraz wiele miejsc do kąpieli i zdjęć"
         },
         {
-          "sr": "Večera i druženje uz logorsku vatru",
-          "en": "Dinner and an evening around the campfire",
-          "de": "Abendessen und geselliger Abend am Lagerfeuer",
-          "hu": "Vacsora és beszélgetés a tábortűz mellett",
-          "pl": "Kolacja i wieczór przy ognisku"
-        }
-      ]
-    },
-    {
-      "steps": [
-        {
-          "sr": "Ustajanje, jutarnja kafa i čaj, doručak",
-          "en": "Wake-up, morning coffee and tea, breakfast",
-          "de": "Aufstehen, Kaffee und Tee, Frühstück",
-          "hu": "Ébresztő, reggeli kávé és tea, reggeli",
-          "pl": "Pobudka, poranna kawa i herbata, śniadanie"
+          "sr": "U popodnevnim satima dolazak u naš kamp i obilan domaći ručak sa specijalitetima domaće kuhinje",
+          "en": "Arrival at our camp in the afternoon and a hearty home-cooked lunch of local specialities",
+          "de": "Am Nachmittag Ankunft in unserem Camp und ein reichhaltiges hausgemachtes Mittagessen mit regionalen Spezialitäten",
+          "hu": "Délután érkezés a táborunkba és bőséges házias ebéd helyi különlegességekkel",
+          "pl": "Po południu przyjazd do naszej bazy i obfity domowy obiad ze specjałami kuchni regionalnej"
         },
         {
-          "sr": "Pakovanje opreme i nastavak raftinga na najatraktivnijoj i najuzbudljivijoj dionici Tare — 17 km do našeg kampa",
-          "en": "Packing up and rafting on along the most spectacular and thrilling 17 km of the Tara, down to our camp",
-          "de": "Ausrüstung packen und weiter auf den spektakulärsten und aufregendsten 17 km der Tara bis zu unserem Camp",
-          "hu": "Összepakolunk, és folytatjuk a Tara leglátványosabb, legizgalmasabb 17 km-ével egészen a táborunkig",
-          "pl": "Pakujemy sprzęt i płyniemy dalej najpiękniejszym i najbardziej emocjonującym, 17-kilometrowym odcinkiem Tary aż do naszej bazy"
-        },
-        {
-          "sr": "Rafting traje oko 4 sata, kroz bukove Ćelije, Borovi, Vjernovići, Varda, Čegrlo i druge, s pauzama za odmor i kupanje na Kulini, Manitim vrelima i Šipčaničkom potoku",
-          "en": "About 4 hours on the water through the Ćelije, Borovi, Vjernovići, Varda and Čegrlo rapids, among others, with breaks for a rest and a swim at Kulina, Manita Vrela and the Šipčanički stream",
-          "de": "Rund 4 Stunden auf dem Wasser durch die Stromschnellen Ćelije, Borovi, Vjernovići, Varda, Čegrlo und weitere, mit Pausen zum Ausruhen und Baden bei Kulina, Manita Vrela und am Bach Šipčanički potok",
-          "hu": "Kb. 4 óra a vízen a Ćelije, Borovi, Vjernovići, Varda, Čegrlo és más zúgókon át, pihenő- és fürdőszünetekkel Kulinánál, a Manita Vrela forrásoknál és a Šipčanički-pataknál",
-          "pl": "Około 4 godzin na wodzie przez bystrza Ćelije, Borovi, Vjernovići, Varda, Čegrlo i inne, z przerwami na odpoczynek i kąpiel przy Kulinie, Manitich Vrelach i potoku Šipčanički"
-        },
-        {
-          "sr": "Oko 15:00 stižemo u kamp, gdje se završava naše druženje sa Tarom",
-          "en": "Around 15:00 we reach the camp, where our journey on the Tara ends",
-          "de": "Gegen 15:00 Uhr erreichen wir das Camp — hier endet unsere Reise auf der Tara",
-          "hu": "15:00 körül érkezünk a táborba, itt ér véget tarai utunk",
-          "pl": "Około 15:00 docieramy do bazy, gdzie kończy się nasza przygoda z Tarą"
-        },
-        {
-          "use": "raftingLunch"
-        },
-        {
-          "use": "restAndHome"
+          "sr": "Odmor na terasi pored rijeke i sumiranje utisaka — kraj aranžmana",
+          "en": "Relaxing on the riverside terrace and sharing impressions — end of the programme",
+          "de": "Entspannung auf der Terrasse am Fluss und Austausch der Eindrücke — Ende des Programms",
+          "hu": "Pihenés a folyóparti teraszon és az élmények megbeszélése — a program vége",
+          "pl": "Odpoczynek na tarasie nad rzeką i wymiana wrażeń — koniec programu"
         }
       ]
     }
   ],
   "included": [
     {
-      "sr": "Rafting kroz cijeli kanjon rijeke Tare i NP Durmitor — oko 80 km",
-      "en": "Rafting through the entire Tara canyon and Durmitor National Park — about 80 km",
-      "de": "Rafting durch die gesamte Tara-Schlucht und den Nationalpark Durmitor — rund 80 km",
-      "hu": "Rafting a teljes Tara-kanyonon és a Durmitor Nemzeti Parkon át — kb. 80 km",
-      "pl": "Spływ przez cały kanion Tary i Park Narodowy Durmitor — ok. 80 km"
+      "sr": "Rafting kroz cijeli kanjon rijeke Tare, NP Durmitor i Obzir (1.303 mnv) — 80 km",
+      "en": "Rafting through the entire Tara canyon, Durmitor National Park and Obzir (1,303 m) — 80 km",
+      "de": "Rafting durch die gesamte Tara-Schlucht, den Nationalpark Durmitor und Obzir (1.303 m) — 80 km",
+      "hu": "Rafting a teljes Tara-kanyonon, a Durmitor Nemzeti Parkon és Obziron (1303 m) át — 80 km",
+      "pl": "Rafting przez cały kanion Tary, Park Narodowy Durmitor i Obzir (1303 m) — 80 km"
     },
     {
-      "sr": "Noćenja: u našem kampu, u motelu Radovan luka i u kampu Brštanovica",
-      "en": "Nights at our camp, the Radovan Luka motel and the Brštanovica camp",
-      "de": "Übernachtungen in unserem Camp, im Motel Radovan Luka und im Camp Brštanovica",
-      "hu": "Szállás a táborunkban, a Radovan Luka motelben és a brštanovicai táborban",
-      "pl": "Noclegi w naszej bazie, w motelu Radovan Luka i w obozie Brštanovica"
+      "sr": "Noćenja u našem kampu i u kampu Radovan luka",
+      "en": "Nights at our camp and at the Radovan luka camp",
+      "de": "Übernachtungen in unserem Camp und im Camp Radovan luka",
+      "hu": "Éjszakák a táborunkban és a Radovan luka táborban",
+      "pl": "Noclegi w naszej bazie i w obozowisku Radovan luka"
     },
     {
       "use": "gearRafting"
@@ -202,11 +171,7 @@
       "use": "transferStart"
     },
     {
-      "sr": "Osam obroka — specijaliteti domaće kuhinje",
-      "en": "Eight meals — local specialities",
-      "de": "Acht Mahlzeiten mit regionalen Spezialitäten",
-      "hu": "Nyolc étkezés helyi különlegességekkel",
-      "pl": "Osiem posiłków — specjały kuchni regionalnej"
+      "use": "sixMeals"
     },
     {
       "use": "feesInsurance"
@@ -219,7 +184,13 @@
   ],
   "notes": [
     {
+      "use": "noExperience"
+    },
+    {
       "use": "notesGeneral"
+    },
+    {
+      "use": "dietNote"
     },
     {
       "use": "notesRafting"

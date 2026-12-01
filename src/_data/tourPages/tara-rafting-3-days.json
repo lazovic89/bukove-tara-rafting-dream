@@ -15,11 +15,11 @@
       "pl": "Rafting na Tarze, 3 dni: program i cena — Bukovi Tare"
     },
     "description": {
-      "sr": "Tri dana u rafting kampu na Tari: 17 km raftinga, dva noćenja u bungalovima s kupatilom i pet obroka domaće kuhinje. Program po danima i cijena.",
-      "en": "Three days at our Tara rafting camp: 17 km of rafting, two nights in bungalows with private bathrooms and five home-cooked meals. Day-by-day itinerary and price.",
-      "de": "Drei Tage im Rafting-Camp an der Tara: 17 km Rafting, zwei Nächte im Bungalow mit Bad und fünf hausgemachte Mahlzeiten. Programm Tag für Tag und Preis.",
-      "hu": "Három nap a tarai raftingtáborban: 17 km rafting, két éjszaka fürdőszobás bungalóban és öt házias étkezés. Napi program és ár.",
-      "pl": "Trzy dni w bazie raftingowej nad Tarą: 17 km spływu, dwa noclegi w domkach z łazienką i pięć domowych posiłków. Program dzień po dniu i cena."
+      "sr": "Tri dana u rafting kampu na Tari: 16 km raftinga, dva noćenja u klimatizovanim apartmanima s kupatilom i pet obroka domaće kuhinje. Program po danima i cijena.",
+      "en": "Three days at our Tara rafting camp: 16 km of rafting, two nights in air-conditioned apartments with private bathrooms and five home-cooked meals. Day-by-day itinerary and price.",
+      "de": "Drei Tage im Rafting-Camp an der Tara: 16 km Rafting, zwei Nächte im klimatisierten Apartment mit Bad und fünf hausgemachte Mahlzeiten. Programm Tag für Tag und Preis.",
+      "hu": "Három nap a tarai raftingtáborban: 16 km rafting, két éjszaka légkondicionált, fürdőszobás apartmanban és öt házias étkezés. Napi program és ár.",
+      "pl": "Trzy dni w bazie raftingowej nad Tarą: 16 km spływu, dwa noclegi w klimatyzowanych apartamentach z łazienką i pięć domowych posiłków. Program dzień po dniu i cena."
     }
   },
   "hero": {
@@ -45,10 +45,10 @@
     {
       "steps": [
         {
-          "use": "raftingDay"
+          "use": "raftingDay16"
         },
         {
-          "use": "raftingLunch"
+          "use": "raftingLunch16"
         },
         {
           "use": "restAfterLunch"
@@ -82,11 +82,11 @@
   ],
   "included": [
     {
-      "sr": "17 km raftinga",
-      "en": "17 km of rafting",
-      "de": "17 km Rafting",
-      "hu": "17 km rafting",
-      "pl": "17 km raftingu"
+      "sr": "16 km raftinga",
+      "en": "16 km of rafting",
+      "de": "16 km Rafting",
+      "hu": "16 km rafting",
+      "pl": "16 km raftingu"
     },
     {
       "use": "twoNightsBungalow"
@@ -108,7 +108,7 @@
       "pl": "Pięć posiłków — specjały kuchni regionalnej"
     },
     {
-      "use": "feesInsurance"
+      "use": "feesOnly"
     }
   ],
   "bring": [
@@ -124,10 +124,16 @@
       "use": "notesRafting"
     },
     {
+      "use": "dietThreeDays"
+    },
+    {
+      "use": "houseRules"
+    },
+    {
       "use": "childDiscount"
     },
     {
-      "use": "notIncluded"
+      "use": "notIncludedInsurance"
     }
   ],
   "gallery": {

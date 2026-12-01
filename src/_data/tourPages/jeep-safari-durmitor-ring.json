@@ -1,0 +1,144 @@
+{
+  "slug": {
+    "sr": "dzip-safari-durmitorski-prsten.html",
+    "en": "jeep-safari-durmitor-ring.html",
+    "de": "jeep-safari-durmitor-ring.html",
+    "hu": "dzsipszafari-durmitor-kor.html",
+    "pl": "jeep-safari-pierscien-durmitoru.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Jeep safari Durmitorski prsten: program i cijena — Bukovi Tare",
+      "en": "Jeep safari: Durmitor Ring: itinerary & price — Bukovi Tare",
+      "de": "Jeep-Safari: Durmitor-Ring: Programm & Preis — Bukovi Tare",
+      "hu": "Dzsipszafari: Durmitor-kör: program és ár — Bukovi Tare",
+      "pl": "Jeep safari: pierścień Durmitoru: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Jednodnevni jeep safari od 120 km kroz NP Durmitor: planinska sela Nedajno i Nikovići, kanjon Sušice, Žabljak, Bobotov kuk i Pivsko jezero. Doručak i ručak u kampu.",
+      "en": "A 120 km one-day jeep safari through Durmitor National Park: the mountain villages of Nedajno and Nikovići, the Sušica canyon, Žabljak, Bobotov Kuk and Piva Lake. Breakfast and lunch at the camp.",
+      "de": "Eintägige Jeep-Safari über 120 km durch den Nationalpark Durmitor: die Bergdörfer Nedajno und Nikovići, die Sušica-Schlucht, Žabljak, Bobotov Kuk und der Piva-See. Frühstück und Mittagessen im Camp.",
+      "hu": "Egynapos, 120 km-es dzsipszafari a Durmitor Nemzeti Parkban: Nedajno és Nikovići hegyi falvai, a Sušica-kanyon, Žabljak, a Bobotov Kuk és a Piva-tó. Reggeli és ebéd a táborban.",
+      "pl": "Jednodniowe jeep safari na 120 km przez Park Narodowy Durmitor: górskie wsie Nedajno i Nikovići, kanion Sušicy, Žabljak, Bobotov Kuk i jezioro Piva. Śniadanie i obiad w bazie."
+    }
+  },
+  "hero": {
+    "image": "durmitor-national-park-bench"
+  },
+  "intro": {
+    "sr": "Doživite nezaboravnu avanturu kroz srce Nacionalnog parka Durmitor, istražujući netaknutu prirodu, surove kanjone i najviša planinska sela Balkana.",
+    "en": "An unforgettable adventure through the heart of Durmitor National Park, exploring untouched nature, rugged canyons and the highest mountain villages in the Balkans.",
+    "de": "Ein unvergessliches Abenteuer durch das Herz des Nationalparks Durmitor — mit unberührter Natur, wilden Schluchten und den höchstgelegenen Bergdörfern des Balkans.",
+    "hu": "Felejthetetlen kaland a Durmitor Nemzeti Park szívében: érintetlen természet, vad kanyonok és a Balkán legmagasabban fekvő hegyi falvai.",
+    "pl": "Niezapomniana przygoda w sercu Parku Narodowego Durmitor: nietknięta przyroda, surowe kaniony i najwyżej położone górskie wioski Bałkanów."
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "use": "campBreakfast"
+        },
+        {
+          "sr": "Polazak iz kampa džipovima preko Šćepan polja i Crkvičkog polja",
+          "en": "We set off from the camp by jeep via Šćepan Polje and Crkvičko Polje",
+          "de": "Abfahrt vom Camp mit dem Jeep über Šćepan Polje und Crkvičko Polje",
+          "hu": "Indulás a táborból terepjárókkal Šćepan Poljén és Crkvičko Poljén át",
+          "pl": "Wyjazd z bazy jeepami przez Šćepan Polje i Crkvičko Polje"
+        },
+        {
+          "sr": "Prolazak kroz sela Nikovići i Nedajno — među najvišim stalno naseljenim mjestima na Balkanu",
+          "en": "Through the villages of Nikovići and Nedajno — among the highest permanently inhabited places in the Balkans",
+          "de": "Durch die Dörfer Nikovići und Nedajno — einige der höchstgelegenen ständig bewohnten Orte des Balkans",
+          "hu": "Áthaladás Nikovići és Nedajno falvakon — a Balkán legmagasabban fekvő, állandóan lakott települései közül",
+          "pl": "Przejazd przez wsie Nikovići i Nedajno — jedne z najwyżej położonych stale zamieszkanych miejsc na Bałkanach"
+        },
+        {
+          "sr": "Kanjon Sušice, koji čini prirodnu granicu između Durmitora i Pivske planine",
+          "en": "The Sušica canyon, the natural border between Durmitor and the Piva plateau",
+          "de": "Die Sušica-Schlucht, die natürliche Grenze zwischen dem Durmitor und der Pivska planina",
+          "hu": "A Sušica-kanyon, a Durmitor és a Pivska planina természetes határa",
+          "pl": "Kanion Sušicy, naturalna granica między Durmitorem a płaskowyżem Pivy"
+        },
+        {
+          "sr": "Nastavak vožnje preko autentičnog sela Mala Crna Gora do Žabljaka",
+          "en": "On through the authentic village of Mala Crna Gora to Žabljak",
+          "de": "Weiter durch das ursprüngliche Dorf Mala Crna Gora nach Žabljak",
+          "hu": "Tovább az eredeti hangulatú Mala Crna Gora falun át Žabljakba",
+          "pl": "Dalej przez autentyczną wieś Mala Crna Gora do Žabljaka"
+        },
+        {
+          "sr": "Sa Žabljaka u samo srce planinskog masiva — foto safari s pogledom na Bobotov kuk (2.522 m), vrh Prutaš i kristalna lednička jezera",
+          "en": "From Žabljak into the very heart of the massif — a photo safari with views of Bobotov Kuk (2,522 m), Prutaš peak and crystal-clear glacial lakes",
+          "de": "Von Žabljak ins Herz des Bergmassivs — Fotosafari mit Blick auf den Bobotov Kuk (2.522 m), den Gipfel Prutaš und kristallklare Gletscherseen",
+          "hu": "Žabljakból a hegytömb szívébe — fotószafari kilátással a Bobotov Kukra (2522 m), a Prutaš-csúcsra és a kristálytiszta gleccsertavakra",
+          "pl": "Z Žabljaka w samo serce masywu — fotosafari z widokiem na Bobotov Kuk (2522 m), szczyt Prutaš i krystalicznie czyste jeziora polodowcowe"
+        },
+        {
+          "sr": "Prolazak kroz pivska sela Pišče i Trsa, pa spuštanje serpentinama u Plužine",
+          "en": "Through the Piva villages of Pišče and Trsa, then down the hairpin bends to Plužine",
+          "de": "Durch die Dörfer Pišče und Trsa, dann über Serpentinen hinunter nach Plužine",
+          "hu": "Át Pišče és Trsa falvakon, majd szerpentineken le Plužinébe",
+          "pl": "Przez wsie Pišče i Trsa, a potem serpentynami w dół do Plužine"
+        },
+        {
+          "sr": "Vožnja obalom modro-plavog Pivskog jezera i kanjonom rijeke Pive",
+          "en": "Along the deep-blue Piva Lake and through the Piva river canyon",
+          "de": "Entlang des tiefblauen Piva-Sees und durch die Schlucht der Piva",
+          "hu": "Utazás a mélykék Piva-tó partján és a Piva folyó kanyonjában",
+          "pl": "Przejazd brzegiem lazurowego jeziora Piva i kanionem rzeki Pivy"
+        },
+        {
+          "sr": "Povratak u rafting kamp Bukovi Tare",
+          "en": "Return to the Bukovi Tare rafting camp",
+          "de": "Rückkehr ins Rafting-Camp Bukovi Tare",
+          "hu": "Visszatérés a Bukovi Tare raftingtáborba",
+          "pl": "Powrót do bazy raftingowej Bukovi Tare"
+        },
+        {
+          "use": "campLunchVeal"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "sr": "Vožnja džipom — oko 120 km",
+      "en": "Jeep tour — about 120 km",
+      "de": "Jeep-Tour — rund 120 km",
+      "hu": "Dzsiptúra — kb. 120 km",
+      "pl": "Przejazd jeepem — ok. 120 km"
+    },
+    {
+      "use": "guides"
+    },
+    {
+      "use": "breakfastAndLunch"
+    },
+    {
+      "use": "feesInsurance"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringNature"
+    }
+  ],
+  "notes": [
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "dietNote"
+    },
+    {
+      "use": "notIncluded"
+    }
+  ],
+  "gallery": {
+    "name": "jeep-safari-durmitor-ring",
+    "images": [
+      "durmitor-national-park-bench",
+      "mratinje-lake-bridge"
+    ]
+  }
+}

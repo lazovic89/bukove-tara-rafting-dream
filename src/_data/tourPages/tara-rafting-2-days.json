@@ -15,11 +15,11 @@
       "pl": "Rafting na Tarze, 2 dni: program i cena — Bukovi Tare"
     },
     "description": {
-      "sr": "Dvodnevni rafting na Tari: dolazak poslijepodne, večera i noćenje u bungalovu, sutradan rafting kroz kanjon i ručak. Tri obroka, oprema i skiperi uključeni.",
-      "en": "Two days of Tara rafting: arrive in the afternoon, dinner and a night in a bungalow, then a day on the river and lunch. Three meals, gear and skippers included.",
-      "de": "Zwei Tage Tara-Rafting: Anreise am Nachmittag, Abendessen und Übernachtung im Bungalow, dann Rafting und Mittagessen. Drei Mahlzeiten, Ausrüstung und Skipper inklusive.",
-      "hu": "Kétnapos rafting a Tarán: délutáni érkezés, vacsora és éjszaka bungalóban, másnap rafting és ebéd. Három étkezés, felszerelés és kormányosok az árban.",
-      "pl": "Dwudniowy rafting na Tarze: przyjazd po południu, kolacja i nocleg w domku, następnego dnia spływ i obiad. Trzy posiłki, sprzęt i sternicy w cenie."
+      "sr": "Dvodnevni rafting na Tari: dolazak poslijepodne, večera i noćenje u klimatizovanom apartmanu, sutradan 16 km raftinga i ručak. Tri obroka, oprema i skiperi uključeni.",
+      "en": "Two days of Tara rafting: arrive in the afternoon, dinner and a night in an air-conditioned apartment, then 16 km on the river and lunch. Three meals, gear and skippers included.",
+      "de": "Zwei Tage Tara-Rafting: Anreise am Nachmittag, Abendessen und Übernachtung im klimatisierten Apartment, dann 16 km Rafting und Mittagessen. Drei Mahlzeiten, Ausrüstung und Skipper inklusive.",
+      "hu": "Kétnapos rafting a Tarán: délutáni érkezés, vacsora és éjszaka légkondicionált apartmanban, másnap 16 km rafting és ebéd. Három étkezés, felszerelés és kormányosok az árban.",
+      "pl": "Dwudniowy rafting na Tarze: przyjazd po południu, kolacja i nocleg w klimatyzowanym apartamencie, następnego dnia 16 km spływu i obiad. Trzy posiłki, sprzęt i sternicy w cenie."
     }
   },
   "hero": {
@@ -45,10 +45,10 @@
     {
       "steps": [
         {
-          "use": "raftingDay"
+          "use": "raftingDay16"
         },
         {
-          "use": "raftingLunch"
+          "use": "raftingLunch16"
         },
         {
           "use": "restAfterLunch"
@@ -58,11 +58,11 @@
   ],
   "included": [
     {
-      "sr": "17 km raftinga",
-      "en": "17 km of rafting",
-      "de": "17 km Rafting",
-      "hu": "17 km rafting",
-      "pl": "17 km raftingu"
+      "sr": "16 km raftinga",
+      "en": "16 km of rafting",
+      "de": "16 km Rafting",
+      "hu": "16 km rafting",
+      "pl": "16 km raftingu"
     },
     {
       "use": "oneNightBungalow"
@@ -80,7 +80,7 @@
       "use": "threeMeals"
     },
     {
-      "use": "feesInsurance"
+      "use": "feesOnly"
     }
   ],
   "bring": [
@@ -96,10 +96,16 @@
       "use": "notesRafting"
     },
     {
+      "use": "dietThreeDays"
+    },
+    {
+      "use": "houseRules"
+    },
+    {
       "use": "childDiscount"
     },
     {
-      "use": "notIncluded"
+      "use": "notIncludedInsurance"
     }
   ],
   "gallery": {

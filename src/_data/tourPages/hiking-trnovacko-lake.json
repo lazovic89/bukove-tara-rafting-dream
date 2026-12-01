@@ -112,6 +112,9 @@
       "use": "notesGeneral"
     },
     {
+      "use": "dietNote"
+    },
+    {
       "use": "notIncluded"
     }
   ],

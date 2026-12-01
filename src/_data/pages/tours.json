@@ -72,11 +72,11 @@
     },
     "items": [
       {
-        "sr": "Rezervacija se potvrđuje akontacijom od 30%, a ostatak se plaća prije početka aranžmana.",
-        "en": "Bookings are confirmed with a 30% deposit; the rest is paid before the trip starts.",
-        "de": "Die Buchung wird mit einer Anzahlung von 30 % bestätigt, der Rest ist vor Beginn des Programms fällig.",
-        "hu": "A foglalás 30% előleggel válik érvényessé, a fennmaradó összeget a program kezdete előtt kell kifizetni.",
-        "pl": "Rezerwację potwierdza zaliczka 30%, resztę płaci się przed rozpoczęciem wycieczki."
+        "sr": "Rezervacija se potvrđuje akontacijom od 50%, a ostatak se plaća prije početka aranžmana.",
+        "en": "Bookings are confirmed with a 50% deposit; the rest is paid before the trip starts.",
+        "de": "Die Buchung wird mit einer Anzahlung von 50 % bestätigt, der Rest ist vor Beginn des Programms fällig.",
+        "hu": "A foglalás 50% előleggel válik érvényessé, a fennmaradó összeget a program kezdete előtt kell kifizetni.",
+        "pl": "Rezerwację potwierdza zaliczka 50%, resztę płaci się przed rozpoczęciem wycieczki."
       },
       {
         "sr": "Djeca do 12 godina imaju 30% popusta na višednevne aranžmane.",

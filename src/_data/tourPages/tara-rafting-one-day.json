@@ -1,0 +1,119 @@
+{
+  "slug": {
+    "sr": "rafting-tarom-jednodnevni.html",
+    "en": "tara-rafting-one-day.html",
+    "de": "tara-rafting-tagestour.html",
+    "hu": "tara-rafting-egynapos.html",
+    "pl": "rafting-tara-jednodniowy.html"
+  },
+  "seo": {
+    "title": {
+      "sr": "Jednodnevni rafting Tarom: program i cijena — Bukovi Tare",
+      "en": "One-day Tara rafting: itinerary & price — Bukovi Tare",
+      "de": "Tagesrafting auf der Tara: Programm & Preis — Bukovi Tare",
+      "hu": "Egynapos Tara rafting: program és ár — Bukovi Tare",
+      "pl": "Jednodniowy rafting na Tarze: program i cena — Bukovi Tare"
+    },
+    "description": {
+      "sr": "Jednodnevni rafting na Tari: 16 km od Brštanovice do kampa za 3–4 sata, uz kupanje, skokove sa stijena i vodopade. Oprema, licencirani skiperi i transfer uključeni.",
+      "en": "One-day rafting on the Tara: 16 km from Brštanovica to our camp in 3–4 hours, with swimming, cliff jumps and waterfalls. Gear, licensed skippers and transfer included.",
+      "de": "Tagesrafting auf der Tara: 16 km von Brštanovica bis zum Camp in 3–4 Stunden, mit Baden, Klippensprüngen und Wasserfällen. Ausrüstung, lizenzierte Skipper und Transfer inklusive.",
+      "hu": "Egynapos rafting a Tarán: 16 km Brštanovicától a táborig 3–4 óra alatt, fürdőzéssel, sziklaugrással és vízesésekkel. Felszerelés, engedélyes kormányosok és transzfer az árban.",
+      "pl": "Jednodniowy rafting na Tarze: 16 km z Brštanovicy do bazy w 3–4 godziny, z kąpielą, skokami ze skał i wodospadami. Sprzęt, licencjonowani sternicy i transfer w cenie."
+    }
+  },
+  "hero": {
+    "image": "rafting-tara-adrenaline-boat-in-rapids"
+  },
+  "intro": {
+    "sr": "Doživite nezaboravno iskustvo na suzi Evrope! Jednodnevni rafting spaja adrenalin, prirodne ljepote i vrhunsku zabavu na najuzbudljivijem dijelu rijeke Tare.",
+    "en": "An unforgettable day on the Tear of Europe! Our one-day rafting trip combines adrenaline, natural beauty and great fun on the most exciting stretch of the Tara.",
+    "de": "Ein unvergesslicher Tag auf der „Träne Europas“! Unser Tagesrafting verbindet Adrenalin, Naturschönheit und jede Menge Spaß auf dem aufregendsten Abschnitt der Tara.",
+    "hu": "Felejthetetlen nap „Európa könnycseppjén”! Egynapos raftingunk az adrenalint, a természet szépségét és a remek szórakozást ötvözi a Tara legizgalmasabb szakaszán.",
+    "pl": "Niezapomniany dzień na „łzie Europy”! Jednodniowy rafting łączy adrenalinę, piękno przyrody i świetną zabawę na najbardziej emocjonującym odcinku Tary."
+  },
+  "program": [
+    {
+      "steps": [
+        {
+          "sr": "10:00 — okupljanje u kampu Bukovi Tare i preuzimanje opreme (neoprensko odijelo, čizme, prsluk za spasavanje i kaciga)",
+          "en": "10:00 — meet at the Bukovi Tare camp and collect your gear (wetsuit, boots, life jacket and helmet)",
+          "de": "10:00 — Treffpunkt im Camp Bukovi Tare und Ausgabe der Ausrüstung (Neoprenanzug, Schuhe, Schwimmweste und Helm)",
+          "hu": "10:00 — gyülekező a Bukovi Tare táborban és a felszerelés átvétele (neoprén ruha, cipő, mentőmellény és sisak)",
+          "pl": "10:00 — zbiórka w bazie Bukovi Tare i odbiór sprzętu (pianka, buty, kamizelka ratunkowa i kask)"
+        },
+        {
+          "use": "transferBrstanovica"
+        },
+        {
+          "use": "briefing"
+        },
+        {
+          "use": "rafting16"
+        },
+        {
+          "sr": "Pristajanje u kampu, tuširanje i sumiranje utisaka",
+          "en": "Landing at the camp, a shower and time to share impressions",
+          "de": "Anlegen am Camp, Duschen und Eindrücke austauschen",
+          "hu": "Kikötés a tábornál, zuhany és az élmények megbeszélése",
+          "pl": "Lądowanie w bazie, prysznic i wymiana wrażeń"
+        }
+      ]
+    }
+  ],
+  "included": [
+    {
+      "use": "rafting16km"
+    },
+    {
+      "use": "gearRafting"
+    },
+    {
+      "use": "skippers"
+    },
+    {
+      "sr": "Transfer do polazišta i takse učesnika",
+      "en": "Transfer to the start and participant fees",
+      "de": "Transfer zum Start und Teilnehmergebühren",
+      "hu": "Transzfer a kiindulópontra és a résztvevői illetékek",
+      "pl": "Transfer na start i opłaty uczestników"
+    }
+  ],
+  "bring": [
+    {
+      "use": "bringRafting"
+    }
+  ],
+  "notes": [
+    {
+      "use": "noExperience"
+    },
+    {
+      "use": "notesGeneral"
+    },
+    {
+      "use": "notesRafting"
+    },
+    {
+      "sr": "Satnica se može promijeniti u zavisnosti od vremenskih uslova.",
+      "en": "Times may change depending on the weather.",
+      "de": "Die Uhrzeiten können sich je nach Wetter ändern.",
+      "hu": "Az időpontok az időjárástól függően változhatnak.",
+      "pl": "Godziny mogą się zmienić w zależności od pogody."
+    },
+    {
+      "use": "houseRules"
+    }
+  ],
+  "gallery": {
+    "name": "tara-rafting-one-day",
+    "images": [
+      "rafting-tara-adrenaline-boat-in-rapids",
+      "boat-in-tara-rapids",
+      "jump-from-rock-tara-rafting",
+      "tara-boat-and-swimmers",
+      "small-waterfall-on-rafting-tara",
+      "rafting-start-tara"
+    ]
+  }
+}

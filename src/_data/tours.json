@@ -1,5 +1,34 @@
 [
   {
+    "id": "tara-rafting-one-day",
+    "category": "rafting",
+    "image": "rafting-tara-adrenaline-boat-in-rapids",
+    "price": 0,
+    "featured": false,
+    "name": {
+      "sr": "Jednodnevni rafting Tarom",
+      "en": "One-Day Tara Rafting",
+      "de": "Tagesrafting auf der Tara",
+      "hu": "Egynapos Tara rafting",
+      "pl": "Jednodniowy rafting na Tarze"
+    },
+    "description": {
+      "sr": "Samo rafting: 16 km najuzbudljivijeg dijela Tare od Brštanovice do kampa, uz kupanje, skokove sa stijena i vodopade. Oprema, skiperi i transfer uključeni.",
+      "en": "Rafting only: 16 km of the most exciting stretch of the Tara from Brštanovica to our camp, with swimming, cliff jumps and waterfalls. Gear, skippers and transfer included.",
+      "de": "Nur Rafting: 16 km auf dem aufregendsten Abschnitt der Tara von Brštanovica bis zum Camp, mit Baden, Klippensprüngen und Wasserfällen. Ausrüstung, Skipper und Transfer inklusive.",
+      "hu": "Csak rafting: 16 km a Tara legizgalmasabb szakaszán Brštanovicától a táborig, fürdőzéssel, sziklaugrással és vízesésekkel. Felszerelés, kormányosok és transzfer az árban.",
+      "pl": "Sam rafting: 16 km najbardziej emocjonującego odcinka Tary z Brštanovicy do bazy, z kąpielą, skokami ze skał i wodospadami. Sprzęt, sternicy i transfer w cenie."
+    },
+    "duration": {
+      "sr": "4–5 sati",
+      "en": "4–5 hours",
+      "de": "4–5 Stunden",
+      "hu": "4–5 óra",
+      "pl": "4–5 godzin"
+    },
+    "distance": "16 km"
+  },
+  {
     "id": "tara-rafting-lunch",
     "category": "rafting",
     "image": "rafting-tara-rucak",
@@ -29,6 +58,35 @@
     "distance": "17 km"
   },
   {
+    "id": "tara-rafting-breakfast-lunch",
+    "category": "rafting",
+    "image": "rafting-tara-boats-resting",
+    "price": 0,
+    "featured": false,
+    "name": {
+      "sr": "Rafting na Tari + Doručak i ručak",
+      "en": "Tara Rafting + Breakfast & Lunch",
+      "de": "Tara-Rafting + Frühstück & Mittagessen",
+      "hu": "Tara rafting + reggeli és ebéd",
+      "pl": "Rafting na Tarze + śniadanie i obiad"
+    },
+    "description": {
+      "sr": "Domaći doručak u kampu, 16 km raftinga od Brštanovice uz kupanje i vodopade, pa ručak — splavarska čorbica i teletina ispod sača.",
+      "en": "A home-made breakfast at the camp, 16 km of rafting from Brštanovica with swimming stops and waterfalls, then lunch — rafters' soup and veal baked under the sač.",
+      "de": "Hausgemachtes Frühstück im Camp, 16 km Rafting ab Brštanovica mit Badepausen und Wasserfällen, danach Mittagessen — Flößersuppe und Kalbfleisch unter der Sač-Glocke.",
+      "hu": "Házias reggeli a táborban, 16 km rafting Brštanovicától fürdőzéssel és vízesésekkel, majd ebéd — tutajosleves és szač alatt sült borjúhús.",
+      "pl": "Domowe śniadanie w bazie, 16 km spływu z Brštanovicy z kąpielą i wodospadami, a potem obiad — zupa flisacka i cielęcina spod sača."
+    },
+    "duration": {
+      "sr": "6–7 sati",
+      "en": "6–7 hours",
+      "de": "6–7 Stunden",
+      "hu": "6–7 óra",
+      "pl": "6–7 godzin"
+    },
+    "distance": "16 km"
+  },
+  {
     "id": "tara-rafting-2-days",
     "category": "rafting",
     "image": "rafting-tara-2-dana",
@@ -42,11 +100,11 @@
       "pl": "Rafting na Tarze — 2 dni"
     },
     "description": {
-      "sr": "Dolazak poslijepodne, noćenje u bungalovima i sutradan 17 km spusta kroz najslikovitiji dio kanjona.",
-      "en": "Arrive in the afternoon, spend the night in our bungalows, and the next day raft 17 km through the most scenic part of the canyon.",
-      "de": "Anreise am Nachmittag, Übernachtung im Bungalow und am nächsten Tag 17 km Rafting durch den malerischsten Teil der Schlucht.",
-      "hu": "Délutáni érkezés, éjszaka bungalóban, másnap pedig 17 km rafting a kanyon legfestőibb szakaszán.",
-      "pl": "Przyjazd po południu, nocleg w domkach, a następnego dnia 17 km spływu przez najbardziej malowniczą część kanionu."
+      "sr": "Dolazak poslijepodne, noćenje u klimatizovanim apartmanima i sutradan 16 km spusta kroz najatraktivniji dio kanjona.",
+      "en": "Arrive in the afternoon, spend the night in an air-conditioned apartment, and the next day raft 16 km through the most spectacular part of the canyon.",
+      "de": "Anreise am Nachmittag, Übernachtung im klimatisierten Apartment und am nächsten Tag 16 km Rafting durch den schönsten Teil der Schlucht.",
+      "hu": "Délutáni érkezés, éjszaka légkondicionált apartmanban, másnap pedig 16 km rafting a kanyon leglátványosabb szakaszán.",
+      "pl": "Przyjazd po południu, nocleg w klimatyzowanym apartamencie, a następnego dnia 16 km spływu przez najpiękniejszą część kanionu."
     },
     "duration": {
       "sr": "2 dana / 1 noć",
@@ -55,7 +113,7 @@
       "hu": "2 nap / 1 éj",
       "pl": "2 dni / 1 noc"
     },
-    "distance": "17 km"
+    "distance": "16 km"
   },
   {
     "id": "tara-rafting-3-days",
@@ -71,11 +129,11 @@
       "pl": "Rafting na Tarze — 3 dni"
     },
     "description": {
-      "sr": "Tri dana u kampu uz 17 km spusta, pet obroka autentične kuhinje i noćenja u bungalovima s kupatilom.",
-      "en": "Three days at the camp with a 17 km rafting run, five meals of authentic local cuisine and nights in bungalows with private bathrooms.",
-      "de": "Drei Tage im Camp mit 17 km Rafting, fünf Mahlzeiten mit authentischer Küche und Übernachtungen in Bungalows mit eigenem Bad.",
-      "hu": "Három nap a táborban 17 km raftinggal, öt étkezéssel a helyi konyha ízeivel, szállással saját fürdőszobás bungalókban.",
-      "pl": "Trzy dni w bazie z 17-kilometrowym spływem, pięcioma posiłkami kuchni regionalnej i noclegami w domkach z łazienką."
+      "sr": "Tri dana u kampu uz 16 km spusta, pet obroka autentične kuhinje i noćenja u klimatizovanim apartmanima s kupatilom.",
+      "en": "Three days at the camp with a 16 km rafting run, five meals of authentic local cuisine and nights in air-conditioned apartments with private bathrooms.",
+      "de": "Drei Tage im Camp mit 16 km Rafting, fünf Mahlzeiten mit authentischer Küche und Übernachtungen in klimatisierten Apartments mit eigenem Bad.",
+      "hu": "Három nap a táborban 16 km raftinggal, öt étkezéssel a helyi konyha ízeivel, szállással légkondicionált, saját fürdőszobás apartmanokban.",
+      "pl": "Trzy dni w bazie z 16-kilometrowym spływem, pięcioma posiłkami kuchni regionalnej i noclegami w klimatyzowanych apartamentach z łazienką."
     },
     "duration": {
       "sr": "3 dana / 2 noći",
@@ -84,7 +142,7 @@
       "hu": "3 nap / 2 éj",
       "pl": "3 dni / 2 noce"
     },
-    "distance": "17 km"
+    "distance": "16 km"
   },
   {
     "id": "tara-rafting-80-km",
@@ -100,18 +158,18 @@
       "pl": "Rafting na Tarze 80 km"
     },
     "description": {
-      "sr": "Cijeli kanjon Tare od izvora do ušća — 80 km spusta uz most Đurđevića Tara (175 m) i najuzbudljivije brzake.",
-      "en": "The whole Tara canyon from source to mouth — 80 km past the Đurđevića Tara Bridge (175 m) and through the most thrilling rapids.",
-      "de": "Die gesamte Tara-Schlucht von der Quelle bis zur Mündung — 80 km vorbei an der Đurđevića-Tara-Brücke (175 m) und durch die aufregendsten Stromschnellen.",
-      "hu": "A teljes Tara-kanyon a forrástól a torkolatig — 80 km a Đurđevića Tara-híd (175 m) alatt és a legizgalmasabb zúgókon át.",
-      "pl": "Cały kanion Tary od źródła po ujście — 80 km spływu pod mostem Đurđevića Tara (175 m) i przez najbardziej emocjonujące bystrza."
+      "sr": "Cijeli kanjon Tare za tri dana — 80 km spusta ispod mosta na Đurđevića Tari (175 m), pored Obzira i Bajlovića siga i kroz najuzbudljivije bukove.",
+      "en": "The whole Tara canyon in three days — 80 km under the Đurđevića Tara Bridge (175 m), past Obzir and Bajlovića Sige and through the most thrilling rapids.",
+      "de": "Die gesamte Tara-Schlucht in drei Tagen — 80 km unter der Đurđevića-Tara-Brücke (175 m) hindurch, vorbei an Obzir und Bajlovića Sige und durch die aufregendsten Stromschnellen.",
+      "hu": "A teljes Tara-kanyon három nap alatt — 80 km a Đurđevića Tara-híd (175 m) alatt, Obzir és a Bajlovića Sige mellett, a legizgalmasabb zúgókon át.",
+      "pl": "Cały kanion Tary w trzy dni — 80 km pod mostem Đurđevića Tara (175 m), obok Obziru i Bajlovića Sige, przez najbardziej emocjonujące bystrza."
     },
     "duration": {
-      "sr": "3–4 dana",
-      "en": "3–4 days",
-      "de": "3–4 Tage",
-      "hu": "3–4 nap",
-      "pl": "3–4 dni"
+      "sr": "3 dana / 2 noći",
+      "en": "3 days / 2 nights",
+      "de": "3 Tage / 2 Nächte",
+      "hu": "3 nap / 2 éj",
+      "pl": "3 dni / 2 noce"
     },
     "distance": "80 km"
   },
@@ -164,11 +222,11 @@
       "pl": "Rafting + fotosafari Perućica"
     },
     "description": {
-      "sr": "Rafting i foto safari kroz NP Sutjeska — prašuma Perućica, vodopad Skakavac (72 m) i Tjentište.",
-      "en": "Rafting plus a photo safari through Sutjeska National Park — Perućica primeval forest, Skakavac waterfall (72 m) and Tjentište.",
-      "de": "Rafting und Fotosafari durch den Nationalpark Sutjeska — Urwald Perućica, Wasserfall Skakavac (72 m) und Tjentište.",
-      "hu": "Rafting és fotószafari a Sutjeska Nemzeti Parkban — a Perućica őserdő, a 72 méteres Skakavac-vízesés és Tjentište.",
-      "pl": "Rafting i fotosafari po Parku Narodowym Sutjeska — puszcza Perućica, wodospad Skakavac (72 m) i Tjentište."
+      "sr": "Rafting i foto safari kroz NP Sutjeska — prašuma Perućica, vodopad Skakavac (75 m) i Tjentište.",
+      "en": "Rafting plus a photo safari through Sutjeska National Park — Perućica primeval forest, Skakavac waterfall (75 m) and Tjentište.",
+      "de": "Rafting und Fotosafari durch den Nationalpark Sutjeska — Urwald Perućica, Wasserfall Skakavac (75 m) und Tjentište.",
+      "hu": "Rafting és fotószafari a Sutjeska Nemzeti Parkban — a Perućica őserdő, a 75 méteres Skakavac-vízesés és Tjentište.",
+      "pl": "Rafting i fotosafari po Parku Narodowym Sutjeska — puszcza Perućica, wodospad Skakavac (75 m) i Tjentište."
     },
     "duration": {
       "sr": "3 dana / 2 noći",
@@ -199,11 +257,11 @@
       "pl": "Canyoning Nevidio"
     },
     "description": {
-      "sr": "Vožnja kroz kanjon Pive i preko Durmitora do Pošćenja u Crnoj Gori, zatim oko 3 sata kanjoninga kroz Nevidio uz vodiče i kompletnu opremu. Noćenje u bungalovima i tri obroka.",
-      "en": "A drive through the Piva canyon and over Durmitor to Pošćenje in Montenegro, then about 3 hours of canyoning through Nevidio with guides and full equipment. One night in our bungalows and three meals.",
-      "de": "Fahrt durch die Piva-Schlucht und über den Durmitor nach Pošćenje in Montenegro, dann rund 3 Stunden Canyoning durch die Nevidio-Schlucht mit Guides und kompletter Ausrüstung. Eine Übernachtung im Bungalow und drei Mahlzeiten.",
-      "hu": "Utazás a Piva-kanyonon át és a Durmitoron keresztül a montenegrói Pošćenjébe, majd mintegy 3 óra kanyonozás a Nevidio-szurdokban, vezetőkkel és teljes felszereléssel. Egy éjszaka bungalóban és háromszori étkezés.",
-      "pl": "Przejazd przez kanion Pivy i przez Durmitor do Pošćenja w Czarnogórze, a potem około 3 godzin canyoningu w kanionie Nevidio z przewodnikami i pełnym sprzętem. Jeden nocleg w domkach i trzy posiłki."
+      "sr": "Vožnja kroz kanjon Pive i preko Durmitora do Pošćenja u Crnoj Gori, zatim oko 3 sata kanjoninga kroz Nevidio uz vodiče i kompletnu opremu. Noćenje u apartmanima i tri obroka.",
+      "en": "A drive through the Piva canyon and over Durmitor to Pošćenje in Montenegro, then about 3 hours of canyoning through Nevidio with guides and full equipment. One night in our apartments and three meals.",
+      "de": "Fahrt durch die Piva-Schlucht und über den Durmitor nach Pošćenje in Montenegro, dann rund 3 Stunden Canyoning durch die Nevidio-Schlucht mit Guides und kompletter Ausrüstung. Eine Übernachtung im Apartment und drei Mahlzeiten.",
+      "hu": "Utazás a Piva-kanyonon át és a Durmitoron keresztül a montenegrói Pošćenjébe, majd mintegy 3 óra kanyonozás a Nevidio-szurdokban, vezetőkkel és teljes felszereléssel. Egy éjszaka apartmanban és háromszori étkezés.",
+      "pl": "Przejazd przez kanion Pivy i przez Durmitor do Pošćenja w Czarnogórze, a potem około 3 godzin canyoningu w kanionie Nevidio z przewodnikami i pełnym sprzętem. Jeden nocleg w apartamentach i trzy posiłki."
     },
     "duration": {
       "sr": "2 dana / 1 noć",
@@ -234,11 +292,11 @@
       "pl": "Canyoning Hrčavka"
     },
     "description": {
-      "sr": "Vožnja kanjonom Drine do Nacionalnog parka Sutjeska i oko 3 sata kanjoninga kroz kanjon rijeke Hrčavke, uz vodiče i kompletnu opremu. Noćenje u bungalovima i tri obroka.",
-      "en": "A drive along the Drina canyon to Sutjeska National Park and about 3 hours of canyoning down the Hrčavka river gorge, with guides and full equipment. One night in our bungalows and three meals.",
-      "de": "Fahrt durch die Drina-Schlucht in den Nationalpark Sutjeska und rund 3 Stunden Canyoning in der Schlucht der Hrčavka, mit Guides und kompletter Ausrüstung. Eine Übernachtung im Bungalow und drei Mahlzeiten.",
-      "hu": "Utazás a Drina-kanyonon át a Sutjeska Nemzeti Parkba, majd mintegy 3 óra kanyonozás a Hrčavka folyó szurdokában, vezetőkkel és teljes felszereléssel. Egy éjszaka bungalóban és háromszori étkezés.",
-      "pl": "Przejazd kanionem Driny do Parku Narodowego Sutjeska i około 3 godzin canyoningu w wąwozie rzeki Hrčavki z przewodnikami i pełnym sprzętem. Jeden nocleg w domkach i trzy posiłki."
+      "sr": "Vožnja kanjonom Drine do Nacionalnog parka Sutjeska i oko 3 sata kanjoninga kroz kanjon rijeke Hrčavke, uz vodiče i kompletnu opremu. Noćenje u apartmanima i tri obroka.",
+      "en": "A drive along the Drina canyon to Sutjeska National Park and about 3 hours of canyoning down the Hrčavka river gorge, with guides and full equipment. One night in our apartments and three meals.",
+      "de": "Fahrt durch die Drina-Schlucht in den Nationalpark Sutjeska und rund 3 Stunden Canyoning in der Schlucht der Hrčavka, mit Guides und kompletter Ausrüstung. Eine Übernachtung im Apartment und drei Mahlzeiten.",
+      "hu": "Utazás a Drina-kanyonon át a Sutjeska Nemzeti Parkba, majd mintegy 3 óra kanyonozás a Hrčavka folyó szurdokában, vezetőkkel és teljes felszereléssel. Egy éjszaka apartmanban és háromszori étkezés.",
+      "pl": "Przejazd kanionem Driny do Parku Narodowego Sutjeska i około 3 godzin canyoningu w wąwozie rzeki Hrčavki z przewodnikami i pełnym sprzętem. Jeden nocleg w apartamentach i trzy posiłki."
     },
     "duration": {
       "sr": "2 dana / 1 noć",
@@ -269,11 +327,11 @@
       "pl": "Fotosafari — puszcza Perućica"
     },
     "description": {
-      "sr": "Polazak sa Tjentišta u 11 h, džipom ili kombijem kroz NP Sutjeska: vidikovci nad prašumom Perućica i vodopadom Skakavac (72 m), Prijevor (1.668 m) i katuni. Ulaznica za park, vodič i ručak su uključeni.",
-      "en": "Starts at Tjentište at 11 am and tours Sutjeska National Park by jeep or minibus: viewpoints over the Perućica forest and the 72 m Skakavac waterfall, Prijevor (1,668 m) and shepherds' huts. Park entry, guide and lunch included.",
-      "de": "Start in Tjentište um 11 Uhr, mit Jeep oder Kleinbus durch den Nationalpark Sutjeska: Aussichtspunkte über dem Urwald Perućica und dem 72 m hohen Wasserfall Skakavac, Prijevor (1.668 m) und Hirtenhütten. Parkeintritt, Guide und Mittagessen inklusive.",
-      "hu": "Indulás Tjentištéből 11 órakor, terepjáróval vagy kisbusszal a Sutjeska Nemzeti Parkon át: kilátók a Perućica őserdő és a 72 méteres Skakavac-vízesés fölött, Prijevor (1668 m) és pásztorszállások. A belépő, a vezető és az ebéd az ár része.",
-      "pl": "Start w Tjentište o 11:00, jeepem lub busem przez Park Narodowy Sutjeska: punkty widokowe nad puszczą Perućica i 72-metrowym wodospadem Skakavac, przełęcz Prijevor (1668 m) i pasterskie szałasy. Bilet wstępu, przewodnik i obiad w cenie."
+      "sr": "Polazak iz kampa u 9 h nakon planinskog doručka, terenskim vozilima kroz NP Sutjeska: vidikovci nad prašumom Perućica i vodopadom Skakavac (75 m), Prijevor (1.668 m), katuni i Dolina heroja. Ulaznica, vodič, doručak i ručak su uključeni.",
+      "en": "Leaves the camp at 9 am after a mountain breakfast and tours Sutjeska National Park by off-road vehicle: viewpoints over the Perućica forest and the 75 m Skakavac waterfall, Prijevor (1,668 m), shepherds' huts and the Valley of Heroes. Park entry, guide, breakfast and lunch included.",
+      "de": "Abfahrt vom Camp um 9 Uhr nach einem Bergfrühstück, mit Geländewagen durch den Nationalpark Sutjeska: Aussichtspunkte über dem Urwald Perućica und dem 75 m hohen Wasserfall Skakavac, Prijevor (1.668 m), Hirtenhütten und das Tal der Helden. Parkeintritt, Guide, Frühstück und Mittagessen inklusive.",
+      "hu": "Indulás a táborból 9 órakor hegyi reggeli után, terepjárókkal a Sutjeska Nemzeti Parkon át: kilátók a Perućica őserdő és a 75 méteres Skakavac-vízesés fölött, Prijevor (1668 m), pásztorszállások és a Hősök völgye. A belépő, a vezető, a reggeli és az ebéd az ár része.",
+      "pl": "Wyjazd z bazy o 9:00 po górskim śniadaniu, terenówkami przez Park Narodowy Sutjeska: punkty widokowe nad puszczą Perućica i 75-metrowym wodospadem Skakavac, przełęcz Prijevor (1668 m), pasterskie szałasy i Dolina Bohaterów. Bilet wstępu, przewodnik, śniadanie i obiad w cenie."
     },
     "duration": {
       "sr": "1 dan",
@@ -326,6 +384,41 @@
     }
   },
   {
+    "id": "photo-safari-tara-canyon-ferrata",
+    "category": "photo-safari",
+    "image": "foto-safari-velenici",
+    "price": 0,
+    "featured": false,
+    "name": {
+      "sr": "Jeep foto safari — kanjon Tare, via ferrata i zipline",
+      "en": "Jeep Photo Safari — Tara Canyon, Via Ferrata & Zip Line",
+      "de": "Jeep-Fotosafari — Tara-Schlucht, Klettersteig & Zipline",
+      "hu": "Dzsipes fotószafari — Tara-kanyon, via ferrata és zipline",
+      "pl": "Jeep fotosafari — kanion Tary, via ferrata i tyrolka"
+    },
+    "description": {
+      "sr": "Doručak u kampu, pa džipovima 20 km do Velenića (1.000 m) i ergele arapskih konja. Šetnja obodom kanjona do ruševina srednjovjekovnog grada, via ferrata i zipline 800 m iznad Tare su uključeni, jahanje uz doplatu, a ručak je u kampu.",
+      "en": "Breakfast at the camp, then 20 km by jeep to Velenići (1,000 m) and its Arabian horse stud. A walk along the canyon rim to medieval ruins, a via ferrata and zip line 800 m above the Tara (included), horse riding at extra cost, and lunch back at the camp.",
+      "de": "Frühstück im Camp, dann 20 km mit dem Jeep nach Velenići (1.000 m) zum Gestüt mit Araberpferden. Spaziergang am Schluchtrand zu mittelalterlichen Ruinen, Klettersteig und Zipline 800 m über der Tara inklusive, Reiten gegen Aufpreis, Mittagessen im Camp.",
+      "hu": "Reggeli a táborban, majd 20 km terepjáróval Velenićibe (1000 m) és arab telivér ménesébe. Séta a kanyon peremén középkori romokhoz, via ferrata és zipline 800 méterrel a Tara fölött az árban, lovaglás felárért, ebéd a táborban.",
+      "pl": "Śniadanie w bazie, potem 20 km jeepem do Velenići (1000 m) i stadniny koni arabskich. Spacer krawędzią kanionu do średniowiecznych ruin, via ferrata i tyrolka 800 m nad Tarą w cenie, jazda konna za dopłatą, a obiad w bazie."
+    },
+    "duration": {
+      "sr": "1 dan",
+      "en": "1 day",
+      "de": "1 Tag",
+      "hu": "1 nap",
+      "pl": "1 dzień"
+    },
+    "distance": {
+      "sr": "Velenići, kanjon Tare",
+      "en": "Velenići, Tara canyon",
+      "de": "Velenići, Tara-Schlucht",
+      "hu": "Velenići, Tara-kanyon",
+      "pl": "Velenići, kanion Tary"
+    }
+  },
+  {
     "id": "photo-safari-zelengora",
     "category": "photo-safari",
     "image": "foto-safari-zelengora",
@@ -339,11 +432,11 @@
       "pl": "Fotosafari — jeziora Zelengory"
     },
     "description": {
-      "sr": "Polazak sa Tjentišta u 11 h ka Zelengori: jezera Gornje i Donje Bare, kratka šetnja do vidikovca Borić s pogledom na Perućicu, Maglić i kanjon Sutjeske, te ručak kod jezera. Ulaznica za NP Sutjeska i vodič su uključeni.",
-      "en": "Starts at Tjentište at 11 am and heads up Zelengora: the Gornje Bare and Donje Bare lakes, a short walk to the Borić viewpoint overlooking Perućica, Maglić and the Sutjeska canyon, and lunch by the lake. Sutjeska National Park entry and guide included.",
-      "de": "Start in Tjentište um 11 Uhr hinauf auf die Zelengora: die Seen Gornje Bare und Donje Bare, ein kurzer Spaziergang zum Aussichtspunkt Borić mit Blick auf Perućica, Maglić und die Sutjeska-Schlucht sowie Mittagessen am See. Eintritt in den Nationalpark Sutjeska und Guide inklusive.",
-      "hu": "Indulás Tjentištéből 11 órakor a Zelengorára: a Gornje Bare és a Donje Bare tó, rövid séta a Borić-kilátóhoz, ahonnan a Perućicára, a Maglićra és a Sutjeska-kanyonra látni, majd ebéd a tónál. A Sutjeska Nemzeti Park belépője és a vezető az ár része.",
-      "pl": "Start w Tjentište o 11:00 i wyjazd na Zelengorę: jeziora Gornje Bare i Donje Bare, krótki spacer na punkt widokowy Borić z widokiem na Perućicę, Maglić i kanion Sutjeski oraz obiad nad jeziorem. Bilet do Parku Narodowego Sutjeska i przewodnik w cenie."
+      "sr": "Polazak iz kampa u 9 h nakon doručka, džipom ili kombijem na Zelengoru: jezera Gornje i Donje Bare, kratka šetnja do vidikovca Borić s pogledom na Perućicu, Maglić i kanjon Sutjeske, te Dolina heroja na Tjentištu. Ručak u kampu, ulaznica za NP Sutjeska i vodič su uključeni.",
+      "en": "Leaves the camp at 9 am after breakfast and heads up Zelengora by jeep or minibus: the Gornje Bare and Donje Bare lakes, a short walk to the Borić viewpoint overlooking Perućica, Maglić and the Sutjeska canyon, and the Valley of Heroes at Tjentište. Lunch at the camp, Sutjeska National Park entry and guide included.",
+      "de": "Abfahrt vom Camp um 9 Uhr nach dem Frühstück, mit Jeep oder Kleinbus hinauf auf die Zelengora: die Seen Gornje Bare und Donje Bare, ein kurzer Spaziergang zum Aussichtspunkt Borić mit Blick auf Perućica, Maglić und die Sutjeska-Schlucht sowie das Tal der Helden in Tjentište. Mittagessen im Camp, Eintritt in den Nationalpark Sutjeska und Guide inklusive.",
+      "hu": "Indulás a táborból 9 órakor reggeli után, terepjáróval vagy kisbusszal a Zelengorára: a Gornje Bare és a Donje Bare tó, rövid séta a Borić-kilátóhoz, ahonnan a Perućicára, a Maglićra és a Sutjeska-kanyonra látni, majd a Hősök völgye Tjentištében. Ebéd a táborban, a Sutjeska Nemzeti Park belépője és a vezető az ár része.",
+      "pl": "Wyjazd z bazy o 9:00 po śniadaniu, jeepem lub busem na Zelengorę: jeziora Gornje Bare i Donje Bare, krótki spacer na punkt widokowy Borić z widokiem na Perućicę, Maglić i kanion Sutjeski oraz Dolina Bohaterów w Tjentište. Obiad w bazie, bilet do Parku Narodowego Sutjeska i przewodnik w cenie."
     },
     "duration": {
       "sr": "1 dan",
@@ -359,6 +452,35 @@
       "hu": "Zelengora, Sutjeska NP",
       "pl": "Zelengora, PN Sutjeska"
     }
+  },
+  {
+    "id": "jeep-safari-durmitor-ring",
+    "category": "photo-safari",
+    "image": "durmitor-national-park-bench",
+    "price": 0,
+    "featured": false,
+    "name": {
+      "sr": "Jeep safari — Durmitorski prsten",
+      "en": "Jeep Safari — Durmitor Ring",
+      "de": "Jeep-Safari — Durmitor-Ring",
+      "hu": "Dzsipszafari — Durmitor-kör",
+      "pl": "Jeep safari — pierścień Durmitoru"
+    },
+    "description": {
+      "sr": "Doručak u kampu, pa 120 km džipom kroz NP Durmitor: Šćepan polje, sela Nedajno i Nikovići, kanjon Sušice, Žabljak, pogled na Bobotov kuk i lednička jezera, te povratak uz Pivsko jezero. Ručak u kampu.",
+      "en": "Breakfast at the camp, then 120 km by jeep through Durmitor National Park: Šćepan Polje, the villages of Nedajno and Nikovići, the Sušica canyon, Žabljak, views of Bobotov Kuk and glacial lakes, and back along Piva Lake. Lunch at the camp.",
+      "de": "Frühstück im Camp, dann 120 km mit dem Jeep durch den Nationalpark Durmitor: Šćepan Polje, die Dörfer Nedajno und Nikovići, die Sušica-Schlucht, Žabljak, Blick auf den Bobotov Kuk und Gletscherseen, zurück am Piva-See entlang. Mittagessen im Camp.",
+      "hu": "Reggeli a táborban, majd 120 km terepjáróval a Durmitor Nemzeti Parkon át: Šćepan Polje, Nedajno és Nikovići falvak, a Sušica-kanyon, Žabljak, kilátás a Bobotov Kukra és a gleccsertavakra, vissza a Piva-tó mentén. Ebéd a táborban.",
+      "pl": "Śniadanie w bazie, potem 120 km jeepem przez Park Narodowy Durmitor: Šćepan Polje, wsie Nedajno i Nikovići, kanion Sušicy, Žabljak, widok na Bobotov Kuk i jeziora polodowcowe, powrót brzegiem jeziora Piva. Obiad w bazie."
+    },
+    "duration": {
+      "sr": "1 dan",
+      "en": "1 day",
+      "de": "1 Tag",
+      "hu": "1 nap",
+      "pl": "1 dzień"
+    },
+    "distance": "120 km"
   },
   {
     "id": "hiking-trnovacko-lake",

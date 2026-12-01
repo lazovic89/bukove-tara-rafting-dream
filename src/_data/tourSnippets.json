@@ -42,11 +42,11 @@
     "pl": "Kolacja i zabawa do późnej nocy"
   },
   "nightBungalows": {
-    "sr": "Noćenje u bungalovima sa sopstvenim kupatilom",
-    "en": "Night in bungalows with private bathrooms",
-    "de": "Übernachtung in Bungalows mit eigenem Bad",
-    "hu": "Éjszaka saját fürdőszobás bungalókban",
-    "pl": "Nocleg w domkach z własną łazienką"
+    "sr": "Noćenje u klimatizovanim apartmanima sa kupatilom i pogledom na rijeku ili šumu",
+    "en": "Night in air-conditioned apartments with a private bathroom and a view of the river or forest",
+    "de": "Übernachtung in klimatisierten Apartments mit eigenem Bad und Blick auf den Fluss oder den Wald",
+    "hu": "Éjszaka légkondicionált, saját fürdőszobás apartmanokban, kilátással a folyóra vagy az erdőre",
+    "pl": "Nocleg w klimatyzowanych apartamentach z łazienką i widokiem na rzekę lub las"
   },
   "raftingDay": [
     {
@@ -193,11 +193,11 @@
     "pl": "Poznanie okolicy i przewodnika"
   },
   "perucicaViewpoint": {
-    "sr": "Vidikovac nad prašumom Perućica, s veličanstvenim pogledom na vodopad Skakavac (72 m)",
-    "en": "Viewpoint over the Perućica primeval forest, with a magnificent view of the 72 m Skakavac waterfall",
-    "de": "Aussichtspunkt über dem Urwald Perućica mit großartigem Blick auf den 72 m hohen Wasserfall Skakavac",
-    "hu": "Kilátó a Perućica őserdő felett, lenyűgöző kilátással a 72 méteres Skakavac-vízesésre",
-    "pl": "Punkt widokowy nad puszczą Perućica ze wspaniałym widokiem na 72-metrowy wodospad Skakavac"
+    "sr": "Vidikovac nad prašumom Perućica, s veličanstvenim pogledom na vodopad Skakavac (75 m)",
+    "en": "Viewpoint over the Perućica primeval forest, with a magnificent view of the 75 m Skakavac waterfall",
+    "de": "Aussichtspunkt über dem Urwald Perućica mit großartigem Blick auf den 75 m hohen Wasserfall Skakavac",
+    "hu": "Kilátó a Perućica őserdő felett, lenyűgöző kilátással a 75 méteres Skakavac-vízesésre",
+    "pl": "Punkt widokowy nad puszczą Perućica ze wspaniałym widokiem na 75-metrowy wodospad Skakavac"
   },
   "prijevor": {
     "sr": "Nastavak puta do Prijevora (1.668 mnv), odakle se pruža predivan pogled na Volujak, Zelengoru i Maglić",
@@ -326,18 +326,18 @@
     "pl": "Atrakcje: rafting i fotosafari"
   },
   "oneNightBungalow": {
-    "sr": "Jedno noćenje u bungalovu sa sopstvenim kupatilom",
-    "en": "One night in a bungalow with a private bathroom",
-    "de": "Eine Übernachtung im Bungalow mit eigenem Bad",
-    "hu": "Egy éjszaka saját fürdőszobás bungalóban",
-    "pl": "Jeden nocleg w domku z własną łazienką"
+    "sr": "Jedno noćenje u klimatizovanom apartmanu sa kupatilom",
+    "en": "One night in an air-conditioned apartment with a private bathroom",
+    "de": "Eine Übernachtung im klimatisierten Apartment mit eigenem Bad",
+    "hu": "Egy éjszaka légkondicionált, saját fürdőszobás apartmanban",
+    "pl": "Jeden nocleg w klimatyzowanym apartamencie z łazienką"
   },
   "twoNightsBungalow": {
-    "sr": "Dva noćenja u bungalovima sa sopstvenim kupatilom",
-    "en": "Two nights in bungalows with private bathrooms",
-    "de": "Zwei Übernachtungen in Bungalows mit eigenem Bad",
-    "hu": "Két éjszaka saját fürdőszobás bungalókban",
-    "pl": "Dwa noclegi w domkach z własną łazienką"
+    "sr": "Dva noćenja u klimatizovanim apartmanima sa kupatilom",
+    "en": "Two nights in air-conditioned apartments with private bathrooms",
+    "de": "Zwei Übernachtungen in klimatisierten Apartments mit eigenem Bad",
+    "hu": "Két éjszaka légkondicionált, saját fürdőszobás apartmanokban",
+    "pl": "Dwa noclegi w klimatyzowanych apartamentach z łazienką"
   },
   "threeMeals": {
     "sr": "Tri obroka — specijaliteti domaće kuhinje",
@@ -508,11 +508,11 @@
       "pl": "Organizator zastrzega sobie prawo do zmiany kolejności atrakcji w programie i odpowiednio wcześnie poinformuje o tym gości."
     },
     {
-      "sr": "Rezervacija se potvrđuje uplatom akontacije od 30% vrijednosti aranžmana; ostatak se plaća prije početka aranžmana.",
-      "en": "Bookings are confirmed with a 30% deposit; the balance is paid before the programme starts.",
-      "de": "Buchungen werden mit einer Anzahlung von 30 % bestätigt; der Restbetrag ist vor Beginn des Programms zu zahlen.",
-      "hu": "A foglalás 30%-os előleg befizetésével válik érvényessé; a fennmaradó összeget a program kezdete előtt kell rendezni.",
-      "pl": "Rezerwację potwierdza zaliczka w wysokości 30%; resztę płacisz przed rozpoczęciem programu."
+      "sr": "Rezervacija se potvrđuje uplatom akontacije od 50% vrijednosti aranžmana; ostatak se plaća prije početka aranžmana.",
+      "en": "Bookings are confirmed with a 50% deposit; the balance is paid before the programme starts.",
+      "de": "Buchungen werden mit einer Anzahlung von 50 % bestätigt; der Restbetrag ist vor Beginn des Programms zu zahlen.",
+      "hu": "A foglalás 50%-os előleg befizetésével válik érvényessé; a fennmaradó összeget a program kezdete előtt kell rendezni.",
+      "pl": "Rezerwację potwierdza zaliczka w wysokości 50%; resztę płacisz przed rozpoczęciem programu."
     },
     {
       "sr": "Organizator ne snosi odgovornost za oštećenu ili izgubljenu foto, tehničku ili bilo koju drugu opremu učesnika.",
@@ -520,13 +520,6 @@
       "de": "Der Veranstalter haftet nicht für beschädigte oder verlorene Kameras, Elektronik oder sonstige persönliche Ausrüstung.",
       "hu": "A szervező nem vállal felelősséget a résztvevők megsérült vagy elveszett fényképezőgépeiért, elektronikai eszközeiért és egyéb felszereléséért.",
       "pl": "Organizator nie odpowiada za uszkodzony lub zgubiony sprzęt fotograficzny, elektroniczny ani inny sprzęt uczestników."
-    },
-    {
-      "sr": "Vegetarijanske obroke ili jelovnik bez određenih namirnica molimo da naručite prije ili na samom početku aranžmana.",
-      "en": "If you need vegetarian meals or a menu without certain ingredients, please let us know before or at the very start of the programme.",
-      "de": "Vegetarische Mahlzeiten oder ein Menü ohne bestimmte Zutaten bestellen Sie bitte vor oder gleich zu Beginn des Programms.",
-      "hu": "Vegetáriánus étkezést vagy bizonyos alapanyagok nélküli menüt kérjük, a program előtt vagy legkésőbb annak elején jelezzen.",
-      "pl": "Posiłki wegetariańskie lub menu bez określonych składników zamów przed rozpoczęciem programu albo na samym jego początku."
     }
   ],
   "notesRafting": [
@@ -565,5 +558,154 @@
     "de": "Nicht im Preis enthalten sind Extras sowie alle Kosten, die nicht im Programm aufgeführt sind.",
     "hu": "Az ár nem tartalmazza a programon felüli fogyasztást és a programban nem szereplő egyéb költségeket.",
     "pl": "Cena nie obejmuje dodatkowej konsumpcji ani innych kosztów nieprzewidzianych w programie."
+  },
+  "dietNote": {
+    "sr": "Vegetarijanske obroke ili jelovnik bez određenih namirnica molimo da naručite prije ili na samom početku aranžmana.",
+    "en": "If you need vegetarian meals or a menu without certain ingredients, please let us know before or at the very start of the programme.",
+    "de": "Vegetarische Mahlzeiten oder ein Menü ohne bestimmte Zutaten bestellen Sie bitte vor oder gleich zu Beginn des Programms.",
+    "hu": "Vegetáriánus étkezést vagy bizonyos alapanyagok nélküli menüt kérjük, a program előtt vagy legkésőbb annak elején jelezzen.",
+    "pl": "Posiłki wegetariańskie lub menu bez określonych składników zamów przed rozpoczęciem programu albo na samym jego początku."
+  },
+  "feesOnly": {
+    "sr": "Sve neophodne takse",
+    "en": "All necessary fees",
+    "de": "Alle anfallenden Gebühren",
+    "hu": "Minden szükséges illeték",
+    "pl": "Wszystkie niezbędne opłaty"
+  },
+  "notIncludedInsurance": {
+    "sr": "Cijena ne obuhvata osiguranje učesnika, vanpansionsku potrošnju niti druge troškove koji nisu predviđeni programom.",
+    "en": "The price does not include participant insurance, extras outside the programme or any other costs not listed in it.",
+    "de": "Nicht im Preis enthalten sind die Teilnehmerversicherung, Extras sowie alle Kosten, die nicht im Programm aufgeführt sind.",
+    "hu": "Az ár nem tartalmazza a résztvevői biztosítást, a programon felüli fogyasztást és a programban nem szereplő egyéb költségeket.",
+    "pl": "Cena nie obejmuje ubezpieczenia uczestników, dodatkowej konsumpcji ani innych kosztów nieprzewidzianych w programie."
+  },
+  "dietThreeDays": {
+    "sr": "Posebne režime ishrane (vegetarijanska, veganska, bezglutenska ishrana, alergije…) molimo da najavite najmanje 3 dana prije dolaska.",
+    "en": "Please let us know about special diets (vegetarian, vegan, gluten-free, allergies…) at least 3 days before arrival.",
+    "de": "Besondere Ernährungswünsche (vegetarisch, vegan, glutenfrei, Allergien …) teilen Sie uns bitte mindestens 3 Tage vor Ihrer Ankunft mit.",
+    "hu": "Különleges étrendi igényeit (vegetáriánus, vegán, gluténmentes, allergia…) kérjük, legalább 3 nappal érkezése előtt jelezze.",
+    "pl": "Specjalną dietę (wegetariańską, wegańską, bezglutenową, alergie…) zgłoś co najmniej 3 dni przed przyjazdem."
+  },
+  "houseRules": {
+    "sr": "Pridržavanje kućnog reda kampa je obavezno.",
+    "en": "All guests must follow the camp's house rules.",
+    "de": "Die Hausordnung des Camps ist für alle Gäste verbindlich.",
+    "hu": "A tábor házirendjének betartása minden vendég számára kötelező.",
+    "pl": "Wszyscy goście muszą przestrzegać regulaminu bazy."
+  },
+  "noExperience": {
+    "sr": "Prethodno iskustvo nije potrebno — skiperi brinu o vašoj sigurnosti u svakom trenutku.",
+    "en": "No previous experience is needed — our skippers look after your safety at all times.",
+    "de": "Vorkenntnisse sind nicht nötig — unsere Skipper sorgen jederzeit für Ihre Sicherheit.",
+    "hu": "Előzetes tapasztalat nem szükséges — kormányosaink mindvégig gondoskodnak az Ön biztonságáról.",
+    "pl": "Wcześniejsze doświadczenie nie jest potrzebne — sternicy cały czas dbają o twoje bezpieczeństwo."
+  },
+  "campBreakfast": {
+    "sr": "09:00 — dolazak u kamp Bukovi Tare, domaćinski doručak i upoznavanje s vodičem",
+    "en": "09:00 — arrival at the Bukovi Tare camp, a home-made breakfast and meeting your guide",
+    "de": "09:00 — Ankunft im Camp Bukovi Tare, hausgemachtes Frühstück und Kennenlernen des Guides",
+    "hu": "09:00 — érkezés a Bukovi Tare táborba, házias reggeli és ismerkedés a vezetővel",
+    "pl": "09:00 — przyjazd do bazy Bukovi Tare, domowe śniadanie i poznanie przewodnika"
+  },
+  "campLunchVeal": {
+    "sr": "Ručak u kampu: teleća čorba, teletina ispod sača, salata i dezert",
+    "en": "Lunch at the camp: veal soup, veal baked under the sač (iron bell), salad and dessert",
+    "de": "Mittagessen im Camp: Kalbssuppe, Kalbfleisch unter der Sač-Glocke, Salat und Dessert",
+    "hu": "Ebéd a táborban: borjúleves, szač (vasharang) alatt sült borjúhús, saláta és desszert",
+    "pl": "Obiad w bazie: zupa cielęca, cielęcina pieczona pod sačem (żeliwnym kloszem), sałatka i deser"
+  },
+  "breakfastAndLunch": {
+    "sr": "Doručak i ručak — specijaliteti domaće kuhinje",
+    "en": "Breakfast and lunch — local specialities",
+    "de": "Frühstück und Mittagessen mit regionalen Spezialitäten",
+    "hu": "Reggeli és ebéd helyi különlegességekkel",
+    "pl": "Śniadanie i obiad — specjały kuchni regionalnej"
+  },
+  "returnCamp16": {
+    "sr": "16:00 — povratak u rafting kamp Bukovi Tare",
+    "en": "16:00 — back to the Bukovi Tare rafting camp",
+    "de": "16:00 — Rückkehr ins Rafting-Camp Bukovi Tare",
+    "hu": "16:00 — visszatérés a Bukovi Tare raftingtáborba",
+    "pl": "16:00 — powrót do bazy raftingowej Bukovi Tare"
+  },
+  "dolinaHeroja": {
+    "sr": "Spuštanje u Dolinu heroja na Tjentištu: memorijalni kompleks Bitke na Sutjesci, spomenik iz Drugog svjetskog rata i muzej",
+    "en": "Down to the Valley of Heroes at Tjentište: the Battle of the Sutjeska memorial complex, the WWII monument and the museum",
+    "de": "Abfahrt ins Tal der Helden in Tjentište: Gedenkstätte der Schlacht an der Sutjeska, Denkmal aus dem Zweiten Weltkrieg und Museum",
+    "hu": "Leereszkedés a Hősök völgyébe Tjentištében: a sutjeskai csata emlékhelye, második világháborús emlékmű és múzeum",
+    "pl": "Zjazd do Doliny Bohaterów w Tjentište: kompleks upamiętniający bitwę nad Sutjeską, pomnik z czasów II wojny światowej i muzeum"
+  },
+  "rafting16km": {
+    "sr": "Rafting Tarom — 16 km",
+    "en": "Tara rafting — 16 km",
+    "de": "Tara-Rafting — 16 km",
+    "hu": "Tara rafting — 16 km",
+    "pl": "Rafting na Tarze — 16 km"
+  },
+  "transferBrstanovica": {
+    "sr": "11:00 — transfer terenskim vozilima do Brštanovice, polazišta raftinga",
+    "en": "11:00 — transfer by off-road vehicle to Brštanovica, where the rafting starts",
+    "de": "11:00 — Transfer mit Geländewagen nach Brštanovica, dem Startpunkt des Raftings",
+    "hu": "11:00 — transzfer terepjárókkal Brštanovicába, a rafting kiindulópontjára",
+    "pl": "11:00 — transfer terenówkami do Brštanovicy, miejsca startu raftingu"
+  },
+  "briefing": {
+    "sr": "Brifing: formiranje timova i kratka obuka licenciranog skipera o pravilima ponašanja i tehnici veslanja — važno je pratiti njegova uputstva",
+    "en": "Briefing: we form teams and a licensed skipper explains the safety rules and paddling technique — please follow their instructions",
+    "de": "Briefing: Die Teams werden gebildet, und ein lizenzierter Skipper erklärt Verhaltensregeln und Paddeltechnik — bitte folgen Sie seinen Anweisungen",
+    "hu": "Eligazítás: csapatok alakítása, és egy engedélyes kormányos elmagyarázza a szabályokat és az evezéstechnikát — kérjük, kövesse az utasításait",
+    "pl": "Odprawa: tworzymy załogi, a licencjonowany sternik omawia zasady bezpieczeństwa i technikę wiosłowania — trzeba stosować się do jego poleceń"
+  },
+  "rafting16": {
+    "sr": "Rafting (16 km) traje 3–4 sata, kroz najatraktivnije bukove i brzake, uz pauze za kupanje, skakanje sa stijena, fotografisanje i osvježenje pod vodopadima",
+    "en": "Rafting (16 km) takes 3–4 hours through the best rapids, with stops for swimming, cliff jumping, photos and a refreshing shower under the waterfalls",
+    "de": "Rafting (16 km) dauert 3–4 Stunden durch die schönsten Stromschnellen, mit Pausen zum Baden, Klippenspringen, Fotografieren und für eine Erfrischung unter den Wasserfällen",
+    "hu": "A rafting (16 km) 3–4 óra a legszebb zúgókon át, szünetekkel fürdőzésre, sziklaugrásra, fényképezésre és felfrissülésre a vízesések alatt",
+    "pl": "Rafting (16 km) trwa 3–4 godziny przez najciekawsze bystrza, z przerwami na kąpiel, skoki ze skał, zdjęcia i orzeźwienie pod wodospadami"
+  },
+  "raftingDay16": [
+    {
+      "sr": "08:00–10:00 — doručak: specijaliteti domaće kuhinje (pršut, slanina, kobasica, jaja, sir, čaj…)",
+      "en": "08:00–10:00 — breakfast: local specialities (prosciutto, bacon, sausage, eggs, cheese, tea…)",
+      "de": "08:00–10:00 — Frühstück mit regionalen Spezialitäten (Rohschinken, Speck, Wurst, Eier, Käse, Tee …)",
+      "hu": "08:00–10:00 — reggeli helyi különlegességekkel (pršut sonka, szalonna, kolbász, tojás, sajt, tea…)",
+      "pl": "08:00–10:00 — śniadanie z regionalnymi specjałami (pršut, boczek, kiełbasa, jajka, ser, herbata…)"
+    },
+    {
+      "sr": "10:00–11:00 — zaduživanje opreme (neoprensko odijelo i čizme, prsluk, kaciga, veslo)",
+      "en": "10:00–11:00 — gear handout (wetsuit and boots, life jacket, helmet, paddle)",
+      "de": "10:00–11:00 — Ausgabe der Ausrüstung (Neoprenanzug und -schuhe, Schwimmweste, Helm, Paddel)",
+      "hu": "10:00–11:00 — a felszerelés átvétele (neoprén ruha és cipő, mentőmellény, sisak, evező)",
+      "pl": "10:00–11:00 — odbiór sprzętu (pianka i buty neoprenowe, kamizelka, kask, wiosło)"
+    },
+    {
+      "sr": "11:00–12:00 — prevoz terenskim vozilima do Brštanovice, formiranje timova i sigurnosni brifing sa skiperom — pridržavanje njegovih uputstava je obavezno",
+      "en": "11:00–12:00 — off-road transfer to Brštanovica, forming teams and a safety briefing with the skipper — following their instructions is mandatory",
+      "de": "11:00–12:00 — Fahrt mit Geländewagen nach Brštanovica, Teambildung und Sicherheitsbriefing mit dem Skipper — seine Anweisungen sind verbindlich",
+      "hu": "11:00–12:00 — utazás terepjárókkal Brštanovicába, csapatok alakítása és biztonsági eligazítás a kormányossal — utasításai kötelezőek",
+      "pl": "11:00–12:00 — przejazd terenówkami do Brštanovicy, podział na załogi i odprawa bezpieczeństwa ze sternikiem — jego polecenia są obowiązkowe"
+    },
+    {
+      "sr": "12:00–16:00 — rafting na najatraktivnijem dijelu Tare (16 km), uz pauze za kupanje, fotografisanje i skakanje sa stijena",
+      "en": "12:00–16:00 — rafting the most spectacular stretch of the Tara (16 km), with stops for swimming, photos and cliff jumping",
+      "de": "12:00–16:00 — Rafting auf dem schönsten Abschnitt der Tara (16 km) mit Pausen zum Baden, Fotografieren und Klippenspringen",
+      "hu": "12:00–16:00 — rafting a Tara leglátványosabb szakaszán (16 km), szünetekkel fürdőzésre, fényképezésre és sziklaugrásra",
+      "pl": "12:00–16:00 — rafting na najpiękniejszym odcinku Tary (16 km) z przerwami na kąpiel, zdjęcia i skoki ze skał"
+    },
+    {
+      "sr": "16:00 — povratak u kamp, razduživanje opreme i tuširanje",
+      "en": "16:00 — back at the camp, returning the gear and a shower",
+      "de": "16:00 — Rückkehr ins Camp, Rückgabe der Ausrüstung und Duschen",
+      "hu": "16:00 — visszatérés a táborba, a felszerelés leadása és zuhany",
+      "pl": "16:00 — powrót do bazy, zwrot sprzętu i prysznic"
+    }
+  ],
+  "raftingLunch16": {
+    "sr": "Ručak — tradicionalni i orijentalni specijaliteti: splavarska čorbica, teletina ispod sača, salata i dezert",
+    "en": "Lunch — traditional and Oriental-style specialities: rafters' soup, veal baked under the sač (iron bell), salad and dessert",
+    "de": "Mittagessen — traditionelle und orientalische Spezialitäten: Flößersuppe, Kalbfleisch unter der Sač-Glocke, Salat und Dessert",
+    "hu": "Ebéd — hagyományos és keleti különlegességek: tutajosleves, szač (vasharang) alatt sült borjúhús, saláta és desszert",
+    "pl": "Obiad — specjały tradycyjne i orientalne: zupa flisacka, cielęcina pieczona pod sačem (żeliwnym kloszem), sałatka i deser"
   }
 }

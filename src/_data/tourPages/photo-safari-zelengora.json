@@ -15,11 +15,11 @@
       "pl": "Fotosafari: jeziora Zelengory: program i cena — Bukovi Tare"
     },
     "description": {
-      "sr": "Jednodnevni foto safari na Zelengori: jezera Gornje i Donje Bare, vidikovac Borić s pogledom na Perućicu i Maglić, ručak kod jezera i Tjentište.",
-      "en": "A one-day photo safari on Zelengora: Gornje and Donje Bare lakes, the Borić viewpoint over Perućica and Maglić, lunch by the lake and Tjentište.",
-      "de": "Eintägige Fotosafari auf der Zelengora: die Seen Gornje und Donje Bare, Aussichtspunkt Borić mit Blick auf Perućica und Maglić, Mittagessen am See und Tjentište.",
-      "hu": "Egynapos fotószafari a Zelengorán: a Gornje és Donje Bare tavak, a Borić-kilátó a Perućicára és a Maglićra, ebéd a tónál és Tjentište.",
-      "pl": "Jednodniowe fotosafari na Zelengorze: jeziora Gornje i Donje Bare, punkt widokowy Borić z widokiem na Perućicę i Maglić, obiad nad jeziorem i Tjentište."
+      "sr": "Jednodnevni foto safari na Zelengori: jezera Gornje i Donje Bare, vidikovac Borić s pogledom na Perućicu i Maglić, Dolina heroja na Tjentištu. Doručak i ručak u kampu.",
+      "en": "A one-day photo safari on Zelengora: Gornje and Donje Bare lakes, the Borić viewpoint over Perućica and Maglić, the Valley of Heroes at Tjentište. Breakfast and lunch at the camp.",
+      "de": "Eintägige Fotosafari auf der Zelengora: die Seen Gornje und Donje Bare, Aussichtspunkt Borić mit Blick auf Perućica und Maglić, Tal der Helden in Tjentište. Frühstück und Mittagessen im Camp.",
+      "hu": "Egynapos fotószafari a Zelengorán: a Gornje és Donje Bare tavak, a Borić-kilátó a Perućicára és a Maglićra, a Hősök völgye Tjentištében. Reggeli és ebéd a táborban.",
+      "pl": "Jednodniowe fotosafari na Zelengorze: jeziora Gornje i Donje Bare, punkt widokowy Borić z widokiem na Perućicę i Maglić, Dolina Bohaterów w Tjentište. Śniadanie i obiad w bazie."
     }
   },
   "hero": {
@@ -29,10 +29,7 @@
     {
       "steps": [
         {
-          "use": "arrivalTjentiste"
-        },
-        {
-          "use": "meetGuide"
+          "use": "campBreakfast"
         },
         {
           "sr": "Polazak prema Zelengori, džipom ili kombijem",
@@ -70,18 +67,24 @@
           "pl": "Z punktu widokowego Borić roztacza się fenomenalna panorama na puszczę Perućica, góry Maglić, Volujak i Lebršnik, Tjentište i Dolinę Bohaterów oraz kanion Sutjeski"
         },
         {
-          "sr": "Povratak na jezero Donje Bare i ručak (lanč paket) oko 15:00",
-          "en": "Back to Donje Bare Lake for a packed lunch around 15:00",
-          "de": "Zurück zum See Donje Bare und gegen 15:00 Uhr Mittagessen (Lunchpaket)",
-          "hu": "Vissza a Donje Bare-tóhoz, 15:00 körül csomagolt ebéd",
-          "pl": "Powrót nad jezioro Donje Bare i około 15:00 obiad (suchy prowiant)"
+          "sr": "15:00 — povratak na jezero Donje Bare",
+          "en": "15:00 — back to Donje Bare lake",
+          "de": "15:00 — zurück zum See Donje Bare",
+          "hu": "15:00 — vissza a Donje Bare-tóhoz",
+          "pl": "15:00 — powrót nad jezioro Donje Bare"
         },
         {
-          "sr": "Spuštanje na Tjentište: spomen-kosturnica iz Drugog svjetskog rata i najveći otvoreni bazen u Evropi (slobodno vrijeme)",
-          "en": "Down to Tjentište: the WWII memorial ossuary and the largest open-air swimming pool in Europe (free time)",
-          "de": "Hinunter nach Tjentište: Gedenkstätte (Beinhaus) aus dem Zweiten Weltkrieg und das größte Freibad Europas (Freizeit)",
-          "hu": "Le Tjentištére: a második világháborús emlékcsontház és Európa legnagyobb szabadtéri medencéje (szabadidő)",
-          "pl": "Zjazd do Tjentište: pomnik-ossuarium z czasów II wojny światowej i największy odkryty basen w Europie (czas wolny)"
+          "use": "dolinaHeroja"
+        },
+        {
+          "sr": "Povratak u rafting kamp Bukovi Tare",
+          "en": "Return to the Bukovi Tare rafting camp",
+          "de": "Rückkehr ins Rafting-Camp Bukovi Tare",
+          "hu": "Visszatérés a Bukovi Tare raftingtáborba",
+          "pl": "Powrót do bazy raftingowej Bukovi Tare"
+        },
+        {
+          "use": "campLunchVeal"
         }
       ]
     }
@@ -107,7 +110,7 @@
       "use": "feesInsurance"
     },
     {
-      "use": "packedLunch"
+      "use": "breakfastAndLunch"
     }
   ],
   "bring": [
@@ -118,6 +121,9 @@
   "notes": [
     {
       "use": "notesGeneral"
+    },
+    {
+      "use": "dietNote"
     },
     {
       "use": "notIncluded"

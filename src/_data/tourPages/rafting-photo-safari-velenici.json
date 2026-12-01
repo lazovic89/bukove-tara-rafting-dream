@@ -120,6 +120,9 @@
       "use": "notesGeneral"
     },
     {
+      "use": "dietNote"
+    },
+    {
       "use": "notesRafting"
     },
     {
