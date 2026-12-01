@@ -78,6 +78,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/contact.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/rafting-tarom-jednodnevni.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-tagestour.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-egynapos.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-jednodniowy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/rafting-tarom-rucak.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-rucak.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-rucak.html"/>
@@ -87,6 +98,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-ebed.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-obiad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-lunch.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/rafting-tarom-dorucak-rucak.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-fruehstueck-mittagessen.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-reggeli-ebed.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-sniadanie-obiad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/rafting-tarom-2-dana.html</loc>
@@ -188,6 +210,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-velenici.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-fotosafari-tara-schlucht-klettersteig-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsip-fotoszafari-tara-kanyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-fotosafari-kanion-tary-via-ferrata-tyrolka.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/foto-safari-zelengora.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/foto-safari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/foto-safari-zelengora.html"/>
@@ -197,6 +230,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/fotoszafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/fotosafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-zelengora.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/dzip-safari-durmitorski-prsten.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsipszafari-durmitor-kor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-safari-pierscien-durmitoru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/planinarenje-trnovacko-jezero.html</loc>
@@ -287,6 +331,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/contact.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/en/tara-rafting-one-day.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-tagestour.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-egynapos.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-jednodniowy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/en/tara-rafting-lunch.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-rucak.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-rucak.html"/>
@@ -296,6 +351,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-ebed.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-obiad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-lunch.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/en/tara-rafting-breakfast-lunch.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-fruehstueck-mittagessen.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-reggeli-ebed.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-sniadanie-obiad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/en/tara-rafting-2-days.html</loc>
@@ -397,6 +463,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-velenici.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-fotosafari-tara-schlucht-klettersteig-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsip-fotoszafari-tara-kanyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-fotosafari-kanion-tary-via-ferrata-tyrolka.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/en/photo-safari-zelengora.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/foto-safari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/foto-safari-zelengora.html"/>
@@ -406,6 +483,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/fotoszafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/fotosafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-zelengora.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/en/jeep-safari-durmitor-ring.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsipszafari-durmitor-kor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-safari-pierscien-durmitoru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/en/hiking-trnovacko-lake.html</loc>
@@ -496,6 +584,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/contact.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/de/tara-rafting-tagestour.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-tagestour.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-egynapos.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-jednodniowy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/de/tara-rafting-mittagessen.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-rucak.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-rucak.html"/>
@@ -505,6 +604,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-ebed.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-obiad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-lunch.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/de/tara-rafting-fruehstueck-mittagessen.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-fruehstueck-mittagessen.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-reggeli-ebed.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-sniadanie-obiad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/de/tara-rafting-2-tage.html</loc>
@@ -606,6 +716,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-velenici.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/de/jeep-fotosafari-tara-schlucht-klettersteig-zipline.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-fotosafari-tara-schlucht-klettersteig-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsip-fotoszafari-tara-kanyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-fotosafari-kanion-tary-via-ferrata-tyrolka.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/de/fotosafari-zelengora.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/foto-safari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/foto-safari-zelengora.html"/>
@@ -615,6 +736,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/fotoszafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/fotosafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-zelengora.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/de/jeep-safari-durmitor-ring.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsipszafari-durmitor-kor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-safari-pierscien-durmitoru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/de/wandern-trnovacko-see.html</loc>
@@ -705,6 +837,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/contact.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/hu/tara-rafting-egynapos.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-tagestour.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-egynapos.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-jednodniowy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/hu/tara-rafting-ebed.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-rucak.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-rucak.html"/>
@@ -714,6 +857,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-ebed.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-obiad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-lunch.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/hu/tara-rafting-reggeli-ebed.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-fruehstueck-mittagessen.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-reggeli-ebed.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-sniadanie-obiad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/hu/tara-rafting-2-nap.html</loc>
@@ -815,6 +969,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-velenici.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/hu/dzsip-fotoszafari-tara-kanyon-via-ferrata-zipline.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-fotosafari-tara-schlucht-klettersteig-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsip-fotoszafari-tara-kanyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-fotosafari-kanion-tary-via-ferrata-tyrolka.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/hu/fotoszafari-zelengora.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/foto-safari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/foto-safari-zelengora.html"/>
@@ -824,6 +989,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/fotoszafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/fotosafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-zelengora.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/hu/dzsipszafari-durmitor-kor.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsipszafari-durmitor-kor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-safari-pierscien-durmitoru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/hu/turazas-trnovacko-to.html</loc>
@@ -914,6 +1090,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/contact.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/pl/rafting-tara-jednodniowy.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-jednodnevni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-tagestour.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-egynapos.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-jednodniowy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-one-day.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/pl/rafting-tara-obiad.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-rucak.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-rucak.html"/>
@@ -923,6 +1110,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-ebed.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-obiad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-lunch.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/pl/rafting-tara-sniadanie-obiad.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/rafting-tarom-dorucak-rucak.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/tara-rafting-fruehstueck-mittagessen.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/tara-rafting-reggeli-ebed.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/rafting-tara-sniadanie-obiad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/tara-rafting-breakfast-lunch.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/pl/rafting-tara-2-dni.html</loc>
@@ -1024,6 +1222,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-velenici.html"/>
   </url>
   <url>
+    <loc>https://taracamp.com/pl/jeep-fotosafari-kanion-tary-via-ferrata-tyrolka.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-foto-safari-kanjon-tare-ferata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-fotosafari-tara-schlucht-klettersteig-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsip-fotoszafari-tara-kanyon-via-ferrata-zipline.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-fotosafari-kanion-tary-via-ferrata-tyrolka.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-photo-safari-tara-canyon-via-ferrata-zipline.html"/>
+  </url>
+  <url>
     <loc>https://taracamp.com/pl/fotosafari-zelengora.html</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/foto-safari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/foto-safari-zelengora.html"/>
@@ -1033,6 +1242,17 @@
     <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/fotoszafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/fotosafari-zelengora.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/photo-safari-zelengora.html"/>
+  </url>
+  <url>
+    <loc>https://taracamp.com/pl/jeep-safari-pierscien-durmitoru.html</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="bs" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="hr" href="https://taracamp.com/dzip-safari-durmitorski-prsten.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taracamp.com/de/jeep-safari-durmitor-ring.html"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://taracamp.com/hu/dzsipszafari-durmitor-kor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taracamp.com/pl/jeep-safari-pierscien-durmitoru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taracamp.com/en/jeep-safari-durmitor-ring.html"/>
   </url>
   <url>
     <loc>https://taracamp.com/pl/wedrowka-jezioro-trnovacko.html</loc>
