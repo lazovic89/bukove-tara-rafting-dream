@@ -355,41 +355,6 @@
     "price": 65,
     "featured": false,
     "name": {
-      "sr": "Foto safari — kanjon Tare i konjički klub Velenići",
-      "en": "Photo Safari — Tara Canyon and Velenići Horse Club",
-      "de": "Fotosafari — Tara-Schlucht und Reitclub Velenići",
-      "hu": "Fotószafari — Tara-kanyon és a velenići lovasklub",
-      "pl": "Fotosafari — kanion Tary i klub jeździecki Velenići"
-    },
-    "description": {
-      "sr": "Doručak u kampu, pa džipovima 20 km do sela Velenići (1.000 m) i ergele arapskih konja. Šetnja obodom kanjona do ruševina srednjovjekovnog grada, ručak na ergeli, a po želji jahanje ili zip-line i via ferrata 800 m iznad Tare.",
-      "en": "Breakfast at the camp, then 20 km by jeep to the village of Velenići (1,000 m) and its Arabian horse stud. A walk along the canyon rim to medieval ruins, lunch at the stables and, if you like, horse riding or a zip line and via ferrata 800 m above the Tara.",
-      "de": "Frühstück im Camp, dann 20 km mit dem Jeep ins Dorf Velenići (1.000 m) zum Gestüt mit Araberpferden. Spaziergang am Schluchtrand zu mittelalterlichen Ruinen, Mittagessen auf dem Gestüt und auf Wunsch Reiten oder Zipline und Klettersteig 800 m über der Tara.",
-      "hu": "Reggeli a táborban, majd 20 km terepjáróval Velenići faluba (1000 m) és arab telivér ménesébe. Séta a kanyon peremén egy középkori vár romjaihoz, ebéd a ménesben, és kívánság szerint lovaglás vagy zip-line és via ferrata 800 méterrel a Tara fölött.",
-      "pl": "Śniadanie w bazie, potem 20 km jeepem do wioski Velenići (1000 m) i stadniny koni arabskich. Spacer krawędzią kanionu do ruin średniowiecznego grodu, obiad w stadninie, a dla chętnych jazda konna albo tyrolka i via ferrata 800 m nad Tarą."
-    },
-    "duration": {
-      "sr": "1 dan",
-      "en": "1 day",
-      "de": "1 Tag",
-      "hu": "1 nap",
-      "pl": "1 dzień"
-    },
-    "distance": {
-      "sr": "Velenići, kanjon Tare",
-      "en": "Velenići, Tara canyon",
-      "de": "Velenići, Tara-Schlucht",
-      "hu": "Velenići, Tara-kanyon",
-      "pl": "Velenići, kanion Tary"
-    }
-  },
-  {
-    "id": "photo-safari-tara-canyon-ferrata",
-    "category": "photo-safari",
-    "image": "foto-safari-velenici",
-    "price": 0,
-    "featured": false,
-    "name": {
       "sr": "Jeep foto safari — kanjon Tare, via ferrata i zipline",
       "en": "Jeep Photo Safari — Tara Canyon, Via Ferrata & Zip Line",
       "de": "Jeep-Fotosafari — Tara-Schlucht, Klettersteig & Zipline",
