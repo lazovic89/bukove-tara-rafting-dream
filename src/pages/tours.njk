@@ -44,6 +44,33 @@ pageKey: tours
 </section>
 {%- endfor %}
 
+{#- Tailor-made trips: arrangements can be combined; WhatsApp opens with a pre-filled inquiry -#}
+<section class="bg-primary py-16 lg:py-24">
+  <div class="container mx-auto grid items-center gap-10 px-4 lg:grid-cols-2">
+    <div>
+      <p class="eyebrow-light mb-3">{{ p.custom.eyebrow | t }}</p>
+      <h2 class="mb-4 text-3xl font-bold text-primary-foreground md:text-4xl">{{ p.custom.title | t }}</h2>
+      <p class="mb-8 leading-relaxed text-primary-foreground/80">{{ p.custom.text | t }}</p>
+      <div class="flex flex-col gap-4 sm:flex-row sm:flex-wrap">
+        <a href="{{ site.whatsapp }}?text={{ p.custom.whatsappMessage | t | urlencode }}" target="_blank" rel="noopener" class="btn-accent">{{ icon("whatsapp") }} {{ p.custom.whatsappLabel | t }}</a>
+        <a href="{{ 'contact' | pageUrl }}" class="btn-outline">{{ p.custom.contactLabel | t }} {{ icon("chevron-right") }}</a>
+      </div>
+      <a href="tel:{{ site.phone.tel }}" class="mt-6 inline-flex items-center gap-2 text-primary-foreground/80 hover:text-accent">{{ icon("phone") }}{{ site.phone.display }}</a>
+    </div>
+    <ul class="space-y-4">
+      {%- for item in p.custom.items %}
+      <li class="flex gap-4 rounded-lg p-5" style="background:hsl(var(--primary-foreground) / 0.08)">
+        <span class="shrink-0 text-accent">{{ icon(item.icon, cls="icon-md") }}</span>
+        <div>
+          <h3 class="mb-1 font-semibold text-primary-foreground">{{ item.title | t }}</h3>
+          <p class="text-sm text-primary-foreground/80">{{ item.text | t }}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
 {% call splitSection(p.goodToKnow, muted=tourCategories.length is even) %}
       <h2 class="mb-6 text-3xl font-bold text-foreground">{{ p.goodToKnow.title | t }}</h2>
       {{ iconList(p.goodToKnow.items, "check") }}

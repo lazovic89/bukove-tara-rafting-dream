@@ -62,6 +62,103 @@
       "pl": "Rafting na Tarze to nasza specjalność, ale z bazy organizujemy też canyoning, fotosafari i wędrówki po pobliskich parkach narodowych. Wszystkie ceny są za osobę."
     }
   },
+  "custom": {
+    "eyebrow": {
+      "sr": "Aranžman po mjeri",
+      "en": "Tailor-made trips",
+      "de": "Programm nach Maß",
+      "hu": "Egyedi programok",
+      "pl": "Program na miarę"
+    },
+    "title": {
+      "sr": "Niste pronašli pravi aranžman? Složićemo ga po vašoj mjeri.",
+      "en": "Didn't find the right package? We'll build one around you.",
+      "de": "Nicht das passende Angebot gefunden? Wir stellen Ihr Programm nach Maß zusammen.",
+      "hu": "Nem találta a megfelelő programot? Összeállítjuk az Ön igényei szerint.",
+      "pl": "Nie znalazłeś odpowiedniej oferty? Ułożymy program pod ciebie."
+    },
+    "text": {
+      "sr": "Sve naše aranžmane možemo kombinovati, skratiti ili produžiti. Javite nam kada dolazite, koliko vas je i šta biste voljeli da probate — složićemo program i poslati vam cijenu, bez ikakve obaveze.",
+      "en": "All our programs can be combined, shortened or extended. Tell us when you're coming, how many of you there are and what you'd like to try — we'll put together a program and send you a price, with no obligation.",
+      "de": "Alle unsere Programme lassen sich kombinieren, verkürzen oder verlängern. Sagen Sie uns, wann Sie kommen, wie viele Personen Sie sind und was Sie erleben möchten – wir stellen Ihr Programm zusammen und schicken Ihnen ein unverbindliches Angebot.",
+      "hu": "Programjainkat kombinálhatjuk, rövidíthetjük vagy meghosszabbíthatjuk. Írja meg, mikor érkezik, hányan lesznek, és mit szeretnének kipróbálni – összeállítjuk a programot, és kötelezettség nélküli árajánlatot küldünk.",
+      "pl": "Wszystkie nasze programy możemy łączyć, skracać lub wydłużać. Napisz, kiedy przyjeżdżasz, ile was będzie i czego chcecie spróbować — ułożymy program i wyślemy ci wycenę, bez żadnych zobowiązań."
+    },
+    "items": [
+      {
+        "icon": "plus-circle",
+        "title": {
+          "sr": "Kombinujte aktivnosti",
+          "en": "Mix and match activities",
+          "de": "Aktivitäten kombinieren",
+          "hu": "Kombinálja a programokat",
+          "pl": "Łącz atrakcje"
+        },
+        "text": {
+          "sr": "Jedan dan rafting Tarom, drugi džip safari do Perućice ili kanjoning — izaberite šta volite, a mi to spajamo u jedan program.",
+          "en": "Rafting on the Tara one day, a jeep safari to Perućica or canyoning the next — pick what you like and we'll fit it into one program.",
+          "de": "Einen Tag Rafting auf der Tara, am nächsten eine Jeep-Safari nach Perućica oder Canyoning – Sie wählen aus, wir fügen alles zu einem Programm zusammen.",
+          "hu": "Egyik nap rafting a Tarán, másnap dzsipszafari Perućicába vagy kanyonozás – Ön választ, mi pedig egy programmá állítjuk össze.",
+          "pl": "Jednego dnia rafting na Tarze, następnego jeep safari do Perućicy albo canyoning — wybierz, co lubisz, a my połączymy to w jeden program."
+        }
+      },
+      {
+        "icon": "clock",
+        "title": {
+          "sr": "Koliko god dana imate",
+          "en": "As many days as you have",
+          "de": "So viele Tage, wie Sie möchten",
+          "hu": "Annyi napra, amennyi idejük van",
+          "pl": "Tyle dni, ile masz"
+        },
+        "text": {
+          "sr": "Vikend ili cijela sedmica — dane, smještaj i obroke u kampu prilagođavamo vašim datumima.",
+          "en": "A weekend or a whole week — we plan the days, accommodation and meals in the camp around your dates.",
+          "de": "Ein Wochenende oder eine ganze Woche – Tagesablauf, Unterkunft und Verpflegung im Camp richten wir nach Ihren Reisedaten.",
+          "hu": "Egy hétvége vagy egy egész hét – a napokat, a szállást és az étkezést a táborban az Ön időpontjaihoz igazítjuk.",
+          "pl": "Weekend czy cały tydzień — dni, nocleg i posiłki w bazie dopasujemy do twoich terminów."
+        }
+      },
+      {
+        "icon": "users",
+        "title": {
+          "sr": "Za vaše društvo",
+          "en": "For your group",
+          "de": "Für Ihre Gruppe",
+          "hu": "Az Ön társaságára szabva",
+          "pl": "Dla twojej ekipy"
+        },
+        "text": {
+          "sr": "Porodice s djecom, društvo, klubovi i firme — tempo i program prilagođavamo onima koji dolaze.",
+          "en": "Families with children, groups of friends, clubs and companies — we adjust the pace and the program to who's coming.",
+          "de": "Familien mit Kindern, Freundeskreise, Vereine und Firmen – Tempo und Programm passen wir an Ihre Gruppe an.",
+          "hu": "Gyerekes családok, baráti társaságok, klubok és cégek – a tempót és a programot a résztvevőkhöz igazítjuk.",
+          "pl": "Rodziny z dziećmi, paczki znajomych, kluby i firmy — tempo i program dopasujemy do tego, kto przyjeżdża."
+        }
+      }
+    ],
+    "whatsappLabel": {
+      "sr": "Pošaljite upit na WhatsApp",
+      "en": "Send a request on WhatsApp",
+      "de": "Anfrage per WhatsApp",
+      "hu": "Ajánlatkérés WhatsAppon",
+      "pl": "Napisz na WhatsAppie"
+    },
+    "whatsappMessage": {
+      "sr": "Zdravo! Zanima me aranžman po mjeri.\nTermin: \nBroj osoba: \nŽelim probati: ",
+      "en": "Hi! I'm interested in a tailor-made trip.\nDates: \nNumber of people: \nI'd like to try: ",
+      "de": "Hallo! Ich interessiere mich für ein Programm nach Maß.\nReisedaten: \nAnzahl Personen: \nIch möchte gern: ",
+      "hu": "Jó napot! Egyedi program érdekelne.\nIdőpont: \nLétszám: \nSzeretném kipróbálni: ",
+      "pl": "Cześć! Interesuje mnie program na miarę.\nTermin: \nLiczba osób: \nChcę spróbować: "
+    },
+    "contactLabel": {
+      "sr": "Ostali kontakti",
+      "en": "Other ways to reach us",
+      "de": "Weitere Kontaktmöglichkeiten",
+      "hu": "További elérhetőségek",
+      "pl": "Inne formy kontaktu"
+    }
+  },
   "goodToKnow": {
     "title": {
       "sr": "Dobro je znati",
