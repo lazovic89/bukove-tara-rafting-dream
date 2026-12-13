@@ -637,11 +637,11 @@
     "pl": "Zjazd do Doliny Bohaterów w Tjentište: kompleks upamiętniający bitwę nad Sutjeską, pomnik z czasów II wojny światowej i muzeum"
   },
   "rafting16km": {
-    "sr": "Rafting Tarom — 16 km",
-    "en": "Tara rafting — 16 km",
-    "de": "Tara-Rafting — 16 km",
-    "hu": "Tara rafting — 16 km",
-    "pl": "Rafting na Tarze — 16 km"
+    "sr": "Rafting Tarom — 18 km",
+    "en": "Tara rafting — 18 km",
+    "de": "Tara-Rafting — 18 km",
+    "hu": "Tara rafting — 18 km",
+    "pl": "Rafting na Tarze — 18 km"
   },
   "transferBrstanovica": {
     "sr": "11:00 — transfer terenskim vozilima do Brštanovice, polazišta raftinga",
@@ -658,11 +658,11 @@
     "pl": "Odprawa: tworzymy załogi, a licencjonowany sternik omawia zasady bezpieczeństwa i technikę wiosłowania — trzeba stosować się do jego poleceń"
   },
   "rafting16": {
-    "sr": "Rafting (16 km) traje 3–4 sata, kroz najatraktivnije bukove i brzake, uz pauze za kupanje, skakanje sa stijena, fotografisanje i osvježenje pod vodopadima",
-    "en": "Rafting (16 km) takes 3–4 hours through the best rapids, with stops for swimming, cliff jumping, photos and a refreshing shower under the waterfalls",
-    "de": "Rafting (16 km) dauert 3–4 Stunden durch die schönsten Stromschnellen, mit Pausen zum Baden, Klippenspringen, Fotografieren und für eine Erfrischung unter den Wasserfällen",
-    "hu": "A rafting (16 km) 3–4 óra a legszebb zúgókon át, szünetekkel fürdőzésre, sziklaugrásra, fényképezésre és felfrissülésre a vízesések alatt",
-    "pl": "Rafting (16 km) trwa 3–4 godziny przez najciekawsze bystrza, z przerwami na kąpiel, skoki ze skał, zdjęcia i orzeźwienie pod wodospadami"
+    "sr": "Rafting (18 km) traje 3–4 sata, kroz najatraktivnije bukove i brzake, uz pauze za kupanje, skakanje sa stijena, fotografisanje i osvježenje pod vodopadima",
+    "en": "Rafting (18 km) takes 3–4 hours through the best rapids, with stops for swimming, cliff jumping, photos and a refreshing shower under the waterfalls",
+    "de": "Rafting (18 km) dauert 3–4 Stunden durch die schönsten Stromschnellen, mit Pausen zum Baden, Klippenspringen, Fotografieren und für eine Erfrischung unter den Wasserfällen",
+    "hu": "A rafting (18 km) 3–4 óra a legszebb zúgókon át, szünetekkel fürdőzésre, sziklaugrásra, fényképezésre és felfrissülésre a vízesések alatt",
+    "pl": "Rafting (18 km) trwa 3–4 godziny przez najciekawsze bystrza, z przerwami na kąpiel, skoki ze skał, zdjęcia i orzeźwienie pod wodospadami"
   },
   "raftingDay16": [
     {
@@ -687,11 +687,11 @@
       "pl": "11:00–12:00 — przejazd terenówkami do Brštanovicy, podział na załogi i odprawa bezpieczeństwa ze sternikiem — jego polecenia są obowiązkowe"
     },
     {
-      "sr": "12:00–16:00 — rafting na najatraktivnijem dijelu Tare (16 km), uz pauze za kupanje, fotografisanje i skakanje sa stijena",
-      "en": "12:00–16:00 — rafting the most spectacular stretch of the Tara (16 km), with stops for swimming, photos and cliff jumping",
-      "de": "12:00–16:00 — Rafting auf dem schönsten Abschnitt der Tara (16 km) mit Pausen zum Baden, Fotografieren und Klippenspringen",
-      "hu": "12:00–16:00 — rafting a Tara leglátványosabb szakaszán (16 km), szünetekkel fürdőzésre, fényképezésre és sziklaugrásra",
-      "pl": "12:00–16:00 — rafting na najpiękniejszym odcinku Tary (16 km) z przerwami na kąpiel, zdjęcia i skoki ze skał"
+      "sr": "12:00–16:00 — rafting na najatraktivnijem dijelu Tare (18 km), uz pauze za kupanje, fotografisanje i skakanje sa stijena",
+      "en": "12:00–16:00 — rafting the most spectacular stretch of the Tara (18 km), with stops for swimming, photos and cliff jumping",
+      "de": "12:00–16:00 — Rafting auf dem schönsten Abschnitt der Tara (18 km) mit Pausen zum Baden, Fotografieren und Klippenspringen",
+      "hu": "12:00–16:00 — rafting a Tara leglátványosabb szakaszán (18 km), szünetekkel fürdőzésre, fényképezésre és sziklaugrásra",
+      "pl": "12:00–16:00 — rafting na najpiękniejszym odcinku Tary (18 km) z przerwami na kąpiel, zdjęcia i skoki ze skał"
     },
     {
       "sr": "16:00 — povratak u kamp, razduživanje opreme i tuširanje",

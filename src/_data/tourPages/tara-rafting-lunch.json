@@ -15,11 +15,11 @@
       "pl": "Rafting na Tarze + obiad: program i cena — Bukovi Tare"
     },
     "description": {
-      "sr": "Jednodnevni rafting na Tari: 17 km od Brštanovice do kampa uz kupanje i vodopade, licencirani skiperi, oprema i ručak ispod sača. Program i cijena.",
-      "en": "One-day rafting on the Tara: 17 km from Brštanovica to our camp with swimming stops and waterfalls, licensed skippers, gear and a traditional lunch.",
-      "de": "Tagesausflug Rafting auf der Tara: 17 km von Brštanovica bis zum Camp mit Badepausen und Wasserfällen, lizenzierte Skipper, Ausrüstung und Mittagessen.",
-      "hu": "Egynapos rafting a Tarán: 17 km Brštanovicától a táborig fürdőzéssel és vízesésekkel, engedélyes kormányosok, felszerelés és hagyományos ebéd.",
-      "pl": "Jednodniowy rafting na Tarze: 17 km z Brštanovicy do bazy z kąpielą i wodospadami, licencjonowani sternicy, sprzęt i tradycyjny obiad."
+      "sr": "Jednodnevni rafting na Tari: 18 km od Brštanovice do kampa uz kupanje i vodopade, licencirani skiperi, oprema i ručak ispod sača. Program i cijena.",
+      "en": "One-day rafting on the Tara: 18 km from Brštanovica to our camp with swimming stops and waterfalls, licensed skippers, gear and a traditional lunch.",
+      "de": "Tagesausflug Rafting auf der Tara: 18 km von Brštanovica bis zum Camp mit Badepausen und Wasserfällen, lizenzierte Skipper, Ausrüstung und Mittagessen.",
+      "hu": "Egynapos rafting a Tarán: 18 km Brštanovicától a táborig fürdőzéssel és vízesésekkel, engedélyes kormányosok, felszerelés és hagyományos ebéd.",
+      "pl": "Jednodniowy rafting na Tarze: 18 km z Brštanovicy do bazy z kąpielą i wodospadami, licencjonowani sternicy, sprzęt i tradycyjny obiad."
     }
   },
   "hero": {
@@ -82,11 +82,11 @@
   ],
   "included": [
     {
-      "sr": "Rafting Tarom — 17 km",
-      "en": "17 km of rafting on the Tara",
-      "de": "17 km Rafting auf der Tara",
-      "hu": "17 km rafting a Tarán",
-      "pl": "17 km raftingu na Tarze"
+      "sr": "Rafting Tarom — 18 km",
+      "en": "18 km of rafting on the Tara",
+      "de": "18 km Rafting auf der Tara",
+      "hu": "18 km rafting a Tarán",
+      "pl": "18 km raftingu na Tarze"
     },
     {
       "use": "gearRafting"

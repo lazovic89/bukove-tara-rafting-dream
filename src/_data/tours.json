@@ -13,11 +13,11 @@
       "pl": "Jednodniowy rafting na Tarze"
     },
     "description": {
-      "sr": "Samo rafting: 16 km najuzbudljivijeg dijela Tare od Brštanovice do kampa, uz kupanje, skokove sa stijena i vodopade. Oprema, skiperi i transfer uključeni.",
-      "en": "Rafting only: 16 km of the most exciting stretch of the Tara from Brštanovica to our camp, with swimming, cliff jumps and waterfalls. Gear, skippers and transfer included.",
-      "de": "Nur Rafting: 16 km auf dem aufregendsten Abschnitt der Tara von Brštanovica bis zum Camp, mit Baden, Klippensprüngen und Wasserfällen. Ausrüstung, Skipper und Transfer inklusive.",
-      "hu": "Csak rafting: 16 km a Tara legizgalmasabb szakaszán Brštanovicától a táborig, fürdőzéssel, sziklaugrással és vízesésekkel. Felszerelés, kormányosok és transzfer az árban.",
-      "pl": "Sam rafting: 16 km najbardziej emocjonującego odcinka Tary z Brštanovicy do bazy, z kąpielą, skokami ze skał i wodospadami. Sprzęt, sternicy i transfer w cenie."
+      "sr": "Samo rafting: 18 km najuzbudljivijeg dijela Tare od Brštanovice do kampa, uz kupanje, skokove sa stijena i vodopade. Oprema, skiperi i transfer uključeni.",
+      "en": "Rafting only: 18 km of the most exciting stretch of the Tara from Brštanovica to our camp, with swimming, cliff jumps and waterfalls. Gear, skippers and transfer included.",
+      "de": "Nur Rafting: 18 km auf dem aufregendsten Abschnitt der Tara von Brštanovica bis zum Camp, mit Baden, Klippensprüngen und Wasserfällen. Ausrüstung, Skipper und Transfer inklusive.",
+      "hu": "Csak rafting: 18 km a Tara legizgalmasabb szakaszán Brštanovicától a táborig, fürdőzéssel, sziklaugrással és vízesésekkel. Felszerelés, kormányosok és transzfer az árban.",
+      "pl": "Sam rafting: 18 km najbardziej emocjonującego odcinka Tary z Brštanovicy do bazy, z kąpielą, skokami ze skał i wodospadami. Sprzęt, sternicy i transfer w cenie."
     },
     "duration": {
       "sr": "4–5 sati",
@@ -26,7 +26,7 @@
       "hu": "4–5 óra",
       "pl": "4–5 godzin"
     },
-    "distance": "16 km"
+    "distance": "18 km"
   },
   {
     "id": "tara-rafting-lunch",
@@ -42,11 +42,11 @@
       "pl": "Rafting na Tarze + obiad"
     },
     "description": {
-      "sr": "Spust niz 17 km najljepše dionice Tare uz pauze za kupanje i vodopad, sa tradicionalnim ručkom.",
-      "en": "A 17 km run down the most beautiful stretch of the Tara, with stops for swimming and a waterfall, followed by a traditional lunch.",
-      "de": "17 km auf dem schönsten Abschnitt der Tara mit Badepausen und Halt am Wasserfall, dazu ein traditionelles Mittagessen.",
-      "hu": "17 km a Tara legszebb szakaszán, fürdőzési szünetekkel és megállóval egy vízesésnél, majd hagyományos ebéddel.",
-      "pl": "Spływ najpiękniejszym, 17-kilometrowym odcinkiem Tary z przerwami na kąpiel i postojem przy wodospadzie, a na koniec tradycyjny obiad."
+      "sr": "Spust niz 18 km najljepše dionice Tare uz pauze za kupanje i vodopad, sa tradicionalnim ručkom.",
+      "en": "An 18 km run down the most beautiful stretch of the Tara, with stops for swimming and a waterfall, followed by a traditional lunch.",
+      "de": "18 km auf dem schönsten Abschnitt der Tara mit Badepausen und Halt am Wasserfall, dazu ein traditionelles Mittagessen.",
+      "hu": "18 km a Tara legszebb szakaszán, fürdőzési szünetekkel és megállóval egy vízesésnél, majd hagyományos ebéddel.",
+      "pl": "Spływ najpiękniejszym, 18-kilometrowym odcinkiem Tary z przerwami na kąpiel i postojem przy wodospadzie, a na koniec tradycyjny obiad."
     },
     "duration": {
       "sr": "5–6 sati",
@@ -55,7 +55,7 @@
       "hu": "5–6 óra",
       "pl": "5–6 godzin"
     },
-    "distance": "17 km"
+    "distance": "18 km"
   },
   {
     "id": "tara-rafting-breakfast-lunch",
@@ -71,11 +71,11 @@
       "pl": "Rafting na Tarze + śniadanie i obiad"
     },
     "description": {
-      "sr": "Domaći doručak u kampu, 16 km raftinga od Brštanovice uz kupanje i vodopade, pa ručak — splavarska čorbica i teletina ispod sača.",
-      "en": "A home-made breakfast at the camp, 16 km of rafting from Brštanovica with swimming stops and waterfalls, then lunch — rafters' soup and veal baked under the sač.",
-      "de": "Hausgemachtes Frühstück im Camp, 16 km Rafting ab Brštanovica mit Badepausen und Wasserfällen, danach Mittagessen — Flößersuppe und Kalbfleisch unter der Sač-Glocke.",
-      "hu": "Házias reggeli a táborban, 16 km rafting Brštanovicától fürdőzéssel és vízesésekkel, majd ebéd — tutajosleves és szač alatt sült borjúhús.",
-      "pl": "Domowe śniadanie w bazie, 16 km spływu z Brštanovicy z kąpielą i wodospadami, a potem obiad — zupa flisacka i cielęcina spod sača."
+      "sr": "Domaći doručak u kampu, 18 km raftinga od Brštanovice uz kupanje i vodopade, pa ručak — splavarska čorbica i teletina ispod sača.",
+      "en": "A home-made breakfast at the camp, 18 km of rafting from Brštanovica with swimming stops and waterfalls, then lunch — rafters' soup and veal baked under the sač.",
+      "de": "Hausgemachtes Frühstück im Camp, 18 km Rafting ab Brštanovica mit Badepausen und Wasserfällen, danach Mittagessen — Flößersuppe und Kalbfleisch unter der Sač-Glocke.",
+      "hu": "Házias reggeli a táborban, 18 km rafting Brštanovicától fürdőzéssel és vízesésekkel, majd ebéd — tutajosleves és szač alatt sült borjúhús.",
+      "pl": "Domowe śniadanie w bazie, 18 km spływu z Brštanovicy z kąpielą i wodospadami, a potem obiad — zupa flisacka i cielęcina spod sača."
     },
     "duration": {
       "sr": "6–7 sati",
@@ -84,7 +84,7 @@
       "hu": "6–7 óra",
       "pl": "6–7 godzin"
     },
-    "distance": "16 km"
+    "distance": "18 km"
   },
   {
     "id": "tara-rafting-2-days",
@@ -100,11 +100,11 @@
       "pl": "Rafting na Tarze — 2 dni"
     },
     "description": {
-      "sr": "Dolazak poslijepodne, noćenje u klimatizovanim apartmanima i sutradan 16 km spusta kroz najatraktivniji dio kanjona.",
-      "en": "Arrive in the afternoon, spend the night in an air-conditioned apartment, and the next day raft 16 km through the most spectacular part of the canyon.",
-      "de": "Anreise am Nachmittag, Übernachtung im klimatisierten Apartment und am nächsten Tag 16 km Rafting durch den schönsten Teil der Schlucht.",
-      "hu": "Délutáni érkezés, éjszaka légkondicionált apartmanban, másnap pedig 16 km rafting a kanyon leglátványosabb szakaszán.",
-      "pl": "Przyjazd po południu, nocleg w klimatyzowanym apartamencie, a następnego dnia 16 km spływu przez najpiękniejszą część kanionu."
+      "sr": "Dolazak poslijepodne, noćenje u klimatizovanim apartmanima i sutradan 18 km spusta kroz najatraktivniji dio kanjona.",
+      "en": "Arrive in the afternoon, spend the night in an air-conditioned apartment, and the next day raft 18 km through the most spectacular part of the canyon.",
+      "de": "Anreise am Nachmittag, Übernachtung im klimatisierten Apartment und am nächsten Tag 18 km Rafting durch den schönsten Teil der Schlucht.",
+      "hu": "Délutáni érkezés, éjszaka légkondicionált apartmanban, másnap pedig 18 km rafting a kanyon leglátványosabb szakaszán.",
+      "pl": "Przyjazd po południu, nocleg w klimatyzowanym apartamencie, a następnego dnia 18 km spływu przez najpiękniejszą część kanionu."
     },
     "duration": {
       "sr": "2 dana / 1 noć",
@@ -113,7 +113,7 @@
       "hu": "2 nap / 1 éj",
       "pl": "2 dni / 1 noc"
     },
-    "distance": "16 km"
+    "distance": "18 km"
   },
   {
     "id": "tara-rafting-3-days",
@@ -129,11 +129,11 @@
       "pl": "Rafting na Tarze — 3 dni"
     },
     "description": {
-      "sr": "Tri dana u kampu uz 16 km spusta, pet obroka autentične kuhinje i noćenja u klimatizovanim apartmanima s kupatilom.",
-      "en": "Three days at the camp with a 16 km rafting run, five meals of authentic local cuisine and nights in air-conditioned apartments with private bathrooms.",
-      "de": "Drei Tage im Camp mit 16 km Rafting, fünf Mahlzeiten mit authentischer Küche und Übernachtungen in klimatisierten Apartments mit eigenem Bad.",
-      "hu": "Három nap a táborban 16 km raftinggal, öt étkezéssel a helyi konyha ízeivel, szállással légkondicionált, saját fürdőszobás apartmanokban.",
-      "pl": "Trzy dni w bazie z 16-kilometrowym spływem, pięcioma posiłkami kuchni regionalnej i noclegami w klimatyzowanych apartamentach z łazienką."
+      "sr": "Tri dana u kampu uz 18 km spusta, pet obroka autentične kuhinje i noćenja u klimatizovanim apartmanima s kupatilom.",
+      "en": "Three days at the camp with an 18 km rafting run, five meals of authentic local cuisine and nights in air-conditioned apartments with private bathrooms.",
+      "de": "Drei Tage im Camp mit 18 km Rafting, fünf Mahlzeiten mit authentischer Küche und Übernachtungen in klimatisierten Apartments mit eigenem Bad.",
+      "hu": "Három nap a táborban 18 km raftinggal, öt étkezéssel a helyi konyha ízeivel, szállással légkondicionált, saját fürdőszobás apartmanokban.",
+      "pl": "Trzy dni w bazie z 18-kilometrowym spływem, pięcioma posiłkami kuchni regionalnej i noclegami w klimatyzowanych apartamentach z łazienką."
     },
     "duration": {
       "sr": "3 dana / 2 noći",
@@ -142,7 +142,7 @@
       "hu": "3 nap / 2 éj",
       "pl": "3 dni / 2 noce"
     },
-    "distance": "16 km"
+    "distance": "18 km"
   },
   {
     "id": "tara-rafting-80-km",
@@ -201,11 +201,11 @@
       "pl": "3 dni / 2 noce"
     },
     "distance": {
-      "sr": "17 km rafting",
-      "en": "17 km of rafting",
-      "de": "17 km Rafting",
-      "hu": "17 km rafting",
-      "pl": "17 km spływu"
+      "sr": "18 km rafting",
+      "en": "18 km of rafting",
+      "de": "18 km Rafting",
+      "hu": "18 km rafting",
+      "pl": "18 km spływu"
     }
   },
   {
@@ -236,11 +236,11 @@
       "pl": "3 dni / 2 noce"
     },
     "distance": {
-      "sr": "17 km rafting",
-      "en": "17 km of rafting",
-      "de": "17 km Rafting",
-      "hu": "17 km rafting",
-      "pl": "17 km spływu"
+      "sr": "18 km rafting",
+      "en": "18 km of rafting",
+      "de": "18 km Rafting",
+      "hu": "18 km rafting",
+      "pl": "18 km spływu"
     }
   },
   {

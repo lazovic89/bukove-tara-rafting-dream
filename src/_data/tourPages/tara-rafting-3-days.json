@@ -15,11 +15,11 @@
       "pl": "Rafting na Tarze, 3 dni: program i cena — Bukovi Tare"
     },
     "description": {
-      "sr": "Tri dana u rafting kampu na Tari: 16 km raftinga, dva noćenja u klimatizovanim apartmanima s kupatilom i pet obroka domaće kuhinje. Program po danima i cijena.",
-      "en": "Three days at our Tara rafting camp: 16 km of rafting, two nights in air-conditioned apartments with private bathrooms and five home-cooked meals. Day-by-day itinerary and price.",
-      "de": "Drei Tage im Rafting-Camp an der Tara: 16 km Rafting, zwei Nächte im klimatisierten Apartment mit Bad und fünf hausgemachte Mahlzeiten. Programm Tag für Tag und Preis.",
-      "hu": "Három nap a tarai raftingtáborban: 16 km rafting, két éjszaka légkondicionált, fürdőszobás apartmanban és öt házias étkezés. Napi program és ár.",
-      "pl": "Trzy dni w bazie raftingowej nad Tarą: 16 km spływu, dwa noclegi w klimatyzowanych apartamentach z łazienką i pięć domowych posiłków. Program dzień po dniu i cena."
+      "sr": "Tri dana u rafting kampu na Tari: 18 km raftinga, dva noćenja u klimatizovanim apartmanima s kupatilom i pet obroka domaće kuhinje. Program po danima i cijena.",
+      "en": "Three days at our Tara rafting camp: 18 km of rafting, two nights in air-conditioned apartments with private bathrooms and five home-cooked meals. Day-by-day itinerary and price.",
+      "de": "Drei Tage im Rafting-Camp an der Tara: 18 km Rafting, zwei Nächte im klimatisierten Apartment mit Bad und fünf hausgemachte Mahlzeiten. Programm Tag für Tag und Preis.",
+      "hu": "Három nap a tarai raftingtáborban: 18 km rafting, két éjszaka légkondicionált, fürdőszobás apartmanban és öt házias étkezés. Napi program és ár.",
+      "pl": "Trzy dni w bazie raftingowej nad Tarą: 18 km spływu, dwa noclegi w klimatyzowanych apartamentach z łazienką i pięć domowych posiłków. Program dzień po dniu i cena."
     }
   },
   "hero": {
@@ -82,11 +82,11 @@
   ],
   "included": [
     {
-      "sr": "16 km raftinga",
-      "en": "16 km of rafting",
-      "de": "16 km Rafting",
-      "hu": "16 km rafting",
-      "pl": "16 km raftingu"
+      "sr": "18 km raftinga",
+      "en": "18 km of rafting",
+      "de": "18 km Rafting",
+      "hu": "18 km rafting",
+      "pl": "18 km raftingu"
     },
     {
       "use": "twoNightsBungalow"
