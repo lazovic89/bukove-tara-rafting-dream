@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Marketing website for the Bukovi Tare rafting camp (taracamp.com), built with **Eleventy 3** (Nunjucks templates) and Tailwind 3. Five languages: Serbian (default, site root), English, German, Hungarian, Polish. No backend — the build output in `_site/` is a static site.
+Marketing website for the Bukovi Tare rafting camp (bukovitare.com), built with **Eleventy 3** (Nunjucks templates) and Tailwind 3. Five languages: Serbian (default, site root), English, German, Hungarian, Polish. No backend — the build output in `_site/` is a static site.
 
 ## Development
 
@@ -14,7 +14,7 @@ One-time setup in the repository root: `npm install`.
 - `npm run build` — builds the whole site into `_site/` (35 pages + 60 tour detail pages + 404, `sitemap.xml`, `robots.txt`, `css/tailwind.css`). Output is deterministic.
 - `npm run images` — resizes/recompresses JPEGs in `src/assets/` in place (long edge 1600px, hero 1920px). Run after adding new photos; already-optimized files are skipped.
 
-`_site/` is generated and not committed. `old-site-images/` holds the originals downloaded from the old WordPress site (bukovitare.com); it is outside `src/` and not published — copy a photo into `src/assets/images/` to use it. Deployment: `.github/workflows/deploy.yml` builds on every push to the `main` branch (or a manual run) and publishes `_site/` to the `gh-pages` branch, which GitHub Pages serves. `CNAME` is copied from `src/`.
+`_site/` is generated and not committed. `old-site-images/` holds the originals downloaded from the old WordPress site that used to run on the same domain; it is outside `src/` and not published — copy a photo into `src/assets/images/` to use it. Deployment: `.github/workflows/deploy.yml` builds on every push to the `main` branch (or a manual run) and publishes `_site/` to the `gh-pages` branch, which GitHub Pages serves. `CNAME` is copied from `src/`.
 
 ## Structure
 

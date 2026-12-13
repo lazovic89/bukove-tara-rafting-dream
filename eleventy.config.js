@@ -1,4 +1,4 @@
-// Eleventy configuration for taracamp.com.
+// Eleventy configuration for bukovitare.com.
 //
 //   src/_data/      content (JSON): texts in all languages, tours, rooms, images, SEO per page
 //   src/_includes/  layout, partials and reusable components (Nunjucks macros)
@@ -63,7 +63,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("pageFile", function (key, lang) {
     return pageFile(this.ctx, key, lang ?? this.ctx.lang);
   });
-  // {{ "/en/" | absUrl }} → "https://taracamp.com/en/"
+  // {{ "/en/" | absUrl }} → "https://bukovitare.com/en/"
   eleventyConfig.addFilter("absUrl", function (urlPath) {
     return absoluteUrl(this.ctx.site, urlPath);
   });

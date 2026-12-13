@@ -1,7 +1,7 @@
 {
   "name": "bukovi-tare-site",
   "private": true,
-  "description": "taracamp.com — Eleventy site. Content lives in src/_data, templates in src/_includes and src/pages.",
+  "description": "bukovitare.com — Eleventy site. Content lives in src/_data, templates in src/_includes and src/pages.",
   "type": "module",
   "scripts": {
     "start": "eleventy --serve",
