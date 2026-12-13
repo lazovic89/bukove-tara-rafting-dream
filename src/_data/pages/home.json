@@ -25,7 +25,13 @@
   },
   "hero": {
     "image": "hero-bukovi-tare",
-    "title": "Bukovi Tare",
+    "title": {
+      "sr": "Rafting kamp Bukovi Tare",
+      "en": "Bukovi Tare Rafting Camp",
+      "de": "Rafting-Camp Bukovi Tare",
+      "hu": "Bukovi Tare raftingtábor",
+      "pl": "Baza raftingowa Bukovi Tare"
+    },
     "subtitle": {
       "sr": "Avantura na rijeci Tari — rafting, planinarenje i uživanje u srcu najdubljeg kanjona Evrope",
       "en": "Adventure on the Tara River — rafting, hiking and pure relaxation in the heart of Europe's deepest canyon",
